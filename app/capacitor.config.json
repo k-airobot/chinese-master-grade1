@@ -1,0 +1,10 @@
+{
+  "appId": "io.github.kairobot.zhmaster",
+  "appName": "중국어마스터의 지름길",
+  "webDir": "www",
+  "backgroundColor": "#fbf6ec",
+  "android": { "allowMixedContent": false },
+  "plugins": {
+    "LocalNotifications": { "iconColor": "#C8102E" }
+  }
+}

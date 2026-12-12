@@ -1,0 +1,17 @@
+{
+  "name": "zh-master-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "중국어마스터의 지름길 안드로이드 앱 (Capacitor)",
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/local-notifications": "^9.0.0",
+    "@capacitor-community/text-to-speech": "^8.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.0"
+  }
+}
