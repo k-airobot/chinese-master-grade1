@@ -129,14 +129,29 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}
 function saveCustom(){try{localStorage.setItem(CKEY,JSON.stringify(CUSTOM))}catch(e){}
  if(db&&uid)db.collection('data/users/'+uid).doc('custom').set({list:CUSTOM}).catch(()=>{})}
 
-/* 소리 */
+/* 소리: 녹음 파일(audio/) 먼저, 없으면 기기 음성 */
+let AIDX=null,zhVoice=null,koVoice=null,endCur=null;
+const aud=new Audio();aud.preload='auto';
+fetch('audio/index.json').then(r=>r.ok?r.json():null).then(j=>{AIDX=j;notice()}).catch(()=>{});
+function voices(){try{const v=speechSynthesis.getVoices(),f=l=>v.find(x=>x.lang.replace('_','-').toLowerCase().startsWith(l));zhVoice=f('zh-cn')||f('cmn')||f('zh');koVoice=f('ko')}catch(e){}notice()}
+function finish(){const f=endCur;endCur=null;if(f)f()}
+function playFile(name,rate){return new Promise((res,rej)=>{finish();endCur=res;aud.onended=finish;aud.onerror=()=>{endCur=null;rej('err')};
+ aud.src='audio/'+name;aud.playbackRate=rate;try{aud.preservesPitch=true}catch(e){}const p=aud.play();if(p&&p.catch)p.catch(()=>{endCur=null;rej('err')})})}
 function speak(text,rate=0.85,lang='zh-CN'){
- if(tts)return tts.speak(text,{language:lang,rate}).catch(e=>{if(e&&(e.code==='viewer_stopped'||e.code==='busy'))throw e;return webSpeak(text,rate,lang)});
+ if(lang.startsWith('zh')&&AIDX&&AIDX[text])return playFile(AIDX[text],rate<0.8?0.75:rate<0.95?0.9:1).catch(()=>webSpeak(text,rate,lang));
  return webSpeak(text,rate,lang)}
-function webSpeak(text,rate,lang){return new Promise(res=>{try{const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate;
- const v=speechSynthesis.getVoices().find(v=>v.lang.replace('_','-').toLowerCase().startsWith(lang.toLowerCase()));if(v)u.voice=v;u.onend=res;u.onerror=res;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){res()}})}
-function stopSpeak(){playing=false;try{tts&&tts.stop()}catch(e){}try{speechSynthesis.cancel()}catch(e){}}
+function webSpeak(text,rate,lang){return new Promise(res=>{try{finish();endCur=res;speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate;const v=lang.startsWith('ko')?koVoice:zhVoice;if(v)u.voice=v;u.onend=finish;u.onerror=finish;
+ setTimeout(()=>{try{speechSynthesis.speak(u)}catch(e){finish()}},80);
+ setTimeout(()=>{if(endCur===res)finish()},2500+text.length*450/rate)}catch(e){res()}})}
+function stopSpeak(){playing=false;try{aud.pause()}catch(e){}try{speechSynthesis.cancel()}catch(e){}finish()}
 const say=(t,r,l)=>speak(t,r,l).catch(()=>{});
+async function sayAll(list,r){for(const t of list){if(!playing)return;await say(t,r)}}
+function notice(){const el=document.getElementById('snd');if(!el)return;const ua=navigator.userAgent;let m='';
+ if(/KAKAOTALK|NAVER|Instagram|FBAN|FBAV|Line\//i.test(ua))m='카카오톡·네이버 등 앱 안에서 열면 소리가 안 날 수 있어요. 오른쪽 위 메뉴에서 <b>다른 브라우저(Chrome)로 열기</b>를 눌러 주세요.';
+ else if(!AIDX&&!zhVoice)m='이 기기에 중국어 음성이 없어 소리가 나지 않을 수 있어요. 설정 → 텍스트 음성 변환(TTS)에서 중국어 음성 데이터를 설치해 주세요.';
+ el.innerHTML=m;el.hidden=!m}
+try{voices();speechSynthesis.onvoiceschanged=voices}catch(e){}
 
 /* 田字格 문장 */
 function sent(l,s){const ch=[...l.zh].filter(c=>!isP(c)),p=(l.py||'').trim().split(/\s+/);
@@ -166,10 +181,11 @@ function home(){stopSpeak();view.page='home';
    <div class="meter"><i style="width:${done/ALL.length*100}%"></i></div><p class="muted" style="margin:6px 0 0">통과 ${done} / ${ALL.length}과 · 하루 한 과면 약 ${Math.max(0,ALL.length-done)}일 남음</p></div>
   <div class="big">${sent((L||ALL[0]).lines[0],(L||ALL[0]).lines[0].zh.length>8?40:58)}</div>
  </section>
+ <p id="snd" class="card" style="border-color:var(--red)" hidden></p>
  <nav class="tabs">${tabs}</nav>${list}
  <p class="muted" style="margin-top:24px">진도는 ${db&&uid?'계정에 저장되어 다른 기기에서도 이어집니다.':'이 브라우저에 저장됩니다.'} 휴대폰에서 소리가 나지 않으면 설정 → 텍스트 음성 변환(TTS)에서 중국어 음성 데이터를 설치해 주세요. 옛시·옛이야기는 원문을 싣고, 그 밖의 과는 교과서의 순서·주제·글자에 맞춰 새로 쓴 학습용 본문입니다.</p>`;
  document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>lesson(b.dataset.go,0));
- document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{view.tab=+b.dataset.tab;home()});
+ document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{view.tab=+b.dataset.tab;home()});notice();
  $('#lis').onclick=()=>listen();
  if($('#addc'))$('#addc').onclick=addCustom;
  window.scrollTo(0,0)}
@@ -210,7 +226,7 @@ function read(L){
   ${L.review?'':dict?`<button class="pri" data-m="${k}">🎤 따라 읽기</button>`:`<label class="row"><input type="checkbox" style="width:22px;height:22px"> 3번 읽었어요</label>`}</div>
   <div class="heard" id="h${k}"></div></div>`).join('')}
  <div class="row" style="margin-top:22px"><button class="pri" id="nx">다음: ${L.review?'총정리 평가':'질문 평가'} →</button></div>`;
- $('#playall').onclick=async()=>{playing=true;try{await speak(L.review?L.lines.map(l=>l.zh).join(' '):all,0.7);if(playing&&!L.review)await speak(all,0.95)}catch(e){}};
+ $('#playall').onclick=async()=>{stopSpeak();playing=true;const z=L.lines.map(l=>l.zh);await sayAll(z,0.7);if(!L.review)await sayAll(z,0.95);playing=false};
  $('#stop').onclick=stopSpeak;
  document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>say(L.lines[+b.dataset.k].zh,0.8));
  document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{const k=+b.dataset.m,out=$('#h'+k);let txt='';stopSpeak();
@@ -237,7 +253,7 @@ function makeQuiz(L){
   const len=[...w.h].length,same=h=>[...h].length===len;let H=[...new Set(pool.map(x=>x.h).filter(same))];
   if(H.length<4)H=[...new Set(ALL.flatMap(l=>l.words.map(x=>x.h)).filter(same))];if(H.length<4)H=[...new Set(pool.map(x=>x.h))];
   if(ty==='listen')qs.push({q:'听一听，是哪个？',k:'잘 듣고 어느 것인지 고르세요.',say:'听一听，是哪个？',l:w.h,a:w.h,o:pick(w.h,H)});
-  if(ty==='mean')qs.push({q:'“'+w.h+'”是什么意思？',k:'"'+w.h+'"는 무슨 뜻인가요?',say:'“'+w.h+'”是什么意思？',a:w.ko,o:pick(w.ko,pool.map(x=>x.ko))});
+  if(ty==='mean')qs.push({q:'“'+w.h+'”是什么意思？',k:'"'+w.h+'"는 무슨 뜻인가요?',say:[w.h,'是什么意思？'],a:w.ko,o:pick(w.ko,pool.map(x=>x.ko))});
   if(ty==='read')qs.push({q:'“'+w.h+'”怎么读？',k:'"'+w.h+'"는 어떻게 읽나요?',say:'这个字怎么读？',a:w.py,o:pick(w.py,toneVars(w.py))});
   if(ty==='rev')qs.push({q:'哪个是“'+w.ko+'”？',k:'"'+w.ko+'"에 맞는 것을 고르세요.',say:'哪个是这个意思？',a:w.h,o:pick(w.h,H)});
   if(ty==='fill'){const blank=line.zh.replace(w.h,'（'+'＿'.repeat([...w.h].length)+'）');qs.push({q:blank,k:'잘 듣고 빈칸에 들어갈 말을 고르세요. ('+line.ko+')',say:line.zh,a:w.h,o:pick(w.h,H)})}
@@ -254,8 +270,8 @@ function quiz(L){
    <p class="muted" id="hk" hidden>${esc(Q.k)}</p>
    <div class="opts">${Q.o.map((o,j)=>`<button class="${/[가-힣]/.test(o)||/^[a-züÀ-ɏ\s]+$/i.test(o)?'':'zh'}" data-o="${j}">${esc(o)}</button>`).join('')}</div>
    <p id="fb" style="font-weight:600;min-height:26px"></p></div>`;
-  (async()=>{try{await speak(Q.say,0.85);if(Q.l)await speak(Q.l,0.7)}catch(e){}})();
-  $('#rep').onclick=()=>say(Q.say,0.8);
+  const ask=async()=>{stopSpeak();playing=true;await sayAll([].concat(Q.say),0.85);if(Q.l)await sayAll([Q.l],0.7);playing=false};ask();
+  $('#rep').onclick=ask;
   if(Q.l)$('#lis').onclick=()=>say(Q.l,0.7);
   $('#hint').onclick=()=>{$('#hk').hidden=false};
   document.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{
@@ -340,7 +356,7 @@ function listen(){stopSpeak();view.page='listen';
  $('#go').onclick=async()=>{stopSpeak();const it=items();if(!it.length)return;playing=true;const my={};listen.run=my;
   do{for(let k=0;k<it.length&&playing&&listen.run===my;k++){document.querySelectorAll('.pl div.on').forEach(e=>e.classList.remove('on'));const el=$('#p'+k);if(el){el.classList.add('on');el.scrollIntoView({block:'nearest'})}
    $('#now').textContent=(k+1)+' / '+it.length;
-   try{await speak(it[k].zh,0.7);if(!playing)break;await speak(it[k].zh,0.95);if(!playing)break;if($('#kk')&&$('#kk').checked)await speak(it[k].ko,1,'ko-KR')}catch(e){playing=false}}
+   try{await speak(it[k].zh,0.7);if(!playing)break;if(!playing)break;await speak(it[k].zh,0.95);if(!playing)break;if($('#kk')&&$('#kk').checked)await speak(it[k].ko,1,'ko-KR')}catch(e){playing=false}}
   }while(playing&&listen.run===my&&$('#rp')&&$('#rp').checked);
   if(listen.run===my)$('#now').textContent=playing?'끝까지 들었어요 👏':''};
  window.scrollTo(0,0)}

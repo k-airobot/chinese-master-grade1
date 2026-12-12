@@ -1,6 +1,10 @@
-const CACHE='zh-master-1-v1';
+const CACHE='zh-master-1-v2';
 const FILES=['./','./index.html','./data.js','./manifest.json','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;
- e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).then(res=>{if(res.ok&&(new URL(e.request.url).origin===location.origin||e.request.url.includes('fonts.'))){const cp=res.clone();caches.open(CACHE).then(c=>c.put(e.request,cp))}return res}).catch(()=>caches.match('./index.html'))))});
+const put=(req,res)=>{if(res&&res.ok){const cp=res.clone();caches.open(CACHE).then(c=>c.put(req,cp))}return res};
+self.addEventListener('fetch',e=>{const req=e.request;if(req.method!=='GET')return;const url=new URL(req.url);
+ if(url.origin===location.origin&&url.pathname.includes('/audio/')&&url.pathname.endsWith('.mp3')){
+  e.respondWith(caches.match(req).then(r=>r||fetch(req).then(res=>put(req,res))));return}
+ if(url.origin===location.origin||url.hostname.startsWith('fonts.')){
+  e.respondWith(fetch(req).then(res=>put(req,res)).catch(()=>caches.match(req).then(r=>r||caches.match('./index.html'))))}});
