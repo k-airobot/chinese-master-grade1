@@ -20,6 +20,7 @@ jobs:
         with: { node-version: 24 }
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 21 }
+      - uses: gradle/actions/setup-gradle@v4
       - name: 웹 파일 모으기
         run: |
           cd app
@@ -43,9 +44,10 @@ jobs:
           cd app/android
           chmod +x gradlew
           mkdir -p ../../out
+          gw(){ for i in 1 2 3 4; do ./gradlew --no-daemon "$@" && return 0; echo "다시 시도 $i"; sleep $((i*45)); done; return 1; }
           if [ -n "$KS" ]; then
             echo "$KS" | base64 -d > $RUNNER_TEMP/upload.jks
-            ./gradlew --no-daemon assembleRelease bundleRelease \
+            gw assembleRelease bundleRelease \
               -Pandroid.injected.signing.store.file=$RUNNER_TEMP/upload.jks \
               -Pandroid.injected.signing.store.password="$KSP" \
               -Pandroid.injected.signing.key.alias=upload \
@@ -54,7 +56,7 @@ jobs:
             cp app/build/outputs/bundle/release/app-release.aab ../../out/zh-master.aab
           else
             echo "서명 키가 없어 시험용(debug) APK만 만듭니다."
-            ./gradlew --no-daemon assembleDebug
+            gw assembleDebug
             cp app/build/outputs/apk/debug/app-debug.apk ../../out/zh-master.apk
           fi
           ls -la ../../out
