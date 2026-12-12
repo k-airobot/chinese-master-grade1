@@ -1,0 +1,72 @@
+import re,json,sys
+from pypinyin import pinyin, Style, load_phrases_dict
+P=re.compile(r'[，。！？、；：“”‘’《》（）…—\s]')
+NUM='一二三四五六七八九十百千万第零两'
+NEUT={'爸爸':'bà ba','妈妈':'mā ma','哥哥':'gē ge','姐姐':'jiě jie','弟弟':'dì di','妹妹':'mèi mei','奶奶':'nǎi nai','爷爷':'yé ye','伯伯':'bó bo','叔叔':'shū shu','星星':'xīng xing','谢谢':'xiè xie','东西':'dōng xi','泡泡':'pào pao','月儿':'yuè ér'}
+TONE4='àèìòùǜ'
+load_phrases_dict({k:[[x] for x in v.split()] for k,v in NEUT.items()})
+def tone(s):
+    for i,g in enumerate(['āēīōūǖ','áéíóúǘ','ǎěǐǒǔǚ','àèìòùǜ']):
+        if any(c in s for c in g): return i+1
+    return 0
+PH={'晒干':'shài gān','笼盖':'lǒng gài','泊':'bó','狐狸':'hú li','后面':'hòu mian','前面':'qián mian','外面':'wài mian','时候':'shí hou','窗户':'chuāng hu','衣服':'yī fu','朋友':'péng you','认识':'rèn shi','地方':'dì fang','庄稼':'zhuāng jia','漂亮':'piào liang','月亮':'yuè liang','记号':'jì hao','对不起':'duì bu qǐ','怕不怕':'pà bu pà','看看':'kàn kan','早上':'zǎo shang','晚上':'wǎn shang','画上':'huà shang','穿上':'chuān shang','戴上':'dài shang','轰隆隆':'hōng lōng lōng','哪儿':'nǎ r','那儿':'nà r','点儿':'diǎn r','会儿':'huì r','月儿':'yuè r','哪里':'nǎ li','那里':'nà li','三只':'sān zhī','数星':'shǔ xīng','数得':'shǔ de','都会':'dōu huì','口子':'kǒu zi','得到':'dé dào','得救':'dé jiù'}
+LOCS=['井沿上','天上来','船上','身上','毛上','湖面上','架子上','树桩上','树上','笑脸上','户上','天上有','天上挂','天上只']
+def fix(chars,py):
+    s=''.join(chars)
+    for i,c in enumerate(chars):
+        prv=chars[i-1] if i else ''
+        if c=='谁': py[i]='shéi'
+        if c=='得' and py[i]=='dé' and s[i:i+2] not in ('得到','得救'): py[i]='de'
+        if c=='地' and i+1<len(chars) and prv and prv in '颗呼冬沙兴停沉': py[i]='de'
+        if c=='里' and not (prv and (prv in NUM or prv in '多千万')) and py[i]=='lǐ': py[i]='li'
+    for w,v in PH.items():
+        st=0
+        while (j:=s.find(w,st))>=0:
+            for k,x in enumerate(v.split()): py[j+k]=x
+            st=j+1
+    for w in LOCS:
+        st=0
+        while (j:=s.find(w,st))>=0:
+            k=j+w.index('上'); py[k]='shang'; st=j+1
+WO={'晒干':'shàigān','笼盖':'lǒnggài','泊':'bó','眉毛':'méimao','应':'yìng','尽':'jìn','数':'shù','种':'zhòng','长':'zhǎng','为':'wèi','见':'xiàn','背':'bèi','系':'jì','哪儿':'nǎr','那么':'nàme','一觉':'yíjiào','觉得':'juéde','得救':'déjiù','散学':'sànxué','似':'sì','更':'gèng','的时候':'de shíhou','有时候':'yǒushíhou','古时候':'gǔshíhou','一点儿':'yìdiǎnr','一会儿':'yíhuìr','一下子':'yíxiàzi','一口气':'yìkǒuqì','一些':'yìxiē','一…就…':'yī…jiù…','一边':'yìbiān','几个':'jǐ ge','东西':'dōngxi','月亮':'yuèliang','漂亮':'piàoliang','狐狸':'húli','后面':'hòumian','窗户':'chuānghu','衣服':'yīfu','朋友':'péngyou','认识':'rènshi','庄稼':'zhuāngjia','记号':'jìhao','对不起':'duìbuqǐ','谁也':'shéi yě','稚子':'zhìzǐ','长大':'zhǎngdà','颗':'kē','头':'tóu'}
+def auto(text):
+    chars=[c for c in text if not P.match(c)]
+    s=''.join(chars)
+    py=[x[0] for x in pinyin(s,style=Style.TONE)]
+    # 一 / 不 sandhi
+    for i,c in enumerate(chars):
+        nxt=chars[i+1] if i+1<len(chars) else ''
+        prv=chars[i-1] if i>0 else ''
+        if c=='一':
+            if prv and nxt and prv==nxt and prv not in NUM and (i<2 or chars[i-2]!='一'): py[i]='yi'
+            elif (prv and prv in NUM) or (nxt in NUM and nxt not in '百千万') or not nxt or s[i+1:i+3]=='年级' or prv=='第': py[i]='yī'
+            elif tone(py[i+1])==4 or py[i+1] in ('ge',): py[i]='yí'
+            else: py[i]='yì'
+        if c=='不' and nxt and tone(py[i+1])==4 and py[i]=='bù': py[i]='bú'
+    fix(chars,py)
+    return ' '.join(py)
+src=open(sys.argv[1],encoding='utf-8').read().splitlines()
+stages=[];cur=None
+for ln in src:
+    if not ln or ln.startswith('#'): continue
+    k=ln[0]; rest=ln[1:] if k=='@' else ln[2:]
+    if k=='S': stages.append({'stage':rest,'units':[]})
+    elif k=='U': stages[-1]['units'].append({'name':rest,'lessons':[]})
+    elif k=='@':
+        f=rest.split('|'); cur=[f[0],f[1],f[2],f[3] if len(f)>3 else '',[],[],[]]; stages[-1]['units'][-1]['lessons'].append(cur)
+    elif k=='L':
+        f=rest.split('|'); py=f[2] if len(f)>2 else auto(f[0]); cur[4].append([f[0],py,f[1]])
+    elif k=='W':
+        f=rest.split('='); w=f[0]; py=WO.get(w) or auto(w).replace(' ',''); cur[5].append('='.join([w,py,f[1]]+([f[2]] if len(f)>2 else [])))
+    elif k=='G':
+        f=rest.split('|',1); cur[6].append(f)
+for st in stages:
+    for u in st['units']:
+        for l in u['lessons']: l[5]=';'.join(l[5])
+json.dump(stages,open(sys.argv[2],'w',encoding='utf-8'),ensure_ascii=False)
+# review listing
+for st in stages:
+  for u in st['units']:
+    for l in u['lessons']:
+      for z,p,k in l[4]: print(l[0],z,'|',p)
+      print(l[0],'W:',l[5])
