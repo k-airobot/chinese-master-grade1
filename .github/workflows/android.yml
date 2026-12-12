@@ -49,7 +49,11 @@ jobs:
           mkdir -p ../../out
           gw(){ for i in 1 2 3 4; do ./gradlew --no-daemon "$@" && return 0; echo "다시 시도 $i"; sleep $((i*45)); done; return 1; }
           if [ -n "$KS" ]; then
-            echo "$KS" | base64 -d > $RUNNER_TEMP/upload.jks
+            K=$(printf '%s' "$KS" | tr -cd 'A-Za-z0-9+/=')
+            echo "키 글자 수: ${#K} (정상 5688)"
+            printf '%s' "$K" | base64 -d > $RUNNER_TEMP/upload.jks
+            echo "키 파일 크기: $(stat -c %s $RUNNER_TEMP/upload.jks) (정상 4264)"
+            KSP=$(printf '%s' "$KSP" | tr -d ' \r\n\t')
             gw assembleRelease bundleRelease \
               -Pandroid.injected.signing.store.file=$RUNNER_TEMP/upload.jks \
               -Pandroid.injected.signing.store.password="$KSP" \
