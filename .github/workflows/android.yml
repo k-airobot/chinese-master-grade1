@@ -54,6 +54,8 @@ jobs:
             printf '%s' "$K" | base64 -d > $RUNNER_TEMP/upload.jks
             echo "키 파일 크기: $(stat -c %s $RUNNER_TEMP/upload.jks) (정상 4264)"
             KSP=$(printf '%s' "$KSP" | tr -d ' \r\n\t')
+            echo "비밀번호 글자 수: ${#KSP} (정상 32)"
+            if [ ${#K} -lt 5000 ]; then echo "::error::ANDROID_KEYSTORE_B64 에 파일 이름이 아니라 파일 안의 글자 전체(약 5,700자)를 붙여 넣어 주세요."; exit 1; fi
             gw assembleRelease bundleRelease \
               -Pandroid.injected.signing.store.file=$RUNNER_TEMP/upload.jks \
               -Pandroid.injected.signing.store.password="$KSP" \
