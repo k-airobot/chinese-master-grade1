@@ -44,6 +44,7 @@ jobs:
           KS: ${{ secrets.ANDROID_KEYSTORE_B64 }}
           KSP: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: |
+          mkdir -p ~/.gradle/init.d && cp app/mirror.init.gradle ~/.gradle/init.d/
           cd app/android
           chmod +x gradlew
           mkdir -p ../../out
