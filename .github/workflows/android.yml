@@ -32,6 +32,9 @@ jobs:
           cd app
           npx cap add android
           npx capacitor-assets generate --android
+          M=android/app/src/main/AndroidManifest.xml
+          grep -q 'xmlns:tools' $M || sed -i 's#<manifest #<manifest xmlns:tools="http://schemas.android.com/tools" #' $M
+          sed -i 's#</manifest>#    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" tools:node="remove" />\n</manifest>#' $M
           V=${{ github.run_number }}
           sed -i -E "s/versionCode [0-9]+/versionCode $((V+10))/; s/versionName \"[^\"]*\"/versionName \"1.$V\"/" android/app/build.gradle
           npx cap sync android
