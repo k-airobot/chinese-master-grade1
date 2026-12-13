@@ -2,6 +2,7 @@
 GitHub Actions 에서 실행된다 (.github/workflows/audio.yml). 이미 있는 파일은 다시 만들지 않는다."""
 import hashlib, json, os, subprocess, sys, time
 from melo.api import TTS
+from loud import normalize
 
 texts = json.load(open('tts-texts.json', encoding='utf-8'))
 os.makedirs('audio', exist_ok=True)
@@ -20,7 +21,7 @@ for t in texts:
         continue
     wav = '/tmp/clip.wav'
     model.tts_to_file(t, spk, wav, speed=0.95, quiet=True)
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', wav, '-ac', '1', '-ar', '24000', '-b:a', '48k', out], check=True)
+    normalize(wav, out)  # 크기를 고르게 키워서 mp3로
     index[t] = name
     made += 1
     if made % 100 == 0:

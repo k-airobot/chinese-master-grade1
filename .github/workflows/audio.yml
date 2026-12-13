@@ -2,7 +2,7 @@ name: 표준어 음성 파일 만들기
 on:
   push:
     branches: [main]
-    paths: ['tts-texts.json', 'tools/make_audio.py', '.github/workflows/audio.yml']
+    paths: ['tts-texts.json', 'tools/make_audio.py', 'tools/loud.py', '.github/workflows/audio.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -32,4 +32,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
           git add audio
-          git diff --cached --quiet || (git commit -m "표준어 음성 파일 갱신" && git push)
+          git diff --cached --quiet || (git commit -m "표준어 음성 파일 갱신" && for i in 1 2 3 4; do git pull --rebase origin main && git push && break; sleep 15; done)
