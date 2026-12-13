@@ -1,4 +1,4 @@
-/* 중국어마스터의 지름길 6학년과정 데이터 (data.js 와 같은 형식) */
+/* 중국어마스터의 지름길 6학년 데이터 (data.js 와 같은 형식) */
 window.COURSE=(window.COURSE||[]).concat([
 {
 "stage": "11단계 · 6학년 상권",
@@ -1144,7 +1144,7 @@ window.COURSE=(window.COURSE||[]).concat([
 [
 [
 "汤姆是个聪明又调皮的孩子，最不喜欢上学和做家务。",
-"tāng mǔ shì gè cōng míng yòu tiáo pí de hái zi zuì bù xǐ huan shàng xué hé zuò jiā wù",
+"tāng mǔ shì gè cōng ming yòu tiáo pí de hái zi zuì bù xǐ huan shàng xué hé zuò jiā wù",
 "톰은 영리하고 장난꾸러기라서 학교에 가는 것과 집안일을 가장 싫어했어요."
 ],
 [
@@ -1280,7 +1280,7 @@ window.COURSE=(window.COURSE||[]).concat([
 ],
 [
 "但是，聪明的，你告诉我，我们的日子为什么一去不复返呢？",
-"dàn shì cōng míng de nǐ gào su wǒ wǒ men de rì zi wèi shén me yí qù bú fù fǎn ne",
+"dàn shì cōng ming de nǐ gào su wǒ wǒ men de rì zi wèi shén me yí qù bú fù fǎn ne",
 "그러나 영리한 그대여, 말해 다오. 우리의 날들은 왜 한번 가면 다시 돌아오지 않는가?"
 ],
 [
@@ -1294,7 +1294,7 @@ window.COURSE=(window.COURSE||[]).concat([
 "말없이 있을 때는 멍하니 뜬 두 눈앞으로 지나간다."
 ]
 ],
-"匆匆=cōngcōng=총총, 바쁘게;燕子=yànzi=제비;杨柳=yángliǔ=버드나무;枯=kū=시들다;谢=xiè=꽃이 지다;聪明=cōngmíng=영리하다;一去不复返=yíqùbúfùfǎn=한번 가면 다시 돌아오지 않다;水盆=shuǐpén=대야;饭碗=fànwǎn=밥그릇;默默=mòmò=말없이;凝然=níngrán=멍하니",
+"匆匆=cōngcōng=총총, 바쁘게;燕子=yànzi=제비;杨柳=yángliǔ=버드나무;枯=kū=시들다;谢=xiè=꽃이 지다;聪明=cōngming=영리하다;一去不复返=yíqùbúfùfǎn=한번 가면 다시 돌아오지 않다;水盆=shuǐpén=대야;饭碗=fànwǎn=밥그릇;默默=mòmò=말없이;凝然=níngrán=멍하니",
 [
 [
 "배비",

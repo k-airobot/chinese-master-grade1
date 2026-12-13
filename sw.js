@@ -1,5 +1,5 @@
-const CACHE='zh-master-1-v9';
-const FILES=['./','./index.html','./data.js','./data2.js','./data3.js','./data4.js','./data5.js','./data6.js','./data7.js','./data8.js','./data9.js','./privacy.html','./manifest.json','./icon-192.png','./icon-512.png'];
+const CACHE='zh-master-1-v10';
+const FILES=['./','./index.html','./data.js','./data2.js','./data3.js','./data4.js','./data5.js','./data6.js','./data7.js','./data8.js','./data9.js','./data10.js','./data11.js','./data12.js','./privacy.html','./manifest.json','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 const put=(req,res)=>{if(res&&res.ok){const cp=res.clone();caches.open(CACHE).then(c=>c.put(req,cp))}return res};

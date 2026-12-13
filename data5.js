@@ -1,4 +1,4 @@
-/* 중국어마스터의 지름길 5학년과정 데이터 (data.js 와 같은 형식) */
+/* 중국어마스터의 지름길 5학년 데이터 (data.js 와 같은 형식) */
 window.COURSE=(window.COURSE||[]).concat([
 {
 "stage": "9단계 · 5학년 상권",
@@ -214,12 +214,12 @@ window.COURSE=(window.COURSE||[]).concat([
 [
 [
 "战国时，赵国的蔺相如两次立了大功，被封为上卿，职位比大将廉颇还高。",
-"zhàn guó shí zhào guó de lìn xiāng rú liǎng cì lì le dà gōng bèi fēng wéi shàng qīng zhí wèi bǐ dà jiàng lián pǒ hái gāo",
+"zhàn guó shí zhào guó de lìn xiāng rú liǎng cì lì le dà gōng bèi fēng wéi shàng qīng zhí wèi bǐ dà jiàng lián pō hái gāo",
 "전국 시대 조나라의 인상여는 두 번 큰 공을 세워 상경이 되었고, 지위가 대장군 염파보다 높아졌어요."
 ],
 [
 "廉颇很不服气，说要当面给他难堪，蔺相如却处处躲着他。",
-"lián pǒ hěn bù fú qì shuō yào dāng miàn gěi tā nán kān lìn xiāng rú què chù chù duǒ zhe tā",
+"lián pō hěn bù fú qì shuō yào dāng miàn gěi tā nán kān lìn xiāng rú què chù chù duǒ zhe tā",
 "염파는 몹시 불복하며 그를 망신 주겠다고 했지만, 인상여는 늘 그를 피해 다녔어요."
 ],
 [
@@ -229,11 +229,11 @@ window.COURSE=(window.COURSE||[]).concat([
 ],
 [
 "廉颇听了非常惭愧，背着荆条去向蔺相如请罪，两人成了生死与共的好朋友。",
-"lián pǒ tīng le fēi cháng cán kuì bēi zhe jīng tiáo qù xiàng lìn xiāng rú qǐng zuì liǎng rén chéng le shēng sǐ yǔ gòng de hǎo péng you",
+"lián pō tīng le fēi cháng cán kuì bēi zhe jīng tiáo qù xiàng lìn xiāng rú qǐng zuì liǎng rén chéng le shēng sǐ yǔ gòng de hǎo péng you",
 "이 말을 들은 염파는 몹시 부끄러워 가시나무를 지고 인상여에게 사죄하러 갔고, 두 사람은 생사를 함께하는 친구가 되었어요."
 ]
 ],
-"蔺相如=lìnxiāngrú=인상여;立功=lìgōng=공을 세우다;封=fēng=봉하다;职位=zhíwèi=직위;廉颇=liánpǒ=염파;不服气=bùfúqì=불복하다;难堪=nánkān=난처하다, 망신;躲=duǒ=피하다;进攻=jìngōng=공격하다;闹不和=nàobùhé=다투다, 사이가 틀어지다;惭愧=cánkuì=부끄럽다;荆条=jīngtiáo=가시나무 가지;请罪=qǐngzuì=사죄하다;生死与共=shēngsǐyǔgòng=생사를 함께하다",
+"蔺相如=lìnxiāngrú=인상여;立功=lìgōng=공을 세우다;封=fēng=봉하다;职位=zhíwèi=직위;廉颇=liánpō=염파;不服气=bùfúqì=불복하다;难堪=nánkān=난처하다, 망신;躲=duǒ=피하다;进攻=jìngōng=공격하다;闹不和=nàobùhé=다투다, 사이가 틀어지다;惭愧=cánkuì=부끄럽다;荆条=jīngtiáo=가시나무 가지;请罪=qǐngzuì=사죄하다;生死与共=shēngsǐyǔgòng=생사를 함께하다",
 [
 [
 "负荆请罪",

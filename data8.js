@@ -1,4 +1,4 @@
-/* 중국어마스터의 지름길 중학 2학년과정 데이터 (data.js 와 같은 형식) */
+/* 중국어마스터의 지름길 중학 2학년 데이터 (data.js 와 같은 형식) */
 window.COURSE=(window.COURSE||[]).concat([
 {
 "stage": "3단계 · 중학 2학년 상권",
@@ -228,7 +228,7 @@ window.COURSE=(window.COURSE||[]).concat([
 "날은 저무는데 고향은 어디인가? 안개 낀 강물이 사람을 시름겹게 하네."
 ]
 ],
-"昔人=xīrén=옛사람;空余=kōngyú=덩그러니 남다;千载=qiānzài=천 년;悠悠=yōuyōu=아득하다;晴川=qíngchuān=맑은 강;历历=lìlì=또렷하다;萋萋=qīqī=우거지다;鹦鹉洲=yīngwǔzhōu=앵무주;乡关=xiāngguān=고향;烟波=yānbō=안개 낀 물결",
+"昔人=xīrén=옛사람;空余=kōngyú=덩그러니 남다;千载=qiānzǎi=천 년;悠悠=yōuyōu=아득하다;晴川=qíngchuān=맑은 강;历历=lìlì=또렷하다;萋萋=qīqī=우거지다;鹦鹉洲=yīngwǔzhōu=앵무주;乡关=xiāngguān=고향;烟波=yānbō=안개 낀 물결",
 [
 [
 "전설",
@@ -536,7 +536,7 @@ window.COURSE=(window.COURSE||[]).concat([
 ],
 [
 "设计者讲究亭台楼阁、假山池沼的配合，让游客无论站在哪里，眼前都是一幅完美的图画。",
-"shè jì zhě jiǎng jiū tíng tái lóu gé jiǎ shān chí zhǎo de pèi hé ràng yóu kè wú lùn zhàn zài nǎ li yǎn qián dōu shì yì fú wán měi de tú huà",
+"shè jì zhě jiǎng jiu tíng tái lóu gé jiǎ shān chí zhǎo de pèi hé ràng yóu kè wú lùn zhàn zài nǎ li yǎn qián dōu shì yì fú wán měi de tú huà",
 "설계자는 정자와 누각, 가산과 연못의 어울림을 따져서, 관광객이 어디에 서든 눈앞이 완벽한 그림이 되게 했다."
 ],
 [
@@ -546,11 +546,11 @@ window.COURSE=(window.COURSE||[]).concat([
 ],
 [
 "每一个角落都很讲究，连门窗上的雕刻都是精美的艺术品。",
-"měi yí gè jiǎo luò dōu hěn jiǎng jiū lián mén chuāng shàng de diāo kè dōu shì jīng měi de yì shù pǐn",
+"měi yí gè jiǎo luò dōu hěn jiǎng jiu lián mén chuāng shàng de diāo kè dōu shì jīng měi de yì shù pǐn",
 "구석구석까지 공을 들여서, 문과 창의 조각까지도 정교한 예술품이다."
 ]
 ],
-"园林=yuánlín=정원;代表=dàibiǎo=대표;甲天下=jiǎtiānxià=천하제일;讲究=jiǎngjiū=신경 쓰다, 따지다;假山=jiǎshān=가산(인공 산);池沼=chízhǎo=연못;配合=pèihé=어울리다;无论=wúlùn=~을 막론하고;走廊=zǒuláng=회랑;景致=jǐngzhì=풍경;丰富=fēngfù=풍부하다;角落=jiǎoluò=구석;雕刻=diāokè=조각;艺术品=yìshùpǐn=예술품",
+"园林=yuánlín=정원;代表=dàibiǎo=대표;甲天下=jiǎtiānxià=천하제일;讲究=jiǎngjiu=신경 쓰다, 따지다;假山=jiǎshān=가산(인공 산);池沼=chízhǎo=연못;配合=pèihé=어울리다;无论=wúlùn=~을 막론하고;走廊=zǒuláng=회랑;景致=jǐngzhì=풍경;丰富=fēngfù=풍부하다;角落=jiǎoluò=구석;雕刻=diāokè=조각;艺术品=yìshùpǐn=예술품",
 [
 [
 "无论…都…",

@@ -1,4 +1,4 @@
-/* 중국어마스터의 지름길 중학 3학년과정 데이터 (data.js 와 같은 형식) */
+/* 중국어마스터의 지름길 중학 3학년 데이터 (data.js 와 같은 형식) */
 window.COURSE=(window.COURSE||[]).concat([
 {
 "stage": "5단계 · 중학 3학년 상권",
@@ -546,11 +546,11 @@ window.COURSE=(window.COURSE||[]).concat([
 ],
 [
 "刘姥姥其实很聪明，她用自己的方式，让大家都喜欢上了她。",
-"liú lǎo lao qí shí hěn cōng míng tā yòng zì jǐ de fāng shì ràng dà jiā dōu xǐ huan shàng le tā",
+"liú lǎo lao qí shí hěn cōng ming tā yòng zì jǐ de fāng shì ràng dà jiā dōu xǐ huan shàng le tā",
 "유 할머니는 사실 아주 영리해서, 자기 방식으로 모두가 자기를 좋아하게 만들었다."
 ]
 ],
-"姥姥=lǎolao=할머니;乡下=xiāngxia=시골;老太太=lǎotàitai=할머니;贾府=jiǎfǔ=가씨 집안;新鲜=xīnxiān=신기하다;故意=gùyì=일부러;食量=shíliàng=먹는 양;母猪=mǔzhū=암퇘지;抬头=táitóu=고개를 들다;哈哈大笑=hāhādàxiào=깔깔 웃다;肚子疼=dǔziténg=배가 아프다;喷=pēn=뿜다;聪明=cōngmíng=영리하다;方式=fāngshì=방식",
+"姥姥=lǎolao=할머니;乡下=xiāngxia=시골;老太太=lǎotàitai=할머니;贾府=jiǎfǔ=가씨 집안;新鲜=xīnxiān=신기하다;故意=gùyì=일부러;食量=shíliàng=먹는 양;母猪=mǔzhū=암퇘지;抬头=táitóu=고개를 들다;哈哈大笑=hāhādàxiào=깔깔 웃다;肚子疼=dǔziténg=배가 아프다;喷=pēn=뿜다;聪明=cōngming=영리하다;方式=fāngshì=방식",
 [
 [
 "笑得…",
