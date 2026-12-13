@@ -26,6 +26,7 @@ jobs:
           cd app
           npm install --no-audit --no-fund
           mkdir -p www
+          
           cp -r ../index.html ../data.js ../data2.js ../data3.js ../privacy.html ../manifest.json ../icon-192.png ../icon-512.png ../audio www/
       - name: 안드로이드 프로젝트 만들기
         run: |
