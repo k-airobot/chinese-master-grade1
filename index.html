@@ -188,7 +188,8 @@ function streak(){const S=new Set(st.days);let d=new Date(),n=0;if(!S.has(dstr(d
 function applySize(){document.body.style.zoom=set.size}
 
 /* 소리: 앱=휴대폰 TTS(구글 음성), 웹=브라우저 음성. 없으면 녹음 파일 */
-let AIDX=null,zhVoice=null,koVoice=null,nZh=false,nKo=false,endCur=null,playing=false;
+let AIDX=null,zhVoice=null,koVoice=null,nZh=false,nKo=false,endCur=null,playing=false,stopP=null;
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const aud=new Audio();aud.preload='auto';
 fetch('audio/index.json').then(r=>r.ok?r.json():null).then(j=>{AIDX=j}).catch(()=>{});
 function voices(){try{const v=speechSynthesis.getVoices(),f=l=>v.find(x=>x.lang.replace('_','-').toLowerCase().startsWith(l));zhVoice=f('zh-cn')||f('cmn')||f('zh');koVoice=f('ko')}catch(e){}}
@@ -201,16 +202,18 @@ function playFile(name,rate){return new Promise((res,rej)=>{finish();endCur=res;
  aud.src='audio/'+name;aud.playbackRate=rate;try{aud.preservesPitch=true}catch(e){}const p=aud.play();if(p&&p.catch)p.catch(()=>{endCur=null;rej('err')})})}
 function speak(text,rate=0.85,lang='zh-CN'){
  const zh=lang.startsWith('zh');
- if(zh&&useRec()&&AIDX&&AIDX[text])return playFile(AIDX[text],rate<0.8?0.75:rate<0.95?0.9:1).catch(()=>devSpeak(text,rate,lang));
+ if(zh&&useRec()&&AIDX&&AIDX[text])return playFile(AIDX[text],[...text].length<=2?1:rate<0.8?0.75:rate<0.95?0.9:1).catch(()=>devSpeak(text,rate,lang));
  return devSpeak(text,rate,lang)}
 function devSpeak(text,rate,lang){
  if(NATIVE&&PL.TextToSpeech&&(lang.startsWith('zh')?nZh:nKo))return new Promise(res=>{finish();endCur=res;const my=res;
-  PL.TextToSpeech.speak({text,lang,rate:rate*0.95,pitch:1,volume:1,category:'playback'}).then(()=>{if(endCur===my)finish()},()=>{if(endCur===my)finish()})});
+  const short=[...text].length<=2,r=short?Math.max(rate,0.85):rate;
+  Promise.resolve(stopP).then(()=>stopP?wait(120):0).then(()=>{stopP=null;if(endCur!==my)return;
+  PL.TextToSpeech.speak({text,lang,rate:r*0.95,pitch:1,volume:1,category:'playback'}).then(()=>{if(endCur===my)finish()},()=>{if(endCur===my)finish()})})});
  return new Promise(res=>{try{finish();endCur=res;speechSynthesis.cancel();
-  const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate;const v=lang.startsWith('ko')?koVoice:zhVoice;if(v)u.voice=v;u.onend=()=>{if(endCur===res)finish()};u.onerror=u.onend;
+  const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=[...text].length<=2?Math.max(rate,0.85):rate;const v=lang.startsWith('ko')?koVoice:zhVoice;if(v)u.voice=v;u.onend=()=>{if(endCur===res)finish()};u.onerror=u.onend;
   setTimeout(()=>{try{speechSynthesis.speak(u)}catch(e){finish()}},80);
   setTimeout(()=>{if(endCur===res)finish()},2500+text.length*450/rate)}catch(e){res()}})}
-function stopSpeak(){playing=false;try{aud.pause()}catch(e){}try{speechSynthesis.cancel()}catch(e){}try{NATIVE&&PL.TextToSpeech&&PL.TextToSpeech.stop()}catch(e){}finish()}
+function stopSpeak(){playing=false;try{aud.pause()}catch(e){}try{speechSynthesis.cancel()}catch(e){}try{if(NATIVE&&PL.TextToSpeech)stopP=PL.TextToSpeech.stop().catch(()=>{})}catch(e){}finish()}
 const say=(t,r,l)=>speak(t,r,l).catch(()=>{});
 async function sayAll(list,r){for(const t of list){if(!playing)return;await say(t,r)}}
 const SLOW=()=>set.rate==='slow'?0.7:0.85;
@@ -364,9 +367,10 @@ function quiz(L){
    <p class="muted" id="hk" hidden>${esc(Q.k)}</p>
    <div class="opts">${Q.o.map((o,j)=>`<button class="${/[가-힣]/.test(o)||/^[a-züÀ-ɏ\s]+$/i.test(o)?'':'zh'}" data-o="${j}">${esc(o)}</button>`).join('')}</div>
    <p id="fb" style="font-weight:700;min-height:26px"></p></div>`;
-  const ask=async()=>{stopSpeak();playing=true;await sayAll([].concat(Q.say),0.85);if(Q.l)await sayAll([Q.l],0.7);playing=false};ask();
+  const word=async()=>{for(let i=0;i<2;i++){if(!playing)return;await wait(i?700:250);if(playing)await say(Q.l,0.85)}};
+  const ask=async()=>{stopSpeak();playing=true;await sayAll([].concat(Q.say),0.85);if(Q.l)await word();playing=false};ask();
   $('#rep').onclick=ask;
-  if(Q.l)$('#lis').onclick=()=>{stopSpeak();say(Q.l,0.7)};
+  if(Q.l)$('#lis').onclick=async()=>{stopSpeak();playing=true;await word();playing=false};
   $('#hint').onclick=()=>{$('#hk').hidden=false};
   document.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{
    const v=Q.o[+b.dataset.o],ok=v===Q.a;if(ok)right++;

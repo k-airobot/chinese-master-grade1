@@ -22,6 +22,9 @@ def gain_for(path):
 def normalize(src, out):
     """src(wav 또는 mp3)를 크기를 맞춰 mp3(out)로 쓴다. 키운 dB를 돌려준다."""
     g = gain_for(src)
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src, '-af', f'volume={g:.2f}dB,alimiter=limit=0.85:level=false',
+    d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src],
+                             capture_output=True, text=True).stdout or 0)
+    pad = ',adelay=300:all=1,apad=pad_dur=0.25' if d < 1.5 else ''  # 짧은 낱말: 휴대폰이 첫소리를 먹지 않게 앞뒤에 쉼
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src, '-af', f'volume={g:.2f}dB,alimiter=limit=0.85:level=false{pad}',
                     '-ac', '1', '-ar', '24000', '-b:a', '48k', out], check=True)
     return g
