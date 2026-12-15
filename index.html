@@ -128,13 +128,18 @@ textarea{min-height:110px;resize:vertical;font-size:13px}
 </head>
 <body>
 <header class="top" id="top"></header>
-<main class="wrap" id="app"><p class="muted">불러오는 중…</p></main>
+<main class="wrap" id="app"><p class="muted">…</p></main>
 <nav class="bottom" id="nav">
- <button data-nav="today"><span class="i">今</span>오늘</button>
- <button data-nav="course"><span class="i">课</span>과정</button>
- <button data-nav="listen"><span class="i">听</span>듣기</button>
- <button data-nav="me"><span class="i">我</span>나</button>
+ <button data-nav="today"><span class="i">今</span><span data-t="오늘|Today">오늘</span></button>
+ <button data-nav="course"><span class="i">课</span><span data-t="과정|Courses">과정</span></button>
+ <button data-nav="listen"><span class="i">听</span><span data-t="듣기|Listen">듣기</span></button>
+ <button data-nav="me"><span class="i">我</span><span data-t="나|Me">나</span></button>
 </nav>
+<script>/* 화면 언어: 설정에 있으면 그것, 없으면 휴대폰 언어(한국어가 아니면 영어) */
+window.LANG=(function(){try{const o=JSON.parse(localStorage.getItem('zh-master-settings-v1')||'{}');if(o.lang==='ko'||o.lang==='en')return o.lang}catch(e){}return /^ko/i.test(navigator.language||'ko')?'ko':'en'})();
+document.documentElement.lang=LANG;
+if(LANG==='en')['data','data2','data3','data4','data5','data6','data7','data8','data9','data10','data11','data12'].forEach(n=>document.write('<script src="en/'+n+'.en.js" onerror="0"><\/script>'));
+</script>
 <script src="data.js"></script>
 <script src="data2.js"></script>
 <script src="data3.js"></script>
@@ -157,20 +162,24 @@ const isP=c=>/[\s，。！？、；：“”‘’《》（）…—,.!?;:"'()\-
 const shuffle=a=>{a=a.slice();for(let j=a.length-1;j>0;j--){const r=Math.floor(Math.random()*(j+1));[a[j],a[r]]=[a[r],a[j]]}return a};
 const CAP=window.Capacitor,NATIVE=!!(CAP&&CAP.isNativePlatform&&CAP.isNativePlatform());
 const PL=NATIVE?CAP.Plugins:{};
+const EN=window.LANG==='en';const T=(k,e)=>EN?e:k;const ML=EN?'en-US':'ko-KR';
+const ENX=window.EN||{},ENU=window.EN_UNIT||{};
+const stageName=s=>!EN?s:s.replace(/^(\d+)단계 · /,'Stage $1 · ').replace('중학 ','Middle School ').replace('고등 ','High School ').replace(/(\d)학년/,'Grade $1').replace(' 상권',', Book 1').replace(' 하권',', Book 2');
 
 /* 과정 만들기 */
-const STAGES=(window.COURSE||[]).map(s=>s.stage);
-const LV=si=>/고등/.test(STAGES[si])?'h':/중학/.test(STAGES[si])?'m':'e';
-const TRACK={e:{name:'초등',full:'초등 1~6학년'},m:{name:'중학',full:'중학 1~3학년'},h:{name:'고등',full:'고등 1~3학년'}};
+const STAGES0=(window.COURSE||[]).map(s=>s.stage),STAGES=STAGES0.map(stageName);
+const LV=si=>/고등/.test(STAGES0[si])?'h':/중학/.test(STAGES0[si])?'m':'e';
+const TRACK=EN?{e:{name:'Elementary',full:'Elementary 1–6',btn:'Elementary<small><br>Grades 1–6</small>'},m:{name:'Middle School',full:'Middle School 1–3',btn:'Middle School<small><br>Grades 1–3</small>'},h:{name:'High School',full:'High School 1–3',btn:'High School<small><br>Grades 1–3</small>'}}
+ :{e:{name:'초등',full:'초등 1~6학년'},m:{name:'중학',full:'중학 1~3학년'},h:{name:'고등',full:'고등 1~3학년'}};
 const ALL=[];
 (window.COURSE||[]).forEach((s,si)=>{const start=ALL.length;
- s.units.forEach(u=>u.lessons.forEach(a=>ALL.push({id:a[0],title:a[1],ko:a[2],src:a[3],unit:u.name,stage:si,lv:LV(si),
-  lines:a[4].map(x=>({zh:x[0],py:x[1],ko:x[2]})),
-  words:a[5].split(';').map(w=>{const f=w.split('=');return {h:f[0],py:f[1],ko:f[2],ex:f[3]||''}}),
-  grammar:a[6]||[]})));
+ s.units.forEach(u=>u.lessons.forEach(a=>{const e=EN&&ENX[a[0]];ALL.push({id:a[0],title:a[1],ko:e?e.t:a[2],src:e&&e.s||a[3],unit:EN&&ENU[u.name]||u.name,stage:si,lv:LV(si),
+  lines:a[4].map((x,i)=>({zh:x[0],py:x[1],ko:e&&e.l[i]||x[2]})),
+  words:a[5].split(';').map((w,i)=>{const f=w.split('='),ew=e&&e.w[i];return {h:f[0],py:f[1],ko:ew?ew[0]:f[2],ex:ew&&ew[1]||f[3]||''}}),
+  grammar:e&&e.g||a[6]||[]})}));
  const part=ALL.slice(start),seen=new Set(),words=[];
  part.forEach(l=>l.words.forEach(w=>{if(!seen.has(w.h)){seen.add(w.h);words.push(w)}}));
- ALL.push({id:'R'+part[0].id.split('-')[0],title:'총정리 평가',ko:s.stage.split('·')[1].trim()+' 전체',src:'',unit:'총정리',stage:si,lv:LV(si),review:true,n:10,
+ ALL.push({id:'R'+part[0].id.split('-')[0],title:T('총정리 평가','Stage Review'),ko:T(s.stage.split('·')[1].trim()+' 전체','All of '+STAGES[si].split('·')[1].trim()),src:'',unit:T('총정리','Review'),stage:si,lv:LV(si),review:true,n:10,
   lines:part.map(l=>Object.assign({from:l.title},l.lines[0])),words,grammar:[]});
 });
 const lessonById=id=>ALL.find(l=>l.id===id);
@@ -178,7 +187,7 @@ const lessonById=id=>ALL.find(l=>l.id===id);
 /* 저장: 진도 + 공부한 날 */
 let st={passed:{},tries:{},days:[]};
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.passed)st={passed:s.passed,tries:s.tries||{},days:s.days||[]}}catch(e){}
-let set={track:'e',voice:localStorage.getItem('zh-voice')||'device',size:1,rate:'slow',notify:false,time:'20:00'};
+let set={lang:window.LANG,track:'e',voice:localStorage.getItem('zh-voice')||'device',size:1,rate:'slow',notify:false,time:'20:00'};
 try{Object.assign(set,JSON.parse(localStorage.getItem(SKEY)||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const saveSet=()=>{try{localStorage.setItem(SKEY,JSON.stringify(set))}catch(e){}};
@@ -192,9 +201,9 @@ let AIDX=null,zhVoice=null,koVoice=null,nZh=false,nKo=false,endCur=null,playing=
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const aud=new Audio();aud.preload='auto';
 fetch('audio/index.json').then(r=>r.ok?r.json():null).then(j=>{AIDX=j}).catch(()=>{});
-function voices(){try{const v=speechSynthesis.getVoices(),f=l=>v.find(x=>x.lang.replace('_','-').toLowerCase().startsWith(l));zhVoice=f('zh-cn')||f('cmn')||f('zh');koVoice=f('ko')}catch(e){}}
+function voices(){try{const v=speechSynthesis.getVoices(),f=l=>v.find(x=>x.lang.replace('_','-').toLowerCase().startsWith(l));zhVoice=f('zh-cn')||f('cmn')||f('zh');koVoice=EN?(f('en-us')||f('en')):f('ko')}catch(e){}}
 if(NATIVE&&PL.TextToSpeech){PL.TextToSpeech.isLanguageSupported({lang:'zh-CN'}).then(r=>{nZh=!!r.supported;refresh()}).catch(()=>{});
- PL.TextToSpeech.isLanguageSupported({lang:'ko-KR'}).then(r=>{nKo=!!r.supported}).catch(()=>{})}
+ PL.TextToSpeech.isLanguageSupported({lang:ML}).then(r=>{nKo=!!r.supported}).catch(()=>{})}
 const hasDevZh=()=>NATIVE?nZh:!!zhVoice;
 const useRec=()=>set.voice==='rec'||!hasDevZh();
 function finish(){const f=endCur;endCur=null;if(f)f()}
@@ -219,8 +228,8 @@ async function sayAll(list,r){for(const t of list){if(!playing)return;await say(
 const SLOW=()=>set.rate==='slow'?0.7:0.85;
 try{voices();speechSynthesis.onvoiceschanged=()=>{voices();refresh()}}catch(e){}
 function soundNotice(){const ua=navigator.userAgent;
- if(!NATIVE&&/KAKAOTALK|NAVER|Instagram|FBAN|FBAV|Line\//i.test(ua))return '카카오톡·네이버 앱 안에서는 녹음 음성으로 들려 드려요. 더 또렷한 휴대폰 음성으로 들으려면 오른쪽 위 메뉴에서 <b>다른 브라우저로 열기</b>를 누르거나 앱을 설치하세요.';
- if(!hasDevZh()&&!AIDX)return '이 휴대폰에 중국어 음성이 없어요. 설정 → 텍스트 음성 변환(TTS) → Google 음성 엔진에서 <b>중국어(중국)</b> 음성 데이터를 설치해 주세요.';
+ if(!NATIVE&&/KAKAOTALK|NAVER|Instagram|FBAN|FBAV|Line\//i.test(ua))return T('카카오톡·네이버 앱 안에서는 녹음 음성으로 들려 드려요. 더 또렷한 휴대폰 음성으로 들으려면 오른쪽 위 메뉴에서 <b>다른 브라우저로 열기</b>를 누르거나 앱을 설치하세요.','Inside this in-app browser you will hear recorded audio. For the clearer phone voice, choose <b>Open in another browser</b> from the menu, or install the app.');
+ if(!hasDevZh()&&!AIDX)return T('이 휴대폰에 중국어 음성이 없어요. 설정 → 텍스트 음성 변환(TTS) → Google 음성 엔진에서 <b>중국어(중국)</b> 음성 데이터를 설치해 주세요.','This phone has no Chinese voice. Go to Settings → Text-to-speech → Google speech engine and install the <b>Chinese (China)</b> voice data.');
  return ''}
 
 /* 田字格 문장 */
@@ -233,14 +242,14 @@ const unlocked=l=>{const i=idx(l.id);return i===0||ALL[i-1].lv!==l.lv||st.passed
 const TR=()=>TRACK[set.track]?set.track:'e';
 const TALL=()=>ALL.filter(l=>l.lv===TR());
 const nextL=()=>TALL().find(l=>st.passed[l.id]==null)||null;
-function trackSeg(){return `<div class="seg trk" role="tablist" aria-label="과정 고르기">${Object.keys(TRACK).map(k=>{const ls=ALL.filter(l=>l.lv===k&&!l.review),d=ls.filter(l=>st.passed[l.id]!=null).length;return `<button data-trk="${k}" class="${TR()===k?'cur':''}">${TRACK[k].full}<small><br>${d}/${ls.length}과</small></button>`}).join('')}</div>`}
+function trackSeg(){return `<div class="seg trk" role="tablist" aria-label="${T('과정 고르기','Choose a course')}">${Object.keys(TRACK).map(k=>{const ls=ALL.filter(l=>l.lv===k&&!l.review),d=ls.filter(l=>st.passed[l.id]!=null).length;return `<button data-trk="${k}" class="${TR()===k?'cur':''}">${TRACK[k].btn||TRACK[k].full}<small><br>${d}/${ls.length}${T('과','')}</small></button>`}).join('')}</div>`}
 function bindTrack(f){document.querySelectorAll('[data-trk]').forEach(b=>b.onclick=()=>{if(set.track===b.dataset.trk)return;set.track=b.dataset.trk;saveSet();view.tab=null;stopSpeak();f()})}
 
 /* 화면 틀: 위 제목줄 + 아래 탭 */
 let view={page:'today',tab:null,id:null,step:0};
 function frame(title,sub,back){document.body.classList.toggle('lessonpage',!!back);
- $('#top').innerHTML=back?`<button class="back" id="tback" aria-label="뒤로">←</button><h1>${title}${sub?`<small>${sub}</small>`:''}</h1>`
-  :`<span class="logo" aria-hidden="true">中</span><h1>중국어마스터의 지름길<small>중국 어문 · ${TRACK[TR()].full} · ${TALL().filter(l=>!l.review).length}과</small></h1>`;
+ $('#top').innerHTML=back?`<button class="back" id="tback" aria-label="${T('뒤로','Back')}">←</button><h1>${title}${sub?`<small>${sub}</small>`:''}</h1>`
+  :`<span class="logo" aria-hidden="true">中</span><h1>${T('중국어마스터의 지름길','Chinese Master Shortcut')}<small>${T('중국 어문','Chinese Yuwen')} · ${TRACK[TR()].full} · ${TALL().filter(l=>!l.review).length}${T('과',' lessons')}</small></h1>`;
  if(back)$('#tback').onclick=back;
  document.querySelectorAll('[data-nav]').forEach(b=>b.classList.toggle('cur',b.dataset.nav===view.page));
  window.scrollTo(0,0)}
@@ -254,23 +263,23 @@ function today(){view.page='today';frame();
  const first=(L||TA[0]).lines[0];
  $('#app').innerHTML=`${n?`<p class="card notice">${n}</p>`:''}${trackSeg()}
  <section class="hero">
-  <span class="label">${L?'오늘의 한 과':'과정 완료'}</span>
-  <p class="muted" style="margin:10px 0 0">${L?esc(STAGES[L.stage])+' · '+esc(L.unit):TRACK[TR()].full+' 과정을 모두 통과했습니다'}</p>
+  <span class="label">${L?T('오늘의 한 과','Today\'s lesson'):T('과정 완료','Course complete')}</span>
+  <p class="muted" style="margin:10px 0 0">${L?esc(STAGES[L.stage])+' · '+esc(L.unit):T(TRACK[TR()].full+' 과정을 모두 통과했습니다','You have passed all of '+TRACK[TR()].full)}</p>
   <h2 style="margin:2px 0 0"><span class="zh">${L?esc(L.review?'总复习':L.title):'恭喜你！'}</span> <span class="muted" style="font-size:17px">${L?esc(L.ko):''}</span></h2>
   <div class="sentbox">${sent(first,[...first.zh].length>8?38:54)}</div>
-  <p style="margin:0 0 14px">${L?(L.review?'이 단계에서 배운 단어로 10문제. 8개 이상 맞히면 다음 단계로 넘어갑니다.':'구절 공부 → 낭송·따라 읽기 → 질문 5개. 4개 이상(80%) 맞히면 통과!'):(TR()==='e'?'위에서 중학 과정을 골라 이어서 공부하세요.':TR()==='m'?'위에서 고등 과정을 골라 이어서 공부하세요.':'매일 듣기로 복습하며 배운 글을 오래 간직하세요.')}</p>
-  <div class="row">${L?`<button class="pri big" data-go="${L.id}" style="flex:1">오늘 공부 시작</button>`:''}<button class="big" id="hear" aria-label="첫 구절 듣기">🔊</button></div>
+  <p style="margin:0 0 14px">${L?(L.review?T('이 단계에서 배운 단어로 10문제. 8개 이상 맞히면 다음 단계로 넘어갑니다.','10 questions on the words of this stage. Get 8 or more right to move on.'):T('구절 공부 → 낭송·따라 읽기 → 질문 5개. 4개 이상(80%) 맞히면 통과!','Study the text → listen and read aloud → 5 questions. Get 4 or more (80%) right to pass!')):(TR()==='e'?T('위에서 중학 과정을 골라 이어서 공부하세요.','Choose Middle School above to keep going.'):TR()==='m'?T('위에서 고등 과정을 골라 이어서 공부하세요.','Choose High School above to keep going.'):T('매일 듣기로 복습하며 배운 글을 오래 간직하세요.','Keep reviewing with Daily Listening so the texts stay with you.'))}</p>
+  <div class="row">${L?`<button class="pri big" data-go="${L.id}" style="flex:1">${T('오늘 공부 시작','Start lesson')}</button>`:''}<button class="big" id="hear" aria-label="${T('첫 구절 듣기','Play the first line')}">🔊</button></div>
  </section>
  <div class="stats">
-  <div class="stat"><b>🔥 ${streak()}</b><span>연속 학습(일)</span></div>
-  <div class="stat"><b>${done}</b><span>통과한 과</span></div>
-  <div class="stat"><b>${Math.max(0,TA.length-done)}</b><span>남은 과</span></div>
+  <div class="stat"><b>🔥 ${streak()}</b><span>${T('연속 학습(일)','Day streak')}</span></div>
+  <div class="stat"><b>${done}</b><span>${T('통과한 과','Passed')}</span></div>
+  <div class="stat"><b>${Math.max(0,TA.length-done)}</b><span>${T('남은 과','To go')}</span></div>
  </div>
- <div class="card"><div class="row" style="justify-content:space-between"><b>전체 진도</b><span class="muted">${Math.round(done/TA.length*100)}%</span></div>
+ <div class="card"><div class="row" style="justify-content:space-between"><b>${T('전체 진도','Overall progress')}</b><span class="muted">${Math.round(done/TA.length*100)}%</span></div>
   <div class="meter"><i style="width:${done/TA.length*100}%"></i></div>
-  <p class="muted" style="margin:8px 0 0">하루 한 과면 약 ${Math.max(0,TA.length-done)}일 뒤에 ${{e:'6학년',m:'중학 3학년',h:'고등 3학년'}[TR()]} 과정을 마칩니다.</p></div>
- <button class="card" id="tolisten" style="width:100%;text-align:left;display:flex;gap:14px;align-items:center;min-height:76px"><span class="zh" style="font-size:30px;color:var(--red)">听</span><span><b>매일 듣기</b><br><span class="muted">배운 문장을 연속으로 들으며 따라 말하기</span></span></button>
- ${!NATIVE&&/Android/i.test(navigator.userAgent)?`<a class="card" href="${APK}" style="display:flex;gap:14px;align-items:center;color:inherit;text-decoration:none"><span style="font-size:28px">📱</span><span><b>앱으로 설치하기</b><br><span class="muted">휴대폰 음성으로 또렷하게, 인터넷 없이도 공부</span></span></a>`:''}`;
+  <p class="muted" style="margin:8px 0 0">${T(`하루 한 과면 약 ${Math.max(0,TA.length-done)}일 뒤에 ${{e:'6학년',m:'중학 3학년',h:'고등 3학년'}[TR()]} 과정을 마칩니다.`,`At one lesson a day you will finish ${{e:'Grade 6',m:'Middle School Grade 3',h:'High School Grade 3'}[TR()]} in about ${Math.max(0,TA.length-done)} days.`)}</p></div>
+ <button class="card" id="tolisten" style="width:100%;text-align:left;display:flex;gap:14px;align-items:center;min-height:76px"><span class="zh" style="font-size:30px;color:var(--red)">听</span><span><b>${T('매일 듣기','Daily Listening')}</b><br><span class="muted">${T('배운 문장을 연속으로 들으며 따라 말하기','Listen to the lines you learned and repeat after them')}</span></span></button>
+ ${!NATIVE&&/Android/i.test(navigator.userAgent)?`<a class="card" href="${APK}" style="display:flex;gap:14px;align-items:center;color:inherit;text-decoration:none"><span style="font-size:28px">📱</span><span><b>${T('앱으로 설치하기','Install the app')}</b><br><span class="muted">${T('휴대폰 음성으로 또렷하게, 인터넷 없이도 공부','Clear phone voice, study even offline')}</span></span></a>`:''}`;
  document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>lesson(b.dataset.go,0));
  $('#hear').onclick=()=>{stopSpeak();say(first.zh,SLOW())};
  $('#tolisten').onclick=()=>go('listen');bindTrack(today)}
@@ -282,31 +291,31 @@ function course(){view.page='course';frame();
  let list='',cur='';
  const ls=ALL.filter(l=>l.stage===view.tab),pd=ls.filter(l=>st.passed[l.id]!=null).length;
  ls.forEach(l=>{if(l.unit!==cur){if(cur)list+='</div>';cur=l.unit;list+=`<div class="unit">${esc(cur)}</div><div class="lessons">`}list+=card(l)});list+='</div>';
- $('#app').innerHTML=`${trackSeg()}<nav class="chips" aria-label="단계">${chips}</nav>
- <div class="card" style="margin-top:8px"><div class="row" style="justify-content:space-between"><b>${esc(STAGES[view.tab])}</b><span class="muted">${pd} / ${ls.length}과 통과</span></div><div class="meter"><i style="width:${pd/ls.length*100}%"></i></div></div>${list}`;
+ $('#app').innerHTML=`${trackSeg()}<nav class="chips" aria-label="${T('단계','Stages')}">${chips}</nav>
+ <div class="card" style="margin-top:8px"><div class="row" style="justify-content:space-between"><b>${esc(STAGES[view.tab])}</b><span class="muted">${pd} / ${ls.length} ${T('과 통과','passed')}</span></div><div class="meter"><i style="width:${pd/ls.length*100}%"></i></div></div>${list}`;
  document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>lesson(b.dataset.go,0));
  document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{view.tab=+b.dataset.tab;course()});bindTrack(course);
  const c=document.querySelector('.chips .cur');if(c)c.scrollIntoView({inline:'center',block:'nearest'});window.scrollTo(0,0);
  const g=document.querySelector('.les .go');if(g)g.closest('.les').scrollIntoView({block:'center'})}
 function card(l){const p=st.passed[l.id],u=unlocked(l);
  return `<button class="les" data-go="${esc(l.id)}" ${u?'':'disabled'}><span class="t zh">${esc(l.review?'总复习':l.title)}</span><span class="s"><b>${esc(l.ko)}</b><br><span class="muted">${esc(l.src||l.unit)}</span></span>
- ${p!=null?`<span class="stamp" aria-label="통과 ${p}%">过<small>${p}%</small></span>`:u?'<span class="go">학습</span>':'<span class="lock" aria-label="잠김">🔒</span>'}</button>`}
+ ${p!=null?`<span class="stamp" aria-label="${T('통과','Passed')} ${p}%">过<small>${p}%</small></span>`:u?`<span class="go">${T('학습','Study')}</span>`:`<span class="lock" aria-label="${T('잠김','Locked')}">🔒</span>`}</button>`}
 
 /* 과 화면 */
 function lesson(id,step){stopSpeak();const L=lessonById(id);if(!L)return go('course');view.page='lesson';view.id=id;view.step=step;studied();
  frame(`<span class="zh">${esc(L.review?'总复习':L.title)}</span>`,esc(L.ko)+' · '+esc(STAGES[L.stage]+' · '+L.unit)+(L.src?' · '+esc(L.src):''),()=>{stopSpeak();go(view.from||'course')});
- const names=L.review?[['훑어보기','①'],['낭송 듣기','②'],['총정리 평가','③']]:[['구절 공부','①'],['낭송·따라 읽기','②'],['질문 평가','③']];
+ const names=EN?(L.review?[['Overview','①'],['Listen','②'],['Review quiz','③']]:[['Study','①'],['Read aloud','②'],['Quiz','③']]):(L.review?[['훑어보기','①'],['낭송 듣기','②'],['총정리 평가','③']]:[['구절 공부','①'],['낭송·따라 읽기','②'],['질문 평가','③']]);
  $('#app').innerHTML=`<nav class="steps">${names.map((n,k)=>`<button data-s="${k}" class="${k===step?'cur':k<step?'done':''}"><b>${n[1]}</b>${n[0]}</button>`).join('')}</nav><div id="body"></div>`;
  document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>lesson(id,+b.dataset.s));
  [study,read,quiz][step](L);window.scrollTo(0,0)}
 
 function study(L){
  $('#body').innerHTML=L.lines.map((l,k)=>`<div class="card">${l.from?`<p class="muted" style="margin:0 0 6px">「${esc(l.from)}」</p>`:''}${sent(l)}<div class="ko">${esc(l.ko)}</div>
-  <div class="row" style="margin-top:10px"><button data-k="${k}" data-r="0.7">🔊 천천히</button><button data-k="${k}" data-r="0.95">🔊 보통 속도</button></div></div>`).join('')+
- `<h3>${L.review?'이 단계의 단어 ('+L.words.length+'개)':'새 단어'}</h3><div class="card"><table><thead><tr><th>한자</th><th>병음</th><th>뜻</th>${L.review?'':'<th>예</th>'}</tr></thead><tbody>${L.words.map(w=>`<tr><td class="h zh"><button class="ghost" style="font-size:inherit;min-height:0;padding:0;color:var(--ink)" data-w="${esc(w.h)}">${esc(w.h)}</button></td><td class="p">${esc(w.py)}</td><td>${esc(w.ko)}</td>${L.review?'':`<td class="muted">${esc(w.ex)}</td>`}</tr>`).join('')}</tbody></table>
- <p class="muted">한자를 누르면 소리가 나옵니다.</p></div>
- ${L.grammar.length?'<h3>문법 포인트</h3>'+L.grammar.map(g=>`<div class="gram"><b>${esc(g[0])}</b>${esc(g[1])}</div>`).join(''):''}
- <button class="pri big" id="nx" style="width:100%;margin-top:22px">다음: ${L.review?'낭송 듣기':'낭송·따라 읽기'} →</button>`;
+  <div class="row" style="margin-top:10px"><button data-k="${k}" data-r="0.7">🔊 ${T('천천히','Slow')}</button><button data-k="${k}" data-r="0.95">🔊 ${T('보통 속도','Normal')}</button></div></div>`).join('')+
+ `<h3>${L.review?T('이 단계의 단어 ('+L.words.length+'개)','Words in this stage ('+L.words.length+')'):T('새 단어','New words')}</h3><div class="card"><table><thead><tr><th>${T('한자','Hanzi')}</th><th>${T('병음','Pinyin')}</th><th>${T('뜻','Meaning')}</th>${L.review?'':`<th>${T('예','Example')}</th>`}</tr></thead><tbody>${L.words.map(w=>`<tr><td class="h zh"><button class="ghost" style="font-size:inherit;min-height:0;padding:0;color:var(--ink)" data-w="${esc(w.h)}">${esc(w.h)}</button></td><td class="p">${esc(w.py)}</td><td>${esc(w.ko)}</td>${L.review?'':`<td class="muted">${esc(w.ex)}</td>`}</tr>`).join('')}</tbody></table>
+ <p class="muted">${T('한자를 누르면 소리가 나옵니다.','Tap a character to hear it.')}</p></div>
+ ${L.grammar.length?`<h3>${T('문법 포인트','Grammar points')}</h3>`+L.grammar.map(g=>`<div class="gram"><b>${esc(g[0])}</b>${esc(g[1])}</div>`).join(''):''}
+ <button class="pri big" id="nx" style="width:100%;margin-top:22px">${T('다음','Next')}: ${L.review?T('낭송 듣기','Listen'):T('낭송·따라 읽기','Read aloud')} →</button>`;
  document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{stopSpeak();say(L.lines[+b.dataset.k].zh,+b.dataset.r)});
  document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{stopSpeak();say(b.dataset.w,0.7)});
  $('#nx').onclick=()=>lesson(L.id,1)}
@@ -315,24 +324,24 @@ function score(target,heard){const t=[...target].filter(c=>!isP(c)),pool=[...hea
  t.forEach(c=>{const j=pool.indexOf(c);if(j>=0){ok++;pool.splice(j,1)}});return t.length?Math.round(ok/t.length*100):0}
 
 function read(L){
- $('#body').innerHTML=`<div class="card"><b>전체 낭송 듣기</b><p class="muted" style="margin:2px 0 10px">천천히 한 번, 보통 속도로 한 번 듣습니다.</p>
-  <div class="row"><button class="pri" id="playall" style="flex:1">▶ 전체 듣기 (2회)</button><button id="stop">■ 멈춤</button></div></div>
- ${L.review?'':`<h3>따라 읽기</h3><p class="muted">${dict?'🎤를 누르고 구절을 소리 내어 읽으세요. 알아들은 글자를 원문과 비교합니다.':'구절을 듣고 소리 내어 3번 읽은 뒤 체크하세요.'}</p>`}
- ${L.lines.map((l,k)=>`<div class="card">${sent(l,46)}<div class="row" style="margin-top:10px"><button data-k="${k}">🔊 듣기</button>
-  ${L.review?'':dict?`<button class="pri" data-m="${k}">🎤 따라 읽기</button>`:`<label class="row switch" style="gap:8px"><input type="checkbox"> 3번 읽었어요</label>`}</div>
+ $('#body').innerHTML=`<div class="card"><b>${T('전체 낭송 듣기','Listen to the whole text')}</b><p class="muted" style="margin:2px 0 10px">${T('천천히 한 번, 보통 속도로 한 번 듣습니다.','Once slowly, once at normal speed.')}</p>
+  <div class="row"><button class="pri" id="playall" style="flex:1">▶ ${T('전체 듣기 (2회)','Play all (2×)')}</button><button id="stop">■ ${T('멈춤','Stop')}</button></div></div>
+ ${L.review?'':`<h3>${T('따라 읽기','Read after me')}</h3><p class="muted">${dict?T('🎤를 누르고 구절을 소리 내어 읽으세요. 알아들은 글자를 원문과 비교합니다.','Tap 🎤 and read the line aloud. What it hears is compared with the text.'):T('구절을 듣고 소리 내어 3번 읽은 뒤 체크하세요.','Listen, read the line aloud 3 times, then tick the box.')}</p>`}
+ ${L.lines.map((l,k)=>`<div class="card">${sent(l,46)}<div class="row" style="margin-top:10px"><button data-k="${k}">🔊 ${T('듣기','Listen')}</button>
+  ${L.review?'':dict?`<button class="pri" data-m="${k}">🎤 ${T('따라 읽기','Read aloud')}</button>`:`<label class="row switch" style="gap:8px"><input type="checkbox"> ${T('3번 읽었어요','Read it 3 times')}</label>`}</div>
   <div class="heard" id="h${k}"></div></div>`).join('')}
- <button class="pri big" id="nx" style="width:100%;margin-top:22px">다음: ${L.review?'총정리 평가':'질문 평가'} →</button>`;
+ <button class="pri big" id="nx" style="width:100%;margin-top:22px">${T('다음','Next')}: ${L.review?T('총정리 평가','Review quiz'):T('질문 평가','Quiz')} →</button>`;
  $('#playall').onclick=async()=>{stopSpeak();playing=true;const z=L.lines.map(l=>l.zh);await sayAll(z,0.7);if(!L.review)await sayAll(z,0.95);playing=false};
  $('#stop').onclick=stopSpeak;
  document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{stopSpeak();say(L.lines[+b.dataset.k].zh,0.8)});
  document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{const k=+b.dataset.m,out=$('#h'+k);let txt='';stopSpeak();
   dictTo={partial:t=>{let c=out.querySelector('.cur');if(!c){c=document.createElement('div');c.className='cur zh';out.appendChild(c)}c.textContent=txt+t},
    final:t=>{txt+=t},
-   idle:()=>{const sc=score(L.lines[k].zh,txt);out.innerHTML='';const d=document.createElement('div');d.className='zh';d.textContent='들린 문장: '+(txt||'(없음)');out.appendChild(d);
-    const r=document.createElement('b');r.textContent=`일치도 ${sc}% · `+(sc>=80?'잘 읽었어요! 👍':'한 번 더 들어 보고 다시 읽어 보세요.');r.style.color=sc>=80?'var(--jade)':'var(--red)';out.appendChild(r)}};
-  out.innerHTML='<span class="dot"></span> 듣는 중… 다 읽으면 멈춤을 누르세요 <button id="ms">멈춤</button>';
+   idle:()=>{const sc=score(L.lines[k].zh,txt);out.innerHTML='';const d=document.createElement('div');d.className='zh';d.textContent=T('들린 문장: ','Heard: ')+(txt||T('(없음)','(nothing)'));out.appendChild(d);
+    const r=document.createElement('b');r.textContent=T('일치도','Match')+` ${sc}% · `+(sc>=80?T('잘 읽었어요! 👍','Well read! 👍'):T('한 번 더 들어 보고 다시 읽어 보세요.','Listen once more and try again.'));r.style.color=sc>=80?'var(--jade)':'var(--red)';out.appendChild(r)}};
+  out.innerHTML=`<span class="dot"></span> ${T('듣는 중… 다 읽으면 멈춤을 누르세요','Listening… tap Stop when you finish')} <button id="ms">${T('멈춤','Stop')}</button>`;
   $('#ms').onclick=()=>dict.stop();
-  dict.start().catch(()=>{dictTo=null;out.textContent='마이크를 시작하지 못했습니다. 소리 내어 읽기만 하셔도 됩니다.'})});
+  dict.start().catch(()=>{dictTo=null;out.textContent=T('마이크를 시작하지 못했습니다. 소리 내어 읽기만 하셔도 됩니다.','Could not start the microphone. Just reading aloud is fine too.')})});
  $('#nx').onclick=()=>lesson(L.id,2)}
 
 /* 문제 자동 생성 */
@@ -348,24 +357,24 @@ function makeQuiz(L){
   if(ty==='read'&&toneVars(w.py).length<3)ty='rev';
   const len=[...w.h].length,same=h=>[...h].length===len;let H=[...new Set(pool.map(x=>x.h).filter(same))];
   if(H.length<4)H=[...new Set(ALL.flatMap(l=>l.words.map(x=>x.h)).filter(same))];if(H.length<4)H=[...new Set(pool.map(x=>x.h))];
-  if(ty==='listen')qs.push({q:'听一听，是哪个？',k:'잘 듣고 어느 것인지 고르세요.',say:'听一听，是哪个？',l:w.h,a:w.h,o:pick(w.h,H)});
-  if(ty==='mean')qs.push({q:'“'+w.h+'”是什么意思？',k:'"'+w.h+'"는 무슨 뜻인가요?',say:[w.h,'是什么意思？'],a:w.ko,o:pick(w.ko,pool.map(x=>x.ko))});
-  if(ty==='read')qs.push({q:'“'+w.h+'”怎么读？',k:'"'+w.h+'"는 어떻게 읽나요?',say:'这个字怎么读？',a:w.py,o:pick(w.py,toneVars(w.py))});
-  if(ty==='rev')qs.push({q:'哪个是“'+w.ko+'”？',k:'"'+w.ko+'"에 맞는 것을 고르세요.',say:'哪个是这个意思？',a:w.h,o:pick(w.h,H)});
-  if(ty==='fill'){const blank=line.zh.replace(w.h,'（'+'＿'.repeat([...w.h].length)+'）');qs.push({q:blank,k:'잘 듣고 빈칸에 들어갈 말을 고르세요. ('+line.ko+')',say:line.zh,a:w.h,o:pick(w.h,H)})}
+  if(ty==='listen')qs.push({q:'听一听，是哪个？',k:T('잘 듣고 어느 것인지 고르세요.','Listen and choose the one you hear.'),say:'听一听，是哪个？',l:w.h,a:w.h,o:pick(w.h,H)});
+  if(ty==='mean')qs.push({q:'“'+w.h+'”是什么意思？',k:T('"'+w.h+'"는 무슨 뜻인가요?','What does "'+w.h+'" mean?'),say:[w.h,'是什么意思？'],a:w.ko,o:pick(w.ko,pool.map(x=>x.ko))});
+  if(ty==='read')qs.push({q:'“'+w.h+'”怎么读？',k:T('"'+w.h+'"는 어떻게 읽나요?','How do you read "'+w.h+'"?'),say:'这个字怎么读？',a:w.py,o:pick(w.py,toneVars(w.py))});
+  if(ty==='rev')qs.push({q:'哪个是“'+w.ko+'”？',k:T('"'+w.ko+'"에 맞는 것을 고르세요.','Which one means "'+w.ko+'"?'),say:'哪个是这个意思？',a:w.h,o:pick(w.h,H)});
+  if(ty==='fill'){const blank=line.zh.replace(w.h,'（'+'＿'.repeat([...w.h].length)+'）');qs.push({q:blank,k:T('잘 듣고 빈칸에 들어갈 말을 고르세요. (','Listen and fill in the blank. (')+line.ko+')',say:line.zh,a:w.h,o:pick(w.h,H)})}
  }
  return qs.map(q=>Object.assign(q,{o:shuffle([q.a,...q.o])}))}
 
 function quiz(L){
  const qs=makeQuiz(L);let n=0,right=0;
- if(!qs.length){$('#body').innerHTML='<div class="card">이 과에는 문제를 만들 단어가 없습니다.</div>';return}
+ if(!qs.length){$('#body').innerHTML=`<div class="card">${T('이 과에는 문제를 만들 단어가 없습니다.','This lesson has no words to make questions from.')}</div>`;return}
  const show=()=>{const Q=qs[n];
-  $('#body').innerHTML=`<div class="card"><div class="row" style="justify-content:space-between"><span class="muted">문제 ${n+1} / ${qs.length}</span><span class="muted">맞힌 수 ${right}</span></div>
+  $('#body').innerHTML=`<div class="card"><div class="row" style="justify-content:space-between"><span class="muted">${T('문제','Question')} ${n+1} / ${qs.length}</span><span class="muted">${T('맞힌 수','Correct')} ${right}</span></div>
    <div class="meter" style="margin:6px 0 12px"><i style="width:${n/qs.length*100}%"></i></div>
    <div class="q zh">${esc(Q.q)}</div>
-   <div class="row"><button id="rep">🔊 다시 듣기</button>${Q.l?'<button class="pri" id="lis">🔊 소리 듣기</button>':''}<button class="ghost" id="hint">한국어 힌트</button></div>
+   <div class="row"><button id="rep">🔊 ${T('다시 듣기','Replay')}</button>${Q.l?`<button class="pri" id="lis">🔊 ${T('소리 듣기','Hear the word')}</button>`:''}<button class="ghost" id="hint">${T('한국어 힌트','Hint in English')}</button></div>
    <p class="muted" id="hk" hidden>${esc(Q.k)}</p>
-   <div class="opts">${Q.o.map((o,j)=>`<button class="${/[가-힣]/.test(o)||/^[a-züÀ-ɏ\s]+$/i.test(o)?'':'zh'}" data-o="${j}">${esc(o)}</button>`).join('')}</div>
+   <div class="opts">${Q.o.map((o,j)=>`<button class="${/[가-힣]/.test(o)||/^[a-züÀ-ɏ\s]+$/i.test(o)||!/[\u4e00-\u9fff]/.test(o)?'':'zh'}" data-o="${j}">${esc(o)}</button>`).join('')}</div>
    <p id="fb" style="font-weight:700;min-height:26px"></p></div>`;
   const word=async()=>{for(let i=0;i<2;i++){if(!playing)return;await wait(i?700:250);if(playing)await say(Q.l,0.85)}};
   const ask=async()=>{stopSpeak();playing=true;await sayAll([].concat(Q.say),0.85);if(Q.l)await word();playing=false};ask();
@@ -376,17 +385,17 @@ function quiz(L){
    const v=Q.o[+b.dataset.o],ok=v===Q.a;if(ok)right++;
    document.querySelectorAll('[data-o]').forEach(x=>{x.disabled=true;if(Q.o[+x.dataset.o]===Q.a)x.classList.add('right')});
    if(!ok)b.classList.add('wrong');
-   $('#fb').textContent=ok?'对！맞았어요.':'정답은 "'+Q.a+'" 입니다.';$('#fb').style.color=ok?'var(--jade)':'var(--red)';
+   $('#fb').textContent=ok?T('对！맞았어요.','对！Correct.'):T('정답은 "'+Q.a+'" 입니다.','The answer is "'+Q.a+'".');$('#fb').style.color=ok?'var(--jade)':'var(--red)';
    stopSpeak();say(ok?'对！':'不对。',0.9);
-   const nb=document.createElement('button');nb.className='pri big';nb.style.width='100%';nb.textContent=n+1<qs.length?'다음 문제 →':'결과 보기';
+   const nb=document.createElement('button');nb.className='pri big';nb.style.width='100%';nb.textContent=n+1<qs.length?T('다음 문제 →','Next question →'):T('결과 보기','See result');
    nb.onclick=()=>{n++;n<qs.length?show():end()};$('#fb').after(nb);nb.focus()})};
  const end=()=>{const pct=Math.round(right/qs.length*100),pass=pct>=PASS;
   st.tries[L.id]=(st.tries[L.id]||0)+1;if(pass)st.passed[L.id]=Math.max(pct,st.passed[L.id]||0);save();
   const i=idx(L.id),nx=i>=0&&ALL[i+1]&&ALL[i+1].lv===L.lv?ALL[i+1]:null;
   $('#body').innerHTML=`<div class="card result">${pass?'<div class="bigstamp">过</div>':''}<div class="num" style="color:${pass?'var(--jade)':'var(--red)'}">${pct}%</div>
-   <p class="q">${pass?'通过！통과했습니다':'아쉬워요, 80%에 조금 못 미쳤어요'}</p>
-   <p>${pass?(nx?'다음 과 「'+esc(nx.review?'총정리 평가':nx.title)+'」가 열렸습니다. 내일 이어서 공부해요.':'수고했어요!'):'구절 공부부터 다시 복습한 뒤, 새로 만든 질문으로 다시 도전하세요.'}</p>
-   <div class="row" style="justify-content:center">${pass?`${nx?'<button class="pri big" id="go2">다음 과로 →</button>':''}<button class="big" id="hm">오늘 화면</button>`:'<button class="pri big" id="rv">처음부터 복습하기</button><button class="big" id="again">바로 다시 풀기</button>'}</div></div>`;
+   <p class="q">${pass?T('通过！통과했습니다','通过！You passed'):T('아쉬워요, 80%에 조금 못 미쳤어요','So close — just under 80%')}</p>
+   <p>${pass?(nx?T('다음 과 「'+esc(nx.review?'총정리 평가':nx.title)+'」가 열렸습니다. 내일 이어서 공부해요.','The next lesson 「'+esc(nx.review?'Stage Review':nx.title)+'」 is now open. See you tomorrow!'):T('수고했어요!','Well done!')):T('구절 공부부터 다시 복습한 뒤, 새로 만든 질문으로 다시 도전하세요.','Review the text again, then try a fresh set of questions.')}</p>
+   <div class="row" style="justify-content:center">${pass?`${nx?`<button class="pri big" id="go2">${T('다음 과로 →','Next lesson →')}</button>`:''}<button class="big" id="hm">${T('오늘 화면','Home')}</button>`:`<button class="pri big" id="rv">${T('처음부터 복습하기','Review from the start')}</button><button class="big" id="again">${T('바로 다시 풀기','Try again now')}</button>`}</div></div>`;
   stopSpeak();say(pass?'通过！你真棒！':'没关系，我们再复习一次。',0.9);
   const b=id=>document.getElementById(id);
   if(b('go2'))b('go2').onclick=()=>lesson(nx.id,0);
@@ -399,79 +408,82 @@ function quiz(L){
 function listen(){view.page='listen';frame();
  const TA=TALL(),passed=TA.filter(l=>!l.review&&st.passed[l.id]!=null),L=nextL();
  const units=[...new Set(TA.filter(l=>!l.review).map(l=>STAGES[l.stage]+' · '+l.unit))];
- $('#app').innerHTML=`<h2>매일 듣기</h2>
- <p class="muted" style="margin-top:0">구절마다 <b>천천히 → 보통 속도 → 한국어 해석</b> 순서로 들려줍니다. 걷거나 운전할 때 휴대폰을 옆에 두고 따라 말해 보세요.</p>
+ $('#app').innerHTML=`<h2>${T('매일 듣기','Daily Listening')}</h2>
+ <p class="muted" style="margin-top:0">${T('구절마다 <b>천천히 → 보통 속도 → 한국어 해석</b> 순서로 들려줍니다. 걷거나 운전할 때 휴대폰을 옆에 두고 따라 말해 보세요.','Each line plays <b>slowly → at normal speed → in English</b>. Keep your phone nearby while walking or driving and repeat after it.')}</p>
  <div class="card set">
-  <select id="sc" aria-label="들을 범위">
-   ${L&&!L.review?`<option value="today">오늘 배울 과 · ${esc(L.title)}</option>`:''}
-   <option value="passed">${TRACK[TR()].name} · 통과한 과 전체 (${passed.length}과)</option>
+  <select id="sc" aria-label="${T('들을 범위','What to play')}">
+   ${L&&!L.review?`<option value="today">${T('오늘 배울 과','Today\'s lesson')} · ${esc(L.title)}</option>`:''}
+   <option value="passed">${TRACK[TR()].name} · ${T('통과한 과 전체','All passed lessons')} (${passed.length})</option>
    ${units.map((u,i)=>`<option value="u${i}">${esc(u)}</option>`).join('')}
   </select>
-  <div><span class="muted">속도</span><div class="seg" style="margin-top:4px"><button data-rt="slow" class="${set.rate==='slow'?'cur':''}">느리게 시작</button><button data-rt="normal" class="${set.rate!=='slow'?'cur':''}">보통만</button></div></div>
-  <label class="switch"><span>한국어 해석도 읽기</span><input type="checkbox" id="kk" checked></label>
-  <label class="switch"><span>끝나면 처음부터 반복</span><input type="checkbox" id="rp"></label>
-  <div class="row"><button class="pri big" id="go" style="flex:1">▶ 재생</button><button class="big" id="st">■</button></div>
+  <div><span class="muted">${T('속도','Speed')}</span><div class="seg" style="margin-top:4px"><button data-rt="slow" class="${set.rate==='slow'?'cur':''}">${T('느리게 시작','Slow first')}</button><button data-rt="normal" class="${set.rate!=='slow'?'cur':''}">${T('보통만','Normal only')}</button></div></div>
+  <label class="switch"><span>${T('한국어 해석도 읽기','Also read the English')}</span><input type="checkbox" id="kk" checked></label>
+  <label class="switch"><span>${T('끝나면 처음부터 반복','Repeat from the start')}</span><input type="checkbox" id="rp"></label>
+  <div class="row"><button class="pri big" id="go" style="flex:1">▶ ${T('재생','Play')}</button><button class="big" id="st">■</button></div>
   <p class="muted" id="now" style="margin:0;min-height:22px"></p>
  </div>
  <div class="pl" id="pl"></div>
- <p class="muted">${NATIVE?'앱에서는 다른 앱으로 넘어가도 계속 들려 드리려고 합니다. 휴대폰에 따라 멈추면 화면을 켠 채로 들어 주세요.':'화면이 꺼지거나 다른 앱으로 가면 재생이 멈출 수 있어요. 앱을 설치하면 더 편하게 들을 수 있습니다.'}</p>`;
+ <p class="muted">${NATIVE?T('앱에서는 다른 앱으로 넘어가도 계속 들려 드리려고 합니다. 휴대폰에 따라 멈추면 화면을 켠 채로 들어 주세요.','The app tries to keep playing when you switch apps. If your phone stops it, keep the screen on.'):T('화면이 꺼지거나 다른 앱으로 가면 재생이 멈출 수 있어요. 앱을 설치하면 더 편하게 들을 수 있습니다.','Playback may stop when the screen turns off or you switch apps. The app works better for this.')}</p>`;
  const items=()=>{const v=$('#sc').value;let ls=[];
   if(v==='today')ls=[L];else if(v==='passed')ls=passed;
   else{const u=units[+v.slice(1)];ls=TA.filter(l=>!l.review&&STAGES[l.stage]+' · '+l.unit===u)}
   return ls.flatMap(l=>l.lines.map(x=>Object.assign({t:l.title},x)))};
- const draw=()=>{const it=items();$('#pl').innerHTML=it.length?it.map((x,k)=>`<div id="p${k}"><span class="muted">${esc(x.t)}</span><div class="zh">${esc(x.zh)}</div><div class="muted">${esc(x.py)}</div><div>${esc(x.ko)}</div></div>`).join(''):'<p class="muted">아직 통과한 과가 없습니다. 다른 범위를 고르세요.</p>'};
+ const draw=()=>{const it=items();$('#pl').innerHTML=it.length?it.map((x,k)=>`<div id="p${k}"><span class="muted">${esc(x.t)}</span><div class="zh">${esc(x.zh)}</div><div class="muted">${esc(x.py)}</div><div>${esc(x.ko)}</div></div>`).join(''):`<p class="muted">${T('아직 통과한 과가 없습니다. 다른 범위를 고르세요.','No passed lessons yet. Choose another option.')}</p>`};
  $('#sc').onchange=()=>{stopSpeak();draw()};draw();
  document.querySelectorAll('[data-rt]').forEach(b=>b.onclick=()=>{set.rate=b.dataset.rt;saveSet();document.querySelectorAll('[data-rt]').forEach(x=>x.classList.toggle('cur',x===b))});
  $('#st').onclick=()=>{stopSpeak();$('#now').textContent=''};
  $('#go').onclick=async()=>{stopSpeak();const it=items();if(!it.length)return;playing=true;studied();const my={};listen.run=my;
   do{for(let k=0;k<it.length&&playing&&listen.run===my;k++){document.querySelectorAll('.pl div.on').forEach(e=>e.classList.remove('on'));const el=$('#p'+k);if(el){el.classList.add('on');el.scrollIntoView({block:'center',behavior:'smooth'})}
    $('#now').textContent='▶ '+(k+1)+' / '+it.length+' · '+it[k].t;
-   try{if(set.rate==='slow'){await speak(it[k].zh,0.7);if(!playing)break}await speak(it[k].zh,0.95);if(!playing)break;if($('#kk')&&$('#kk').checked)await speak(it[k].ko,1,'ko-KR')}catch(e){playing=false}}
+   try{if(set.rate==='slow'){await speak(it[k].zh,0.7);if(!playing)break}await speak(it[k].zh,0.95);if(!playing)break;if($('#kk')&&$('#kk').checked)await speak(it[k].ko,1,ML)}catch(e){playing=false}}
   }while(playing&&listen.run===my&&$('#rp')&&$('#rp').checked);
-  if(listen.run===my&&$('#now'))$('#now').textContent=playing?'끝까지 들었어요 👏':''}}
+  if(listen.run===my&&$('#now'))$('#now').textContent=playing?T('끝까지 들었어요 👏','Finished 👏'):''}}
 
 /* 나: 설정 */
 function me(){view.page='me';frame();
- $('#app').innerHTML=`<h2>나</h2>
- <div class="card set"><h3>목소리</h3>
-  <div class="seg"><button data-v="device" class="${!useRec()?'cur':''}">휴대폰 음성</button><button data-v="rec" class="${useRec()?'cur':''}">녹음 음성</button></div>
-  <button id="vtest">🔊 들어 보기 · 你好！我们一起学中文吧。</button>
-  <p class="muted" style="margin:0">${hasDevZh()?'휴대폰 음성(구글 음성)이 가장 또렷합니다. 소리가 안 나면 녹음 음성을 고르세요.':'이 휴대폰에서 중국어 음성을 찾지 못해 녹음 음성으로 들려 드려요. 설정 → 텍스트 음성 변환(TTS)에서 중국어(중국) 음성 데이터를 설치하면 더 또렷해집니다.'}</p></div>
- <div class="card set"><h3>글자 크기</h3>
-  <div class="seg">${[[1,'보통'],[1.15,'크게'],[1.3,'아주 크게']].map(([v,n])=>`<button data-fs="${v}" class="${set.size==v?'cur':''}">${n}</button>`).join('')}</div></div>
- <div class="card set"><h3>공부 알림</h3>
-  ${NATIVE?`<label class="switch"><span>매일 정한 시간에 "오늘의 한 과" 알림</span><input type="checkbox" id="nt" ${set.notify?'checked':''}></label>
-  <label class="switch"><span>알림 시간</span><input type="time" id="ntime" value="${esc(set.time)}" style="width:auto"></label><p class="muted" id="nmsg" style="margin:0"></p>`
-  :`<p class="muted" style="margin:0">알림은 휴대폰 앱에서 쓸 수 있어요.</p>`}</div>
- <div class="card set"><h3>진도 백업</h3>
-  <p class="muted" style="margin:0">휴대폰을 바꾸거나 앱을 다시 설치할 때, 백업 코드를 복사해 두었다가 붙여 넣으면 진도가 그대로 이어집니다.</p>
-  <div class="row"><button id="bk">백업 코드 복사</button><button id="rs">백업 코드로 되살리기</button></div>
-  <textarea id="code" hidden placeholder="백업 코드를 여기에 붙여 넣으세요"></textarea><button class="pri" id="rsgo" hidden>되살리기</button><p class="muted" id="bmsg" style="margin:0"></p></div>
- ${!NATIVE?`<div class="card set"><h3>앱 설치</h3><p class="muted" style="margin:0">안드로이드 휴대폰은 앱을 설치하면 휴대폰 음성으로 또렷하게, 인터넷 없이도 공부할 수 있어요.</p><a href="${APK}"><button class="pri" style="width:100%">📱 안드로이드 앱 내려받기</button></a></div>`:''}
- <div class="card set"><h3>이 앱에 대하여</h3>
-  <p class="muted" style="margin:0">중국 초등학교 어문(语文) 1~6학년, 중학교 1~3학년, 고등학교 1~3학년 과정의 순서와 주제를 따라 만든 학습 앱입니다. 초등·중학·고등은 따로 진도가 매겨져, 원하는 과정부터 바로 시작할 수 있습니다. 옛시·고문은 원문을 싣고, 그 밖의 본문은 학습용으로 새로 쓰거나 쉬운 말로 다시 풀어 썼습니다. 진도는 이 휴대폰에만 저장되며 어디에도 보내지 않습니다.</p>
-  <a href="privacy.html" class="muted">개인정보처리방침</a></div>`;
+ $('#app').innerHTML=`<h2>${T('나','Me')}</h2>
+ <div class="card set"><h3>언어 · Language</h3>
+  <div class="seg"><button data-lang="ko" class="${!EN?'cur':''}">한국어</button><button data-lang="en" class="${EN?'cur':''}">English</button></div></div>
+ <div class="card set"><h3>${T('목소리','Voice')}</h3>
+  <div class="seg"><button data-v="device" class="${!useRec()?'cur':''}">${T('휴대폰 음성','Phone voice')}</button><button data-v="rec" class="${useRec()?'cur':''}">${T('녹음 음성','Recorded voice')}</button></div>
+  <button id="vtest">🔊 ${T('들어 보기','Try it')} · 你好！我们一起学中文吧。</button>
+  <p class="muted" style="margin:0">${hasDevZh()?T('휴대폰 음성(구글 음성)이 가장 또렷합니다. 소리가 안 나면 녹음 음성을 고르세요.','The phone voice (Google) is the clearest. If you hear nothing, choose the recorded voice.'):T('이 휴대폰에서 중국어 음성을 찾지 못해 녹음 음성으로 들려 드려요. 설정 → 텍스트 음성 변환(TTS)에서 중국어(중국) 음성 데이터를 설치하면 더 또렷해집니다.','No Chinese voice was found on this phone, so recorded audio is used. Install Chinese (China) voice data under Settings → Text-to-speech for a clearer voice.')}</p></div>
+ <div class="card set"><h3>${T('글자 크기','Text size')}</h3>
+  <div class="seg">${[[1,T('보통','Normal')],[1.15,T('크게','Large')],[1.3,T('아주 크게','Extra large')]].map(([v,n])=>`<button data-fs="${v}" class="${set.size==v?'cur':''}">${n}</button>`).join('')}</div></div>
+ <div class="card set"><h3>${T('공부 알림','Study reminder')}</h3>
+  ${NATIVE?`<label class="switch"><span>${T('매일 정한 시간에 "오늘의 한 과" 알림','Remind me of today\'s lesson every day')}</span><input type="checkbox" id="nt" ${set.notify?'checked':''}></label>
+  <label class="switch"><span>${T('알림 시간','Time')}</span><input type="time" id="ntime" value="${esc(set.time)}" style="width:auto"></label><p class="muted" id="nmsg" style="margin:0"></p>`
+  :`<p class="muted" style="margin:0">${T('알림은 휴대폰 앱에서 쓸 수 있어요.','Reminders are available in the phone app.')}</p>`}</div>
+ <div class="card set"><h3>${T('진도 백업','Back up progress')}</h3>
+  <p class="muted" style="margin:0">${T('휴대폰을 바꾸거나 앱을 다시 설치할 때, 백업 코드를 복사해 두었다가 붙여 넣으면 진도가 그대로 이어집니다.','When you change phones or reinstall, copy a backup code and paste it back to keep your progress.')}</p>
+  <div class="row"><button id="bk">${T('백업 코드 복사','Copy backup code')}</button><button id="rs">${T('백업 코드로 되살리기','Restore from code')}</button></div>
+  <textarea id="code" hidden placeholder="${T('백업 코드를 여기에 붙여 넣으세요','Paste your backup code here')}"></textarea><button class="pri" id="rsgo" hidden>${T('되살리기','Restore')}</button><p class="muted" id="bmsg" style="margin:0"></p></div>
+ ${!NATIVE?`<div class="card set"><h3>${T('앱 설치','Install the app')}</h3><p class="muted" style="margin:0">${T('안드로이드 휴대폰은 앱을 설치하면 휴대폰 음성으로 또렷하게, 인터넷 없이도 공부할 수 있어요.','On Android, the app gives you a clear phone voice and works offline.')}</p><a href="${APK}"><button class="pri" style="width:100%">📱 ${T('안드로이드 앱 내려받기','Download the Android app')}</button></a></div>`:''}
+ <div class="card set"><h3>${T('이 앱에 대하여','About this app')}</h3>
+  <p class="muted" style="margin:0">${T('중국 초등학교 어문(语文) 1~6학년, 중학교 1~3학년, 고등학교 1~3학년 과정의 순서와 주제를 따라 만든 학습 앱입니다. 초등·중학·고등은 따로 진도가 매겨져, 원하는 과정부터 바로 시작할 수 있습니다. 옛시·고문은 원문을 싣고, 그 밖의 본문은 학습용으로 새로 쓰거나 쉬운 말로 다시 풀어 썼습니다. 진도는 이 휴대폰에만 저장되며 어디에도 보내지 않습니다.','A study app that follows the order and topics of China\'s Yuwen (语文) textbooks: elementary grades 1–6, middle school grades 1–3 and high school grades 1–3. Each course keeps its own progress, so you can start wherever you like. Classical poems and prose are given in the original; other texts are newly written or retold in simpler words for learners. Your progress stays on this phone and is never sent anywhere.')}</p>
+  <a href="privacy.html" class="muted">${T('개인정보처리방침','Privacy policy')}</a></div>`;
+ document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{if(b.dataset.lang===set.lang&&b.dataset.lang===window.LANG)return;set.lang=b.dataset.lang;saveSet();stopSpeak();location.reload()});
  document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{set.voice=b.dataset.v;localStorage.setItem('zh-voice',set.voice);saveSet();me();stopSpeak();say('你好！我们一起学中文吧。',0.85)});
  $('#vtest').onclick=()=>{stopSpeak();say('你好！我们一起学中文吧。',0.85)};
  document.querySelectorAll('[data-fs]').forEach(b=>b.onclick=()=>{set.size=+b.dataset.fs;saveSet();applySize();me()});
  if(NATIVE){$('#nt').onchange=()=>remind($('#nt').checked);$('#ntime').onchange=()=>{set.time=$('#ntime').value||'20:00';saveSet();if(set.notify)remind(true)}}
  $('#bk').onclick=async()=>{const c=btoa(unescape(encodeURIComponent(JSON.stringify({v:1,st}))));
-  try{await navigator.clipboard.writeText(c);$('#bmsg').textContent='복사했어요. 메모장이나 카카오톡 "나에게 보내기"에 붙여 넣어 보관하세요.'}
-  catch(e){$('#code').hidden=false;$('#code').value=c;$('#code').select();$('#bmsg').textContent='위 코드를 길게 눌러 복사해 보관하세요.'}};
+  try{await navigator.clipboard.writeText(c);$('#bmsg').textContent=T('복사했어요. 메모장이나 카카오톡 "나에게 보내기"에 붙여 넣어 보관하세요.','Copied. Paste it into a note or send it to yourself to keep it safe.')}
+  catch(e){$('#code').hidden=false;$('#code').value=c;$('#code').select();$('#bmsg').textContent=T('위 코드를 길게 눌러 복사해 보관하세요.','Long-press the code above to copy and keep it.')}};
  $('#rs').onclick=()=>{$('#code').hidden=false;$('#code').value='';$('#rsgo').hidden=false;$('#code').focus()};
  $('#rsgo').onclick=()=>{try{const o=JSON.parse(decodeURIComponent(escape(atob($('#code').value.trim()))));if(!o.st||!o.st.passed)throw 0;
-  st={passed:o.st.passed,tries:o.st.tries||{},days:o.st.days||[]};save();$('#bmsg').textContent='진도를 되살렸어요. 통과한 과 '+Object.keys(st.passed).length+'개.';$('#rsgo').hidden=true}
-  catch(e){$('#bmsg').textContent='백업 코드가 올바르지 않아요. 전체를 빠짐없이 붙여 넣었는지 확인해 주세요.'}}}
+  st={passed:o.st.passed,tries:o.st.tries||{},days:o.st.days||[]};save();$('#bmsg').textContent=T('진도를 되살렸어요. 통과한 과 '+Object.keys(st.passed).length+'개.','Progress restored. Passed lessons: '+Object.keys(st.passed).length+'.');$('#rsgo').hidden=true}
+  catch(e){$('#bmsg').textContent=T('백업 코드가 올바르지 않아요. 전체를 빠짐없이 붙여 넣었는지 확인해 주세요.','That backup code is not valid. Make sure you pasted all of it.')}}}
 
 /* 알림(앱 전용) */
 async function remind(on){const N=PL.LocalNotifications;if(!N)return;const msg=$('#nmsg');
  try{await N.cancel({notifications:[{id:1}]})}catch(e){}
- if(!on){set.notify=false;saveSet();if(msg)msg.textContent='알림을 껐어요.';return}
- try{const p=await N.requestPermissions();if(p.display!=='granted'){set.notify=false;saveSet();if($('#nt'))$('#nt').checked=false;if(msg)msg.textContent='알림이 허용되지 않았어요. 휴대폰 설정 → 앱 → 중국어마스터 → 알림에서 켜 주세요.';return}
+ if(!on){set.notify=false;saveSet();if(msg)msg.textContent=T('알림을 껐어요.','Reminder turned off.');return}
+ try{const p=await N.requestPermissions();if(p.display!=='granted'){set.notify=false;saveSet();if($('#nt'))$('#nt').checked=false;if(msg)msg.textContent=T('알림이 허용되지 않았어요. 휴대폰 설정 → 앱 → 중국어마스터 → 알림에서 켜 주세요.','Notifications are not allowed. Turn them on in Settings → Apps → this app → Notifications.');return}
   const [h,m]=(set.time||'20:00').split(':').map(Number);
-  await N.schedule({notifications:[{id:1,title:'오늘의 한 과 📖',body:'중국어마스터의 지름길 · 오늘도 한 과만 공부해요! 加油！',schedule:{on:{hour:h,minute:m},allowWhileIdle:true}}]});
-  set.notify=true;saveSet();if(msg)msg.textContent=`매일 ${set.time}에 알려 드릴게요.`}
- catch(e){if(msg)msg.textContent='알림을 설정하지 못했어요.'}}
+  await N.schedule({notifications:[{id:1,title:T('오늘의 한 과 📖','Today\'s lesson 📖'),body:T('중국어마스터의 지름길 · 오늘도 한 과만 공부해요! 加油！','Chinese Master Shortcut · Just one lesson today! 加油！'),schedule:{on:{hour:h,minute:m},allowWhileIdle:true}}]});
+  set.notify=true;saveSet();if(msg)msg.textContent=T(`매일 ${set.time}에 알려 드릴게요.`,`I'll remind you every day at ${set.time}.`)}
+ catch(e){if(msg)msg.textContent=T('알림을 설정하지 못했어요.','Could not set the reminder.')}}
 
 /* 앱: 뒤로 가기 버튼 */
 if(NATIVE&&PL.App)PL.App.addListener('backButton',()=>{if(view.page==='lesson'){stopSpeak();go(view.from||'course')}else if(view.page!=='today')go('today');else PL.App.exitApp()});
@@ -488,6 +500,7 @@ if(SR&&!NATIVE){let rec=null;dict={
 
 const _lesson=lesson;
 lesson=function(id,step){if(view.page!=='lesson')view.from=view.page;return _lesson(id,step)};
+document.querySelectorAll('[data-t]').forEach(e=>{e.textContent=e.dataset.t.split('|')[EN?1:0]});if(EN)document.title='Chinese Master Shortcut';
 applySize();today();
 if(!NATIVE&&'serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 }

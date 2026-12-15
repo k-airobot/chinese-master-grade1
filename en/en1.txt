@@ -1,0 +1,836 @@
+# English translation of data.js (Grade 1). Format: U unit / @id title / S source / L line / W word=meaning | example gloss / G title | text
+# 1단계 · 1학년 상권
+U 识字(一) · Learning Characters
+@1-1 Heaven, Earth, People
+L heaven, earth, people
+L you, me, him
+W 天=sky, heaven | in the sky
+W 地=earth, ground | on the ground
+W 人=person | adult, grown-up
+W 你=you | hello
+W 我=I, me | we, us
+W 他=he, him | she, her
+G Pronouns 我 · 你 · 他 | I is 我, you is 你, he is 他. "She" is written 她 and "it" (things, animals) 它, but all three are pronounced tā.
+G Plural with 们 (men) | 我们 we, 你们 you (all), 他们 they. Add 们 after a pronoun or a word for people to make it plural.
+G 3rd tone + 3rd tone → 2nd + 3rd | When 你 nǐ is followed by 好 hǎo, the first syllable is said in the 2nd tone: ní hǎo.
+@1-2 Metal, Wood, Water, Fire, Earth
+L One, two, three, four, five: metal, wood, water, fire, earth.
+L Heaven and earth divide into up and down; sun and moon shine on past and present.
+W 金=metal, gold | gold
+W 木=wood, tree | piece of wood
+W 水=water | drink water
+W 火=fire | train
+W 土=soil, earth | land
+W 分=to divide
+W 上=up, above
+W 下=down, below
+W 日=sun, day | sunrise
+W 月=moon, month | the moon
+W 照=to shine on
+W 今=now, present | today
+W 古=ancient, old times | classical poem
+G Numbers 一 to 五 | 一 yī, 二 èr, 三 sān, 四 sì, 五 wǔ. When counting, 一 keeps its own 1st tone.
+G Tone changes of 一 | Before a 4th tone 一 becomes 2nd tone (一个 yí ge); before 1st, 2nd and 3rd tones it becomes 4th tone (一天 yì tiān).
+G Subject + verb + object | 天地 (subject) 分 (divide) 上下 (up and down). As in English, the verb comes before the object.
+@1-3 The Rhyming Pairs Song
+L Cloud pairs with rain, snow pairs with wind.
+L Flower pairs with tree, bird pairs with insect.
+L Clear hills pair with lovely waters, green willows pair with pink peach blossoms.
+W 云=cloud | white cloud
+W 对=to pair with; correct | sorry
+W 雨=rain | it rains
+W 雪=snow | it snows
+W 风=wind
+W 花=flower | garden
+W 树=tree | big tree
+W 鸟=bird | little bird
+W 虫=insect, bug
+W 清=clear
+W 秀=lovely, graceful
+W 柳=willow
+W 绿=green | green (colour)
+W 桃=peach | peach blossom
+W 红=red | red (colour)
+G A 对 B | "A pairs with B". Parallel pairs (对仗) match things of the same kind: nature with nature, colour with colour.
+G Adjectives as predicates | 山清 "the hills are clear", 柳绿 "the willows are green". Chinese does not use 是 ("to be") before an adjective.
+G The sound ü | For the ü in 绿 lǜ, round your lips as if to say "oo" but say "ee".
+@1-4 Mouth, Ears, Eyes, Hands, Feet
+L mouth, ears, eyes, hands, feet
+L I have one mouth, I have two hands.
+L Ears hear, eyes see, little feet walk.
+W 口=mouth
+W 耳朵=ear
+W 目=eye (written word)
+W 手=hand
+W 足=foot (written word)
+W 有=to have; there is
+W 两=two (of something)
+W 听=to listen, to hear
+W 眼睛=eye
+W 看=to look, to see
+W 脚=foot
+W 走=to walk
+G Number + measure word + noun | 一张口 (one mouth), 两只手 (two hands). Chinese always uses a measure word when counting. 张 is used for mouths and paper, 只 for hands and animals.
+G 二 and 两 | Use 二 for the number two and for order; use 两 to count things (before a measure word). 两只手 ✓, 二只手 ✗.
+G 有 "to have" | 我有…: I have…. The negative is 没有 méiyǒu.
+@1-5 Sun, Moon, Hills, Rivers
+L sun, moon, water, fire
+L hill, stone, field, rice plant
+L There are stones on the hill and rice shoots in the field.
+W 山=mountain, hill
+W 石头=stone
+W 田=field
+W 禾苗=rice seedling
+W 川=stream, river
+W 上=on (position word)
+W 里=in (position word)
+G Pictographs | 日月山川石田禾 are all pictographs: characters drawn from the shape of the thing. Picture the sun (○) and a hill (three peaks) to remember them.
+G Place + 有 + thing | 山上有石头 "there are stones on the hill". Say the place first, then what is there after 有.
+U 汉语拼音 · Learning Pinyin
+@1-6 Simple finals a o e
+S Pinyin
+L a big white goose
+L I'm hungry.
+L Hello, auntie!
+W 大=big
+W 白=white
+W 鹅=goose
+W 饿=hungry
+W 了=(marks a change)
+W 阿姨=auntie
+W 好=good
+G Simple finals a o e | a: open wide, "ah". o: round lips, "aw". e: half-open mouth, a sound from the back of the throat, like "uh".
+G The four tones | 1st ā high and level, 2nd á rising, 3rd ǎ dipping then rising, 4th à falling sharply. Change the tone and the meaning changes: é goose / è hungry.
+@1-7 Simple finals i u ü · y w
+S Pinyin
+L a crow
+L It's raining.
+L Little fish swim.
+W 只=(measure word for animals)
+W 乌鸦=crow
+W 下雨=to rain
+W 小=small, little
+W 鱼=fish
+W 游=to swim
+G The sound ü | Round your lips as for "oo" and say "ee" with your tongue. Like the French "u" or German "ü".
+G y and w | At the start of a syllable, i and u are written yi and wu. ü is written yu, without the two dots: 鱼 yú, 雨 yǔ.
+@1-8 Initials b p m f d t n l
+S Pinyin
+L Dad and Mum
+L I love Dad and Mum.
+L Little brother rides a big horse.
+W 爸爸=dad
+W 妈妈=mum, mom
+W 爱=to love
+W 弟弟=younger brother
+W 骑=to ride (a horse or bike)
+W 马=horse
+G Initial sounds | b is like a soft "p" (as in "spin"), p is a strong "p" with a puff of air, m, f as in English. d is a soft "t" (as in "stop"), t is a strong "t" with air, n and l as in English.
+G The neutral tone (轻声) | In doubled words like 爸爸 bàba and 妈妈 māma, the second syllable is short and light and has no tone mark.
+G 妈 mā / 马 mǎ | One tone separates "mum" from "horse".
+@1-9 Initials g k h j q x
+S Pinyin
+L Big brother drinks water.
+L Big sister writes characters.
+L The chicks go "cheep cheep".
+W 哥哥=older brother
+W 喝=to drink
+W 姐姐=older sister
+W 写=to write
+W 字=character, written word
+W 鸡=chicken
+W 叫=to call, to cry (of animals)
+G g k h | g is a soft "k" (as in "skin"), k is a strong "k" with air, h is a rough "h" from the back of the throat.
+G j q x | Put the tip of your tongue behind your lower teeth: j is like "j" in "jeep", q like "ch" in "cheap", x like "sh" in "sheep". After j q x, ü is written u without dots: 去 qù.
+@1-10 Flat and retroflex initials
+S Pinyin
+L four little lions
+L I eat breakfast.
+L There are little bugs on the grass.
+W 四=four
+W 狮子=lion
+W 吃=to eat
+W 早饭=breakfast
+W 草地=lawn, grassland
+W 虫=insect, bug
+G Flat initials z c s | Tongue tip behind the upper teeth: z like "ds" in "beds", c like "ts" in "cats" with a puff of air, s as in English.
+G Retroflex initials zh ch sh r | Curl your tongue tip up toward the roof of your mouth: zh, ch, sh, r. Practise telling 四 sì (four) from 十 shí (ten).
+@1-11 Compound finals (1)
+S Pinyin
+L Chinese cabbage
+L The cat ran away.
+L I have a cow.
+L Little sister drinks water.
+W 白菜=Chinese cabbage
+W 猫=cat
+W 跑=to run, to run away
+W 头=(measure word for cattle and pigs); head
+W 牛=cow, ox
+W 妹妹=younger sister
+G Compound finals | Two vowels in a row: ai as in "eye", ei as in "day", ui like "way", ao like "ow" in "cow", ou like "oh", iu like "yo".
+G Where the tone mark goes | Put it on a, then o, then e, then i·u·ü. In iu and ui the mark goes on the second vowel: 牛 niú, 水 shuǐ.
+@1-12 Compound finals (2) · front nasals
+S Pinyin
+L The moon is curved.
+L Let's watch the white clouds together.
+L the spring breeze of the second month
+W 月亮=moon
+W 弯=curved
+W 我们=we, us
+W 一起=together
+W 白云=white cloud
+W 二=two
+W 春风=spring breeze
+G ie üe er | ie like "ye" in "yes", üe as in 月 yuè, er with the tongue curled back like "are" (二 èr, 耳 ěr).
+G Front nasals -n | an en in un ün end with the tongue tip against the gum behind the upper teeth, an "n" sound: 弯 wān, 云 yún.
+@1-13 Back nasals
+S Pinyin
+L The sun is red.
+L The stars twinkle brightly.
+L The children are singing.
+W 太阳=sun
+W 红=red
+W 星星=star
+W 亮=bright
+W 亮晶晶=sparkling, glittering
+W 朋友=friend
+W 唱歌=to sing
+G Back nasals -ng | ang eng ing ong end with the back of the tongue raised, like "ng" in "sing". Tell -n from -ng: 人 rén / 红 hóng.
+G ABB adjectives | Adding two identical syllables after an adjective, as in 亮晶晶, makes the description more vivid.
+U 课文(一) · Short Texts
+@1-14 Autumn
+L Autumn has come.
+L The leaves have turned yellow and fall one by one.
+L The wild geese fly south.
+W 秋天=autumn
+W 来=to come
+W 树叶=leaf
+W 黄=yellow
+W 片=(measure word for leaves, slices)
+W 落=to fall
+W 大雁=wild goose
+W 往=toward
+W 南=south
+W 飞=to fly
+G 了: change | 秋天来了 "autumn has come", 黄了 "have turned yellow". 了 at the end of a sentence shows that a new situation has arisen.
+G 一片一片 | "leaf after leaf". Repeating number + measure word paints things happening one by one.
+G 往 + direction + verb | 往南飞 "fly south".
+@1-15 The Curved Moon
+L The curved moon is like a little boat.
+L I sit in the boat and see the twinkling stars.
+L Across the blue, blue sky the moon moves slowly.
+W 的=(links a describing word to a noun); 's
+W 像=to be like, to look like
+W 船=boat
+W 坐=to sit
+W 看见=to see
+W 闪=to twinkle, to flash
+W 星星=star
+W 蓝=blue
+W 慢=slow
+G Adjective + 的 + noun | 弯弯的月亮 "the curved moon", 蓝蓝的天 "the blue sky". 的 joins the describing word to the noun.
+G A 像 B | 月亮像小船 "the moon is like a little boat".
+G Verb + 在 + place | 坐在船上 "sit in the boat".
+@1-16 South of the River
+S [Han] Han yuefu · Folk song
+L South of the river is good for picking lotus; how lush the lotus leaves are!
+L Fish play among the lotus leaves.
+L Fish play east of the leaves, fish play west of the leaves,
+L fish play south of the leaves, fish play north of the leaves.
+W 江南=Jiangnan (south of the Yangtze)
+W 可=good for, can
+W 采=to pick
+W 莲=lotus
+W 叶=leaf
+W 田田=lush (of leaves)
+W 鱼=fish
+W 戏=to play
+W 间=between, among
+W 东=east
+W 西=west
+W 北=north
+G Directions 东 西 南 北 | east dōng, west xī, south nán, north běi. Chinese says "east, west, south, north" in this order.
+G The rhythm of repetition | The repeated frame 鱼戏莲叶__ paints the fish darting here and there. Read old songs aloud and enjoy the rhythm.
+@1-17 The Four Seasons
+L In spring, the peach blossoms turn red.
+L In summer, the watermelons grow sweet.
+L In autumn, the apples grow big.
+L In winter, the snowflakes drift.
+W 春天=spring
+W 桃花=peach blossom
+W 夏天=summer
+W 西瓜=watermelon
+W 甜=sweet
+W 苹果=apple
+W 冬天=winter
+W 雪花=snowflake
+W 飘=to drift, to float (in the wind)
+G The four seasons | 春天 spring, 夏天 summer, 秋天 autumn, 冬天 winter. Add 天 to name a season.
+G Adjective + 了 | 红了 "have turned red", 甜了 "have become sweet". It shows a change of state.
+@1-18 A Painting
+S [Tang] Classical poem
+L From afar the hills have colour; up close the water makes no sound.
+L Spring is gone but the flowers remain; people come but the birds are not startled.
+W 远=far
+W 近=near
+W 色=colour
+W 无=without, there is no
+W 声=sound
+W 去=to go
+W 还=still
+W 在=to be (somewhere)
+W 惊=to startle, to be startled
+G Pairs of opposites | 远↔近, 有↔无, 去↔来. The whole poem is built from opposite pairs.
+G A riddle poem | Hills and water, flowers and birds, yet no sound and no fear. What is it? Just as the title says: a painting.
+U 识字(二) · Learning Characters
+@1-19 Sun + Moon = Bright
+L Sun and moon together make 明 (bright).
+L A person leaning on a tree is 休 (rest).
+L Two trees make 林 (woods), three trees make 森 (forest).
+L Small and big together make 尖 (pointed).
+W 和=and, with
+W 合成=to combine into
+W 明=bright
+W 靠=to lean on
+W 就是=is exactly
+W 休=to rest
+W 林=woods
+W 森=dense forest
+W 尖=pointed, sharp
+G Compound ideographs | These characters combine the meanings of two parts: 日+月=明, 人+木=休, 小+大=尖.
+G 和 "and" | 日和月 "the sun and the moon". Use it to join two nouns.
+@1-20 Two or Three Li Away
+S [Song] Classical children's poem
+L Two or three li along the way, a misty village of four or five homes.
+L Six or seven pavilions, eight, nine, ten flowers.
+W 去=to go
+W 里=li (a unit of distance, about 500 m)
+W 烟=mist, smoke
+W 村=village
+W 家=home, family
+W 亭=pavilion
+W 座=(measure word for buildings, hills)
+W 六=six
+W 七=seven
+W 八=eight
+W 九=nine
+W 十=ten
+W 枝=(measure word for flowers, branches)
+G Numbers 一 to 十 | 一 二 三 四 五 六 七 八 九 十 all appear in the poem, in order.
+G Measure words 座 · 枝 | 座 for buildings and hills, 枝 for flowers and branches.
+@1-21 Who Likes to Eat What?
+L Kittens love to eat fish.
+L Puppies love to eat bones.
+L What do bunnies love to eat? Bunnies love to eat radishes.
+W 猫=cat
+W 狗=dog
+W 兔=rabbit
+W 爱=to love, to like
+W 吃=to eat
+W 骨头=bone
+W 什么=what
+W 萝卜=radish
+W 谁=who
+G 什么 "what" | Put 什么 where the answer would go and the sentence becomes a question: 小兔爱吃什么？ → 小兔爱吃萝卜。
+G 爱 + verb | 爱吃 "love to eat", 爱唱歌 "love to sing".
+@1-22 Song of the Moon (excerpt)
+L When I was small I didn't know the moon; I called it a white jade plate.
+L Or I thought it the mirror of the fairy palace, flying at the edge of the blue clouds.
+W 时=time, when
+W 识=to know, to recognise
+W 呼=to call
+W 作=to take as, to call it
+W 玉=jade
+W 盘=plate
+W 又=also, again
+W 疑=to suspect, to wonder if
+W 镜=mirror
+W 青=blue-green
+W 端=end, edge
+G Tone of 不 | 不 is normally 4th tone bù but becomes 2nd tone bú before another 4th tone. In 不识 bù shí, 识 is 2nd tone, so 不 stays bù.
+G 又 "also, again" | 又疑… "and I also thought…". It adds something that happens on top of the first.
+@1-23 Pity the Farmers
+L Hoeing the rice at high noon, sweat drips onto the soil beneath.
+L Who knows that every grain of rice on the plate comes from hard toil?
+W 锄=to hoe
+W 禾=rice plant
+W 当午=high noon
+W 汗=sweat
+W 滴=to drip
+W 谁=who
+W 知=to know
+W 盘=plate, dish
+W 中=middle, in
+W 餐=meal
+W 粒=grain
+W 皆=all
+W 辛苦=hard, toilsome
+G 谁知 "who knows" | A question that really says "everyone should know" (a rhetorical question).
+G 粒粒 | "grain by grain". Doubling a measure word means "each and every one".
+U 课文(二) · Stories
+@1-24 In the Snow
+L It's snowing, and the ground is all white.
+L I walk on the snow, and a line of footprints follows behind me.
+L We build a snowman and have a snowball fight.
+W 下雪=to snow
+W 白=white
+W 在=at, in
+W 后面=behind
+W 行=(measure word for lines, rows)
+W 脚印=footprint
+W 堆=to pile up
+W 雪人=snowman
+W 打雪仗=to have a snowball fight
+G 在 + place + verb | 我在雪地上走 "I walk on the snow". The place where the action happens comes before the verb.
+G Two sounds of 行 | For counting rows it is háng (一行脚印); meaning "to go" it is xíng.
+@1-25 The Crow and the Water
+S An Aesop fable, retold simply
+L A crow was thirsty and searched everywhere for water.
+L There was water in a bottle, but the neck was narrow and it couldn't reach it.
+L The crow dropped small pebbles into the bottle one by one.
+L The water slowly rose, and the crow could drink.
+W 乌鸦=crow
+W 口渴=thirsty
+W 到处=everywhere
+W 找=to look for
+W 瓶子=bottle
+W 可是=but
+W 它=it
+W 把=(moves the object before the verb)
+W 石子=pebble
+W 放=to put
+W 升高=to rise
+G The 把 sentence | 乌鸦把石子放进瓶子里 "the crow put the pebbles into the bottle". 把 + object + verb + result.
+G 喝不着 / 喝着了 | 不着 after a verb means "can't manage to", 着 (zháo) means "manage to". 喝不着 can't drink → 喝着了 got to drink.
+@1-26 The Little Snail
+L The little snail crawled and crawled, up onto a big leaf.
+L It said, "I walk slowly, but I'm not afraid."
+L "My house is on my back, so I don't mind the rain."
+W 蜗牛=snail
+W 爬=to crawl, to climb
+W 说=to say
+W 得=(links a verb to how it is done)
+W 怕=to fear
+W 房子=house
+W 背=back
+W 也=also, even
+G Verb + 得 + adjective | 走得慢 "walks slowly". It says how an action is done.
+G 不 → bú | Before a 4th tone, 不 becomes 2nd tone: 不怕 bú pà.
+G …也不怕 | "not afraid even if…". 也 means "also, even".
+@1-27 Wind
+L It can strip the leaves of late autumn and open the flowers of the second month.
+L Crossing the river it raises waves a thousand feet high; entering the bamboo it bends ten thousand stems.
+W 解=to know how to
+W 三秋=late autumn
+W 能=can, to be able to
+W 开=to bloom
+W 过=to cross, to pass
+W 江=river
+W 千=thousand
+W 尺=chi (a unit of length, about a foot)
+W 浪=wave
+W 入=to enter
+W 竹=bamboo
+W 万=ten thousand
+W 斜=slanting, to lean
+G A riddle poem | The word "wind" never appears, yet stripping leaves, opening flowers and raising waves are all the work of the wind.
+G Big numbers | 三, 二, 千, 万. 千 qiān is a thousand, 万 wàn is ten thousand.
+# 2단계 · 1학년 하권
+U 识字(一) · Learning Characters
+@2-1 Spring, Summer, Autumn, Winter
+L In spring flowers bloom; in summer there is much rain.
+L In autumn leaves fall; in winter the snow is white.
+L Each of the four seasons has its own beauty.
+W 开=to bloom
+W 多=many, much
+W 叶=leaf
+W 年=year
+W 四季=the four seasons
+W 各=each
+W 美=beautiful
+G Subject + adjective/verb | 花开 "flowers bloom", 雨多 "there is much rain". Two short characters capture each season.
+G 各有各的… | "each has its own…".
+@2-2 The Hundred Family Surnames
+S [Song] Opening of the Hundred Family Surnames
+L Zhao, Qian, Sun, Li, Zhou, Wu, Zheng, Wang.
+L Feng, Chen, Chu, Wei, Jiang, Shen, Han, Yang.
+L What is your surname? My surname is Li.
+W 姓=surname; to be surnamed
+W 赵=Zhao (surname)
+W 钱=money; Qian (surname)
+W 孙=Sun (surname)
+W 李=Li (surname); plum
+W 王=Wang (surname); king
+W 陈=Chen (surname)
+W 张=Zhang (surname)
+G 你姓什么？ | A way to ask someone's surname. The polite form is 您贵姓？nín guì xìng.
+G Chinese surnames | 李 Lǐ, 王 Wáng and 张 Zhāng are the three most common surnames in China. In Chinese the surname comes first: 李明 is Mr Li Ming.
+@2-3 Little Frog
+L The water is clear and the weather is fine.
+L The frog opens its eyes wide and invites you to visit.
+L Add a radical to 青 and it becomes a new character.
+W 清=clear (water radical 氵)
+W 晴=fine, sunny (sun radical 日)
+W 天气=weather
+W 青蛙=frog
+W 睁=to open (the eyes)
+W 睛=eyeball (eye radical 目)
+W 请=to invite, please (speech radical 讠)
+W 做客=to be a guest
+W 偏旁=radical, character component
+W 变成=to become
+W 新=new
+G The 青 family of phonetic compounds | 青 (qīng) gives the sound and the radical gives the meaning: 氵+青=清 clear, 日+青=晴 sunny, 目+青=睛 eyeball, 讠+青=请 invite.
+G 请 + person + verb | 请你来 "please come", 请坐 "please sit down".
+@2-4 Character Riddles
+S Traditional character riddles
+L One bite takes off the ox's tail. (Answer: 告)
+L A person with a mouth, and a hand grows under the mouth. (Answer: 拿)
+L Guess, guess: what character is it?
+W 猜=to guess
+W 咬=to bite
+W 掉=to drop off; (verb) away
+W 牛=ox, cow
+W 尾巴=tail
+W 告=to tell
+W 长=to grow
+W 拿=to take, to hold
+W 字=character
+G Taking characters apart | 告 = 牛 without its tail + 口. 拿 = 人 + 一 + 口 + 手 (合 + 手).
+G 猜一猜 | Verb + 一 + verb: "have a go at…". The middle 一 is said lightly as yi.
+U 课文(一) · Me and My Family
+@2-5 I Am a Schoolchild
+L My name is Xiaoming, and I'm in first grade at primary school.
+L Every morning I put on my school bag and go to school.
+L The teacher teaches us to read and write.
+W 叫=to be called
+W 年级=grade, year (at school)
+W 小学生=primary-school pupil
+W 每天=every day
+W 早上=morning
+W 背=to carry on the back
+W 书包=school bag
+W 上学=to go to school
+W 老师=teacher
+W 教=to teach
+W 读书=to read, to study
+W 写字=to write characters
+G 我叫… "My name is…" | Use it to give your name. To ask someone's name: 你叫什么名字？
+G Verb + 着 | 背着书包 "with a school bag on my back". It shows an ongoing state.
+G 教 + person + content | 老师教我们写字 "the teacher teaches us to write".
+@2-6 My Family
+L There are four people in my family: Dad, Mum, my big brother and me.
+L Dad is a doctor and Mum is a teacher.
+L In the evening we eat together, chatting and laughing.
+W 家=home, family
+W 口=(measure word for family members)
+W 是=to be
+W 医生=doctor
+W 晚上=evening
+W 一起=together
+W 吃饭=to eat a meal
+W 笑=to laugh, to smile
+G A 是 B | 爸爸是医生 "Dad is a doctor". The negative is 不是.
+G Counting family members with 口 | 我家有四口人 "there are four people in my family". Use the measure word 口 to count family members.
+G 说说笑笑 | Doubling verbs as AABB shows people happily carrying on doing something.
+@2-7 Quiet Night Thoughts
+L Before my bed the moonlight is bright; I wonder if it is frost on the ground.
+L I raise my head to gaze at the bright moon, then lower it and think of home.
+W 床=bed
+W 前=front, before
+W 明=bright
+W 光=light
+W 疑=to wonder if
+W 霜=frost
+W 举=to raise
+W 头=head
+W 望=to gaze at
+W 低=to lower; low
+W 思=to miss, to think of
+W 故乡=hometown
+G 举头 ↔ 低头 | Raise the head ↔ lower the head. The paired actions express homesickness.
+G China's most famous poem | Every Chinese person knows this poem by heart. Try to memorise it too.
+@2-8 The Moon and the Stars
+L It's dark now, and the moon has come out.
+L The stars twinkle on and off, as if they were blinking.
+L Grandma says, "Off to sleep now. See you tomorrow."
+W 黑=dark, black
+W 出来=to come out
+W 闪=to twinkle
+W 好像=as if, to seem
+W 眨=to blink
+W 奶奶=grandma (father's mother)
+W 快=quickly
+W 睡=to sleep
+W 吧=(softens a suggestion)
+W 明天=tomorrow
+W 见=to see, to meet
+G 好像 + 在 + verb | 好像在眨眼睛 "as if they were blinking". 在 means "in the middle of doing".
+G …吧 | 快睡吧 "off to sleep now". Added at the end to suggest or gently tell someone to do something.
+G 明天见 | "See you tomorrow". The same pattern as 再见 "goodbye".
+U 识字(二) · Songs and Stories
+@2-9 Opening of the Three Character Classic
+L When people are born, their nature is good.
+L By nature people are alike; by practice they grow apart.
+L If they are not taught, their nature will change.
+L The way of teaching values steady focus.
+W 之=of
+W 初=beginning
+W 性=nature (human)
+W 本=originally
+W 善=good, kind
+W 相=each other
+W 近=near, close
+W 习=practice, habit
+W 远=far
+W 教=teaching
+W 迁=to move, to change
+W 道=way, method
+W 贵=valuable, to value
+W 专=focused, constant
+G Three-character rhythm | The Three Character Classic is read three characters at a time. Clap along to the beat and it is easy to memorise.
+G 之 = 的 | In classical Chinese 之 is like modern 的 ("of"): 人之初 = 人的初.
+@2-10 Animal Rhymes
+L Little bee, buzz buzz buzz, flies to the garden to gather nectar.
+L Little ants line up and move house together, so happy.
+L Little tadpole swims and swims and grows up into a little frog.
+W 蜜蜂=bee
+W 花园=garden
+W 采=to gather
+W 花蜜=nectar
+W 蚂蚁=ant
+W 排队=to line up
+W 搬家=to move house
+W 真=really
+W 快乐=happy
+W 蝌蚪=tadpole
+W 长大=to grow up
+W 变成=to become
+G Verb + 到 + place | 飞到花园 "fly to the garden". 到 marks where you end up.
+G 游呀游 | Verb + 呀 + verb: a sing-song way to show an action going on and on.
+@2-11 The Opposites Song
+L Big pairs with small, many pairs with few.
+L Long pairs with short, tall pairs with short.
+L Up pairs with down, left with right, front with back.
+W 少=few, little
+W 长=long
+W 短=short
+W 高=tall, high
+W 矮=short (in height)
+W 左=left
+W 右=right
+W 前=front
+W 后=back, behind
+G Opposites | 大↔小, 多↔少, 长↔短, 高↔矮, 左↔右, 前↔后. Learn them in pairs and you learn twice as fast.
+G Two sounds of 长 | "long" is cháng; "to grow" is zhǎng (长大).
+@2-12 Spring Dawn
+L Sleeping in spring, I didn't notice the dawn; everywhere I hear birds singing.
+L In the night came the sound of wind and rain; how many flowers have fallen?
+W 眠=to sleep
+W 觉=to notice, to be aware
+W 晓=dawn
+W 处处=everywhere
+W 闻=to hear
+W 啼=to sing, to call (of birds)
+W 夜=night
+W 风雨=wind and rain
+W 声=sound
+W 知=to know
+W 多少=how many, how much
+G 闻 = 听 | In classical Chinese 闻 means "to hear". Today it usually means "to smell".
+G 多少 "how many" | 知多少 "who knows how many". 多少 is still used today to ask about numbers.
+@2-13 The Little Monkey Comes Down the Mountain
+S A Chinese folk tale, retold simply
+L The little monkey came down the mountain and saw a big field of corn.
+L It picked an ear of corn, but when it reached a peach tree it threw the corn away to pick peaches.
+L Then it saw watermelons, then a rabbit, and in the end it had nothing at all.
+W 猴子=monkey
+W 下山=to go down a mountain
+W 玉米=corn, maize
+W 掰=to break off
+W 又=again
+W 扔=to throw away
+W 摘=to pick
+W 桃子=peach
+W 后来=afterwards
+W 最后=in the end
+W 拿到=to get hold of
+G Verb + 了 | 掰了一个玉米 "picked an ear of corn". It shows the action is completed.
+G 什么也没… | 什么也没拿到 "got nothing at all". 什么 + 也 + negative = "nothing at all".
+G The moral | Grab at everything and you end up with nothing. Stick with one thing to the end!
+U 课文(二) · Old Poems and Daily Life
+@2-14 Visiting the Hermit and Missing Him
+L Under the pine I ask the boy; he says his master has gone to gather herbs.
+L He is somewhere on this mountain, but the clouds are so deep I don't know where.
+W 松=pine
+W 问=to ask
+W 童子=boy, young servant
+W 言=to say
+W 师=master, teacher
+W 采药=to gather medicinal herbs
+W 只=only
+W 此=this
+W 深=deep
+W 处=place
+G A question-and-answer poem | "Where is your master?" "Gone to gather herbs." "Where?" "On this mountain, but the clouds are too deep to tell." A conversation is hidden inside.
+G 此 = 这 | In classical Chinese 此 is modern 这 ("this").
+@2-15 On the Pond
+L A little child punts a little boat, comes back with white lotuses picked in secret.
+L Not knowing how to hide his tracks, he leaves a path opened through the duckweed.
+W 娃=little child
+W 撑=to punt, to push (a boat)
+W 艇=small boat
+W 偷=secretly
+W 莲=lotus
+W 回=to return
+W 解=to know how to
+W 藏=to hide
+W 踪迹=trace, track
+W 浮萍=duckweed
+W 道=(measure word for lines, streaks)
+G Picture the scene | The child secretly picked lotuses, but the duckweed parted where the boat passed and gave him away. A sweet scene.
+G 一道 yí dào | Before a 4th tone, 一 becomes 2nd tone yí.
+@2-16 The Little Pond
+L The spring lets its thin trickle flow silently; the tree's shade on the water loves the soft, clear day.
+L The little lotus has just shown its sharp tip, and already a dragonfly stands on top.
+W 泉眼=mouth of a spring
+W 惜=to treasure
+W 细=thin, fine
+W 流=flow
+W 树阴=shade of a tree
+W 晴=clear, sunny
+W 柔=soft
+W 荷=lotus
+W 才=just, only just
+W 露=to show, to reveal
+W 角=horn, tip
+W 早=already, early
+W 蜻蜓=dragonfly
+W 立=to stand
+G 才 … 早 … | "only just…, already…". 才露 has just appeared, 早有 is already there.
+G 尖尖角 | Doubling the adjective vividly paints the sharp, pointed tip.
+@2-17 Painting a Rooster
+L The red crest on his head needs no tailoring; all snow-white he comes striding.
+L All his life he dares not speak lightly, but one crow and a thousand doors open.
+W 冠=crest, comb
+W 不用=no need to
+W 裁=to cut (cloth)
+W 满身=the whole body
+W 雪白=snow-white
+W 平生=all one's life
+W 敢=to dare
+W 轻=lightly
+W 言语=to speak
+W 门=door
+W 户=household
+G The rooster's morning | When the rooster crows "cock-a-doodle-doo", every household opens its door: morning has come.
+G 千门万户 | "a thousand doors, ten thousand homes" → countless homes. 千…万… means "very many".
+@2-18 Early to Bed, Early to Rise
+L Every day I go to bed early and get up early.
+L I get up at seven, brush my teeth, wash my face and eat breakfast.
+L I have never been late.
+W 早=early
+W 起=to get up
+W 点=o'clock
+W 起床=to get out of bed
+W 刷牙=to brush one's teeth
+W 洗脸=to wash one's face
+W 从来=ever, always (so far)
+W 迟到=to be late
+G Telling the time | 七点 seven o'clock, 八点半 half past eight. Number + 点.
+G 从来不… | "never…". It stresses that something has never happened.
+U 课文(三) · Stories and Festivals
+@2-19 The Dragon Boat Festival
+L The fifth day of the fifth month is the Dragon Boat Festival.
+L Grandma wraps zongzi, fragrant and sweet.
+L Everyone also goes down to the river to watch the dragon boat race.
+W 初五=fifth day (of a lunar month)
+W 端午节=Dragon Boat Festival
+W 包=to wrap
+W 粽子=zongzi (sticky rice in bamboo leaves)
+W 香=fragrant
+W 甜=sweet
+W 大家=everyone
+W 还=also, as well
+W 河边=riverside
+W 赛龙舟=dragon boat race
+G 又A又B | 又香又甜 "both fragrant and sweet". It names two qualities together.
+G Dates | 五月初五: in the lunar calendar, days 1 to 10 take 初. The first day is 初一.
+G 还 "also" | 大家还去… "everyone also goes to…".
+@2-20 A Rainbow After the Rain
+L The rain has stopped, and a rainbow hangs in the sky.
+L Red, orange, yellow, green, blue, indigo, violet,
+L seven colours in all, so beautiful!
+W 停=to stop
+W 挂=to hang
+W 座=(measure word for rainbows, bridges, mountains)
+W 彩虹=rainbow
+W 橙=orange
+W 靛=indigo
+W 紫=purple, violet
+W 一共=altogether
+W 种=kind, type
+W 颜色=colour
+W 好看=good-looking, pretty
+G Place + verb + 着 + thing | 天上挂着彩虹 "a rainbow hangs in the sky". It describes something present in a place.
+G Colour names | 红 橙 黄 绿 蓝 靛 紫 = red, orange, yellow, green, blue, indigo, violet.
+@2-21 The Little Gecko Borrows a Tail
+S A Chinese folk tale, retold simply
+L The little gecko's tail broke off, and it wanted to go and borrow one.
+L The fish, the old ox and the swallow all said, "My tail is useful. I can't lend it to you."
+L When it got home, its mother said, "Look, you've grown a new tail!"
+W 壁虎=gecko
+W 断=to break
+W 想=to want to
+W 借=to borrow, to lend
+W 条=(measure word for long things: tails, fish)
+W 燕子=swallow
+W 都=all
+W 有用=useful
+W 不能=cannot
+W 给=to give; to
+W 回=to go back
+W 新=new
+G 想 + verb | 想去借 "want to go and borrow". It says what you want to do.
+G 借给 + person | 借给你 "lend to you".
+G 都 "all" | When the subject is several people or things, put 都 before the verb.
+@2-22 Gudong!
+S A Chinese folk tale, retold simply
+L A papaya by the lake ripened and fell into the water with a "gudong!"
+L The rabbit got a fright and shouted, "Gudong is coming!"
+L Everyone ran after it, and only later did they learn it was just the sound of a papaya falling into the water.
+W 湖=lake
+W 木瓜=papaya
+W 熟=ripe
+W 掉=to fall, to drop
+W 发出=to give out (a sound)
+W 吓=to frighten, to be scared
+W 跳=to jump
+W 喊=to shout
+W 跟=to follow
+W 跑=to run
+W 才=only then
+W 知道=to know
+W 声音=sound, voice
+G 吓了一跳 | "got a fright". A handy phrase to learn as a whole.
+G 后来才… | "only later did…". 才 shows something happened late.
+G The moral | Don't just follow what others say; go and check for yourself.
+@2-23 My School Bag
+L In my school bag there are books, exercise books, pencils and a ruler.
+L When I've finished using them, I put them back where they belong.
+L When school is over, my bag is neat and tidy and I go home happily.
+W 书=book
+W 本子=exercise book, notebook
+W 铅笔=pencil
+W 尺子=ruler
+W 用=to use
+W 完=to finish
+W 以后=after
+W 它们=they, them (things)
+W 原来=original
+W 地方=place
+W 放学=to finish school for the day
+W 整齐=neat, tidy
+W 高兴=happy
+G Verb + 完 | 用完 "finish using". 完 shows an action is finished.
+G AABB adjectives | 整整齐齐 neatly, 高高兴兴 happily. Doubling a two-character adjective makes it more vivid.
