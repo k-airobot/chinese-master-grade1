@@ -1,0 +1,856 @@
+# English translation of data2.js (Grade 2)
+# 3단계 · 2학년 상권
+U 识字(一) · Nature and Daily Life
+@3-1 The Measure Word Song
+L One ox, two horses, three little lambs eating green grass.
+L One flower, one tree, one little river babbling along.
+L One book, one pen, I write my diary by the window.
+W 匹=(measure word for horses) | one horse
+W 青草=green grass
+W 朵=(measure word for flowers) | one flower
+W 棵=(measure word for trees) | one tree
+W 条=(measure word for long things) | one river
+W 河=river
+W 哗哗=splash, babble (sound of water)
+W 流=to flow
+W 本=(measure word for books) | one book
+W 支=(measure word for pens) | one pen
+W 窗=window
+W 日记=diary | to write a diary
+G Matching measure words | 头 (oxen), 匹 (horses), 只 (sheep, birds), 朵 (flowers), 棵 (trees), 条 (rivers, fish), 本 (books), 支 (pens). Each noun has its own measure word.
+G 在 + place + verb | 我在窗前写日记 "I write my diary in front of the window".
+@3-2 Trees Through the Seasons
+L Pines and cypresses are green all year round.
+L Maple leaves turn red when autumn comes.
+L Peach trees blossom in spring; apple trees bear fruit in autumn.
+L If we care for trees, the earth will be even more beautiful.
+W 松树=pine tree
+W 柏树=cypress
+W 都=all
+W 绿=green
+W 枫树=maple tree
+W 叶子=leaf
+W 到了=when it comes to
+W 就=then, right away
+W 变=to change
+W 结果=to bear fruit
+W 爱护=to care for, to protect
+W 美丽=beautiful
+G 到了…就… | "when … comes, then …". 到了秋天就变红了 "when autumn comes they turn red".
+G 是…的 | 一年四季都是绿的 "they are green all year round". It stresses a quality or state.
+@3-3 A Year on the Farm
+L Spring comes, and the farmers are busy sowing.
+L Summer is hot, and the rice shoots grow tall in the fields.
+L Autumn is cool, and the golden rice is gathered into the barn.
+L Winter is cold, but the whole family is full of laughter.
+W 农民=farmer
+W 伯伯=uncle (polite word for an older man)
+W 忙=busy
+W 播种=to sow seeds
+W 热=hot
+W 长=to grow
+W 凉=cool
+W 稻谷=rice (unhusked)
+W 金黄=golden
+W 收=to harvest
+W 仓=barn, storehouse
+W 冷=cold
+W 笑声=laughter
+G Season + weather | 春天暖, 夏天热, 秋天凉, 冬天冷. Learn each season with its weather word.
+G Verb + 得 + adjective | 长得高 "grow tall". It describes the result or degree of an action.
+U 课文(一) · Classical Poems
+@3-4 A Child Fishing
+L A tousle-haired child is learning to fish, sitting sideways on the moss, half hidden by the grass.
+L When a passer-by asks the way, he only waves from afar, afraid the fish will be scared, and won't answer.
+W 蓬头=tousled hair
+W 稚子=young child
+W 垂纶=to fish with a line
+W 侧坐=to sit sideways
+W 莓苔=moss
+W 映=to reflect; to screen
+W 借问=to ask (the way)
+W 遥=from afar
+W 招手=to wave
+W 怕=to be afraid
+W 惊=to be startled
+W 应=to answer
+G The scene in the poem | The child doesn't answer the stranger out loud but only waves. Why? So the fish won't swim away!
+G Two sounds of 应 | "to answer" is yìng (不应人); "should" is yīng (应该).
+@3-5 On the Stork Tower
+L The white sun sinks behind the mountains; the Yellow River flows into the sea.
+L To see a thousand li further, climb one more storey.
+W 依=to lean on
+W 尽=to come to an end
+W 黄河=the Yellow River
+W 入=to enter
+W 海=sea
+W 欲=to wish to
+W 穷=to reach the end of
+W 目=eye, sight
+W 更=further, again
+W 层=storey, floor
+W 楼=tower, building
+G 更上一层楼 | "climb one more storey" → keep reaching a higher level. It is still used today as a saying.
+G 更 gèng | "even more" is gèng; "to change" is gēng (更新).
+@3-6 Viewing the Waterfall at Mount Lu
+L The sun shines on Incense Burner Peak and purple mist rises; far off, a waterfall hangs over the stream.
+L It flies straight down three thousand feet, as if the Milky Way were falling from the highest heaven.
+W 香炉=Incense Burner (name of a peak)
+W 紫烟=purple mist
+W 瀑布=waterfall
+W 挂=to hang
+W 川=stream
+W 直=straight
+W 尺=chi (about a foot)
+W 银河=the Milky Way
+W 九天=the highest heaven
+G Exaggeration | 三千尺, 落九天. The poet exaggerates to show how high and mighty the waterfall is.
+G 疑是… | "as if it were…". The same expression as 疑是地上霜 in Quiet Night Thoughts.
+@3-7 A Night at a Mountain Temple
+L The tall tower rises a hundred feet; you could pick the stars by hand.
+L I dare not speak aloud, for fear of startling the people in heaven.
+W 危=high, lofty
+W 百=hundred
+W 可=can
+W 摘=to pick
+W 星辰=stars
+W 敢=to dare
+W 高声=loud voice
+W 语=to speak
+W 恐=to fear that
+G 不敢… | "not dare to…". 不敢高声语 "dare not speak loudly".
+G Imagination | The tower is so tall it seems to be the neighbour of the people in heaven.
+U 课文(二) · Fables and Folk Tales
+@3-8 The Frog in the Well
+S A Zhuangzi fable, retold simply
+L A frog lived in a well. A little bird flew by and landed on the rim.
+L The frog asked, "Where are you from?" The bird said, "I came from the sky. I flew more than a hundred li."
+L The frog laughed and said, "The sky is no bigger than the mouth of the well. Stop boasting!"
+L The bird said, "Jump out of the well and take a look."
+W 青蛙=frog
+W 井=well
+W 沿=edge, rim
+W 从=from
+W 哪儿=where
+W 不过=no more than
+W 那么=so, that
+W 别=don't
+W 大话=boast, big talk
+W 跳=to jump
+G 从…来 | "come from…". 你从哪儿来？ 我从天上来。
+G 别…了 | "stop …-ing". 你别说大话了！
+G The moral | Don't judge the whole world by the little you can see. The idiom is 坐井观天.
+@3-9 The Fox Borrows the Tiger's Might
+S A fable from the Strategies of the Warring States, retold simply
+L A tiger caught a fox. The fox said, "You can't eat me! Heaven sent me to rule over you animals."
+L "If you don't believe me, follow behind me and see whether everyone is afraid of me."
+L The fox walked in front and the tiger followed. When the animals saw them, they all fled in terror.
+L In fact, it was the tiger they feared, not the fox.
+W 老虎=tiger
+W 抓=to catch
+W 狐狸=fox
+W 派=to send
+W 管=to manage, to rule
+W 信=to believe
+W 后面=behind
+W 动物=animal
+W 吓=to frighten
+W 撒腿=to take to one's heels
+W 其实=in fact
+G 怕不怕 | "afraid or not". A yes/no question made with verb + 不 + verb.
+G 是A，不是B | 大家怕的是老虎，不是狐狸 "what they feared was the tiger, not the fox".
+@3-10 The Lazy Hanhao Bird
+S A Chinese folk tale, retold simply
+L Autumn came. The magpie was busy building a nest, but the hanhao bird slept all day.
+L The magpie urged it, "Build your nest quickly. Winter is coming."
+L The hanhao bird said, "The weather is so nice. I'll do it tomorrow."
+L Winter came. The hanhao bird had no nest and cried with cold, "Brrr, I'm freezing to death!"
+W 喜鹊=magpie
+W 做窝=to build a nest
+W 却=but, yet
+W 整天=all day
+W 睡觉=to sleep
+W 劝=to urge, to advise
+W 就要…了=to be about to
+W 天气=weather
+W 再=then, again (later)
+W 冻=to freeze
+W 直=continuously
+G 就要…了 | 冬天就要来了 "winter is about to come". It shows something will happen soon.
+G 却 | "but, yet". Used for something that goes against what came before.
+G The moral | Don't put off till tomorrow what you can do today.
+@3-11 Cao Chong Weighs the Elephant
+S A story from history, retold simply
+L Someone gave Cao Cao an elephant, and everyone wanted to know how heavy it was.
+L Seven-year-old Cao Chong said, "Lead the elephant onto a boat, see how far the boat sinks, and make a mark."
+L "Then lead the elephant ashore and load stones onto the boat until it sinks to the mark."
+L "Weigh the stones, and you'll know how heavy the elephant is."
+W 送给=to give (as a gift)
+W 大象=elephant
+W 知道=to know
+W 多重=how heavy
+W 岁=years old
+W 赶=to drive, to herd
+W 沉=to sink
+W 记号=mark
+W 岸=shore, bank
+W 装=to load
+W 称=to weigh
+G 多 + adjective | 多重 "how heavy", 多高 "how tall", 多大 "how old / how big".
+G The 把 sentence again | 把大象赶到船上 "lead the elephant onto the boat".
+G Verb + 一 + verb | 称一称 "give it a weigh".
+U 课文(三) · Nature and Geography
+@3-12 Song of the Chile Plain
+S Northern dynasties folk song
+L The Chile plain lies below the Yin Mountains.
+L The sky is like a round felt tent covering the wild lands on every side.
+L The sky is blue, blue; the plain is wide, wide; the wind blows, the grass bends, and cattle and sheep appear.
+W 川=plain
+W 似=to be like
+W 穹庐=round felt tent (yurt)
+W 笼盖=to cover
+W 野=open country
+W 苍苍=deep blue
+W 茫茫=vast, boundless
+W 吹=to blow
+W 低=low; to bend
+W 见=to appear (read xiàn)
+W 羊=sheep
+G 见 xiàn | In classical Chinese 见 meaning "to appear" is read xiàn. Today it is written 现.
+G AA adjectives | 苍苍, 茫茫. Doubling them creates a feeling of vastness.
+@3-13 Seeds Go Travelling
+L Dandelion seeds carry little white umbrellas; as soon as the wind blows, they fly far away.
+L Cocklebur seeds have spines and hitch a ride on animals' fur.
+L When pea pods dry in the sun they split open with a pop, and the peas jump out.
+L Plants have no feet, but each has its own clever way.
+W 蒲公英=dandelion
+W 种子=seed
+W 伞=umbrella
+W 一…就…=as soon as
+W 远方=far away
+W 苍耳=cocklebur
+W 刺=thorn, spine
+W 毛=fur, hair
+W 旅行=to travel
+W 豌豆=pea
+W 晒干=to dry in the sun
+W 裂开=to split open
+W 植物=plant
+W 办法=way, method
+G 一…就… | 风一吹，就飞 "as soon as the wind blows, they fly".
+G 以后 | 晒干以后 "after drying". It marks what comes later in time.
+@3-14 Mount Huangshan
+L Mount Huangshan is in Anhui Province and is one of China's famous mountains.
+L Huangshan has four wonders: strange pines, odd rocks, a sea of clouds and hot springs.
+L Some rocks look like monkeys, some look like immortals. It's truly amazing.
+W 省=province
+W 有名=famous
+W 绝=wonder, the very best
+W 奇=strange, wondrous
+W 怪=odd, weird
+W 云海=sea of clouds
+W 温泉=hot spring
+W 有的…有的…=some … others …
+W 仙人=immortal
+W 神奇=magical, amazing
+G 有的…有的… | "some … and others …". Used to describe things in groups.
+G 太…了 | 太神奇了 "so amazing". It expresses wonder.
+@3-15 Sun Moon Lake
+L Sun Moon Lake is the largest lake in Taiwan.
+L One side of the lake looks like the sun and the other like the moon, so it is called Sun Moon Lake.
+L In the early morning a thin mist floats on the lake; at noon the water sparkles in the sunlight.
+W 最=most
+W 湖=lake
+W 一边=one side
+W 所以=so, therefore
+W 清晨=early morning
+W 湖面=surface of the lake
+W 薄=thin
+W 雾=mist, fog
+W 中午=noon
+W 阳光=sunlight
+W 发光=to shine
+G 所以 | "so". What comes before is the reason; what follows 所以 is the result.
+G 最 | 最大的湖 "the largest lake". It forms the superlative.
+@3-16 Grape Valley
+L In Turpan, Xinjiang, there is a place called Grape Valley that produces fruit.
+L Big bunches of grapes hang on the trellises: red, white, purple and green.
+L When the grapes in the drying houses are dried by the wind, they become fragrant, sweet raisins.
+W 新疆=Xinjiang
+W 葡萄=grape
+W 沟=valley, gully
+W 出产=to produce
+W 水果=fruit
+W 串=(measure word for bunches)
+W 架子=trellis, rack
+W 晾房=drying house
+W 风干=to air-dry
+W 成=to become
+W 葡萄干=raisin
+G 有A的、B的… | 有红的、白的 "there are red ones and white ones". 的 turns a word into "the … one".
+G 一大串一大串 | Repeating the measure phrase paints bunch after bunch hanging in rows.
+U 课文(四) · Myths and Classical Poems
+@3-17 Yu the Great Tames the Flood
+S A Chinese myth, retold simply
+L Long, long ago, floods often drowned the fields and swept away homes.
+L Yu the Great led the people in digging channels to lead the floodwater into the sea.
+L He worked away from home for thirteen years, and three times he passed his own door without going in.
+W 以前=before, in the past
+W 洪水=flood
+W 常常=often
+W 淹没=to flood, to drown
+W 冲毁=to wash away
+W 房屋=house
+W 带领=to lead
+W 百姓=the common people
+W 挖=to dig
+W 河道=river channel
+W 引=to lead, to guide
+W 经过=to pass by
+G 很久很久以前 | "Long, long ago". The way old stories begin.
+G 三过家门而不入 | Passing his door three times without going in → putting everyone's needs before your own. A well-known idiom.
+@3-18 River Snow
+L Over a thousand hills no bird flies; on ten thousand paths no footprint.
+L In a lone boat, an old man in straw cape and hat fishes alone in the cold river snow.
+W 绝=to vanish
+W 径=path
+W 踪=footprint, trace
+W 灭=to disappear
+W 孤=lonely, solitary
+W 舟=boat
+W 蓑笠=straw cape and hat
+W 翁=old man
+W 独=alone
+W 钓=to fish
+W 寒=cold
+G Parallel lines | 千山↔万径, 鸟飞绝↔人踪灭. The matched pairs paint an empty winter scene.
+G First characters | The first characters of the lines, 千·万·孤·独, create a feeling of endless solitude.
+@3-19 Drawing Legs on a Snake
+S A fable from the Strategies of the Warring States, retold simply
+L Several men held a contest to draw a snake: whoever finished first would drink a pot of wine.
+L One man finished very quickly and thought, "I still have time. I'll draw some feet on the snake."
+L Just then another man finished and said, "Snakes have no feet. What you drew is not a snake!"
+W 几个=several, a few
+W 比赛=to compete; contest
+W 蛇=snake
+W 先=first
+W 壶=pot, jug
+W 酒=wine, alcohol
+W 时间=time
+W 给=for, to
+W 这时=at this moment
+W 另=another
+W 本来=originally
+G 谁…谁就… | "whoever …, that person …". 谁先画好，谁就能喝。
+G The moral | Adding something unnecessary can ruin the whole thing. The idiom is 画蛇添足.
+@3-20 The Boy Who Counted the Stars
+S A story from history, retold simply
+L At night Zhang Heng sat in the courtyard counting the stars one by one.
+L Grandma laughed at him: "There are so many stars. How can you count them all?"
+L Zhang Heng said, "The stars move, but their positions relative to each other don't change."
+L When Zhang Heng grew up, he became a famous astronomer.
+W 院子=courtyard
+W 颗=(measure word for stars, beads)
+W 数=to count
+W 那么=so
+W 清=clear
+W 动=to move
+W 之间=between
+W 位置=position
+W 不变=unchanging
+W 天文学家=astronomer
+G Description + 地 + verb | 一颗一颗地数 "count one by one". 地 (de) links a description to a verb.
+G Verb + 得清 | 数得清 "can count clearly", 数不清 "can't count".
+@3-21 My Good Friend
+L My good friend is called Xiaohong. She lives across from my house.
+L We go to school together and do homework together, and sometimes we quarrel.
+L After a quarrel, I say "sorry" first, and she smiles.
+L Good friends help each other and forgive each other.
+W 朋友=friend
+W 对面=opposite, across from
+W 作业=homework
+W 有时候=sometimes
+W 吵架=to quarrel
+W 对不起=sorry
+W 互相=each other
+W 帮助=to help
+W 原谅=to forgive
+G 有时候 | "sometimes". 有时候也会吵架 "sometimes we quarrel too".
+G 就是… | "is exactly…". 好朋友就是要互相帮助。
+@3-22 Plum Blossoms
+L A few sprays of plum in the corner of the wall bloom alone, defying the cold.
+L From afar I know they are not snow, because a faint fragrance drifts my way.
+W 墙角=corner of a wall
+W 数=a few (read shù)
+W 枝=branch, spray
+W 梅=plum blossom
+W 凌寒=to brave the cold
+W 独自=alone
+W 遥=from afar
+W 为=because (read wèi)
+W 暗香=faint fragrance
+G Two sounds of 数 | "a few" is shù (数枝); "to count" is shǔ (数星星).
+G 为 wèi | "because of" is wèi; "to become" is wéi.
+@3-23 A Winter Morning
+L When I get up in the morning, beautiful frost flowers have formed on the window.
+L I put on my thick padded coat, my hat and my gloves.
+L Outside the north wind whistles, and my nose is frozen red.
+L Mum gives me a cup of hot milk, and I feel warm inside.
+W 窗户=window
+W 结=to form
+W 冰花=frost pattern
+W 穿=to put on, to wear
+W 厚=thick
+W 棉衣=padded coat
+W 戴=to put on, to wear (hat, gloves)
+W 帽子=hat
+W 手套=gloves
+W 北风=north wind
+W 呼呼=whoosh (of wind)
+W 鼻子=nose
+W 牛奶=milk
+W 暖洋洋=warm and cosy
+G 穿 vs 戴 | Clothes and shoes take 穿; hats, gloves and glasses take 戴.
+G ABB adjectives | 暖洋洋 warm and cosy, 红红的 nice and red. They make the feeling vivid.
+@3-24 Pity the Farmers (No. 1)
+L Sow one grain of millet in spring, reap ten thousand grains in autumn.
+L Across the land no field lies idle, yet farmers still starve to death.
+W 种=to plant (read zhòng)
+W 粒=grain
+W 粟=millet
+W 收=to harvest
+W 颗=grain, kernel
+W 四海=the whole land, all within the four seas
+W 闲=idle
+W 农夫=farmer
+W 犹=still, yet
+W 饿死=to starve to death
+G Two sounds of 种 | "to plant" is zhòng (种树); "seed, kind" is zhǒng (种子).
+G Contrast | 一粒↔万颗, 无闲田↔饿死. The contrasts make the farmers' hardship hit hard.
+# 4단계 · 2학년 하권
+U 识字(一) · Spring
+@4-1 Village Life
+L Grass grows and orioles fly in the second month; willows brushing the dykes are drunk on spring mist.
+L The children come home early from school and hurry to fly kites in the east wind.
+W 长=to grow (read zhǎng)
+W 莺=oriole
+W 拂=to brush against
+W 堤=dyke, embankment
+W 杨柳=willow
+W 醉=drunk
+W 儿童=children
+W 散学=to let out of school
+W 归来=to come back
+W 趁=to take advantage of
+W 东风=east wind, spring breeze
+W 纸鸢=kite
+G A spring scene | Grass, orioles, willows, the spring breeze and kite flying: spring captured like a painting.
+G 散 sàn | "to scatter, to end" is sàn (散学); "loose" is sǎn.
+@4-2 Ode to the Willow
+L Dressed in green jade, a tall tree stands; ten thousand strands hang down like green silk ribbons.
+L Who cut out these slender leaves? The spring wind of the second month is like scissors.
+W 碧玉=green jade
+W 妆=to adorn
+W 垂=to hang down
+W 丝绦=silk ribbon
+W 细=slender
+W 裁=to cut out
+W 似=to be like
+W 剪刀=scissors
+G Metaphors | Willow → green jade, branches → green silk ribbons, spring wind → scissors.
+G Question and answer | 不知…谁裁出 asks; 二月春风似剪刀 answers.
+@4-3 Where Is Spring?
+L Let's go and find spring.
+L Little grasses peek out from the ground. Are they spring's eyebrows?
+L The ice on the stream has melted and it trickles along. Is that spring's song?
+L Spring is in the trees, in the flowers and on our smiling faces.
+W 找=to look for
+W 小草=little grass
+W 探出头=to peek out
+W 眉毛=eyebrow
+W 小溪=brook, stream
+W 冰=ice
+W 化=to melt
+W 丁丁冬冬=tinkle, trickle (sound of water)
+W 歌声=singing
+W 笑脸=smiling face
+G …吧？ | 那是春天的眉毛吧？ "Those must be spring's eyebrows, right?" Used for a guess.
+G Personification | Sprouts = eyebrows, the stream = a song. Spring is described like a person.
+@4-4 Spring Rain
+L The spring rain patters down on the fields, and the wheat shoots drink their fill.
+L The spring rain falls in the garden, and the peach blossoms blush and smile.
+L The spring rain falls in the pond, and the little fish happily blow bubbles.
+W 沙沙=pitter-patter
+W 田野=fields
+W 麦苗=wheat seedling
+W 饱=full
+W 池塘=pond
+W 高兴=happy
+W 吐=to spit out, to blow
+W 泡泡=bubble
+G Adjective + 地 + verb | 高兴地吐 "happily blow", 沙沙地下 "patter down".
+G Repeated frame | 下在…里 repeats to show, one by one, where the rain falls.
+U 识字(二) · China
+@4-5 My Motherland
+L My motherland is China. She has the long, long Yangtze and Yellow River.
+L In the north is the Great Wall; in the south, the lovely landscape of Guilin.
+L The capital Beijing has Tiananmen, and the treasure island Taiwan lies to the southeast.
+W 祖国=motherland
+W 长江=the Yangtze River
+W 北方=the north
+W 长城=the Great Wall
+W 南方=the south
+W 桂林=Guilin
+W 山水=landscape, scenery
+W 首都=capital
+W 北京=Beijing
+W 天安门=Tiananmen
+W 宝岛=treasure island
+G Directions | 东 南 西 北, 东南方 southeast, 北方 north. Add 方 to mean "… side, … part".
+G Place + 有 + thing | 北方有万里长城 "in the north there is the Great Wall".
+@4-6 Traditional Festivals
+L At Spring Festival we put up couplets and the whole family gathers to eat dumplings.
+L At the Lantern Festival we look at lanterns, and the round tangyuan are sweet and fragrant.
+L At Qingming we sweep the graves; at the Dragon Boat Festival we race dragon boats.
+L At Mid-Autumn the moon is round; at the Double Ninth we climb high.
+W 传统=tradition
+W 节日=festival
+W 春节=Spring Festival (Chinese New Year)
+W 贴=to stick, to put up
+W 春联=spring couplets
+W 团圆=to be reunited
+W 饺子=dumpling
+W 元宵节=Lantern Festival
+W 花灯=decorated lantern
+W 汤圆=tangyuan (sweet rice balls)
+W 清明节=Qingming Festival (Tomb-Sweeping Day)
+W 扫墓=to sweep graves
+W 中秋节=Mid-Autumn Festival
+W 重阳节=Double Ninth Festival
+W 登高=to climb a height
+G Festival calendar | 春节 (lunar 1/1) → 元宵节 (1/15) → 清明节 (early April) → 端午节 (5/5) → 中秋节 (8/15) → 重阳节 (9/9).
+G 又…又… | 甜又香 "sweet and fragrant".
+@4-7 Chinese Food
+L Northerners love noodles and dumplings; southerners love rice.
+L Peking duck smells delicious; Sichuan hot pot is fiery hot.
+L For breakfast there are steamed buns, youtiao and soy milk. So tasty!
+W 美食=delicious food
+W 面条=noodles
+W 米饭=cooked rice
+W 烤鸭=roast duck
+W 香喷喷=delicious-smelling
+W 火锅=hot pot
+W 辣=spicy, hot
+W 包子=steamed bun
+W 油条=youtiao (fried dough stick)
+W 豆浆=soy milk
+W 好吃=tasty, delicious
+G 好 + verb | 好吃 tasty, 好看 good-looking, 好听 nice to hear.
+G Cooking words | 烤 roast, 炒 stir-fry, 煮 boil, 蒸 steam. The first character of a dish name often tells you how it's cooked.
+U 课文(一) · Classical Poems
+@4-8 Leaving Jingci Temple at Dawn
+L West Lake in the sixth month, after all, is unlike any other season.
+L Lotus leaves reach the sky in endless green; lotus flowers in the sun glow a special red.
+W 毕竟=after all
+W 西湖=West Lake
+W 风光=scenery
+W 与=with, and
+W 四时=the four seasons
+W 同=the same
+W 接=to reach, to meet
+W 无穷=endless
+W 碧=jade green
+W 映=to be lit by
+W 荷花=lotus flower
+W 别样=especially, uniquely
+G Colour contrast | 碧 (green) ↔ 红 (red). Green leaves and red flowers stand out vividly.
+G 不与…同 | "not the same as…". In modern Chinese: 跟…不一样.
+@4-9 Quatrain
+L Two orioles sing in the green willows; a line of white egrets rises into the blue sky.
+L My window frames the thousand-year snow of the western peaks; at my door are moored boats bound ten thousand li to Eastern Wu.
+W 黄鹂=oriole
+W 鸣=to sing, to call
+W 翠=emerald green
+W 白鹭=egret
+W 青天=blue sky
+W 含=to hold, to contain
+W 岭=ridge, peak
+W 千秋=a thousand years
+W 泊=to moor
+G Full of colour | 黄 yellow, 翠 green, 白 white, 青 blue. Four colours paint a bright spring.
+G Parallel lines | 两个↔一行, 黄鹂↔白鹭, 千秋↔万里. All four lines are paired.
+@4-10 Grass on the Ancient Plain (excerpt)
+L Lush, lush grows the grass on the plain; once a year it withers and flourishes.
+L Wildfire cannot burn it all; when the spring wind blows it grows again.
+W 离离=lush, thick
+W 原=plain
+W 岁=year
+W 枯=to wither
+W 荣=to flourish
+W 野火=wildfire
+W 烧=to burn
+W 尽=completely
+W 又=again
+W 生=to grow
+G Verb + 不尽 | 烧不尽 "cannot burn it all". A negative potential complement.
+G Unbreakable life | Grass that grows back each spring after burning: a symbol of the strength to overcome hardship.
+U 课文(二) · Fables
+@4-11 Pulling Up Seedlings to Help Them Grow
+S A Mencius fable, retold simply
+L Long ago there was a man who wished the rice shoots in his field would grow faster.
+L He went to look every day, but the shoots didn't seem to have grown at all.
+L He thought of a plan and pulled the shoots up a little, one by one.
+L The next day his son ran to the field to look: the shoots had all withered and died.
+W 古时候=in ancient times
+W 盼望=to long for
+W 快=fast
+W 一些=a little
+W 一点儿=a little
+W 想出=to think up
+W 往上=upward
+W 拔=to pull up
+W 第二天=the next day
+W 儿子=son
+W 枯死=to wither and die
+G 一点儿也没有… | "not … at all". It strengthens the negative.
+G The moral | Rushing things only spoils them. The idiom is 揠苗助长.
+@4-12 Waiting by the Stump for a Rabbit
+S A Hanfeizi fable, retold simply
+L In the state of Song there was a farmer working in his field one day.
+L Suddenly a rabbit came running, crashed into a tree stump and died.
+L The farmer was overjoyed. From then on he stopped farming and sat by the stump every day waiting for rabbits.
+L No rabbit ever came again, and his fields were overgrown with weeds.
+W 农夫=farmer
+W 干活=to work
+W 忽然=suddenly
+W 撞=to crash into
+W 树桩=tree stump
+W 极了=extremely
+W 从此=from then on
+W 种地=to farm
+W 旁边=beside
+W 等=to wait
+W 再也没有=never again
+W 野草=weeds
+G Adjective + 极了 | 高兴极了 "overjoyed". It shows a very high degree.
+G The moral | Hoping for luck without working gets you nothing.
+@4-13 The Tortoise and the Hare
+S An Aesop fable, retold simply
+L The hare laughed at the tortoise for crawling so slowly. The tortoise said, "Let's have a race!"
+L The race began. The hare was soon far ahead and thought, "I'll take a nap first."
+L Step by step, the tortoise crawled forward without stopping.
+L When the hare woke up, the tortoise had already reached the finish line.
+W 乌龟=tortoise, turtle
+W 比=to compete
+W 开始=to begin
+W 一下子=in an instant
+W 一会儿=a little while
+W 步=step
+W 停=to stop
+W 往前=forward
+W 醒=to wake up
+W 的时候=when
+W 已经=already
+W 终点=finish line
+G …的时候 | 兔子醒来的时候 "when the hare woke up".
+G 已经…了 | 已经到了 "had already arrived".
+@4-14 The Boy Who Cried Wolf
+S An Aesop fable, retold simply
+L A shepherd boy was bored and shouted, "Wolf! The wolf is coming!"
+L The farmers ran up the hill with hoes but saw no wolf, and the boy laughed and laughed.
+L Later a wolf really came. The boy shouted again, but nobody believed him.
+W 放羊=to herd sheep
+W 觉得=to feel
+W 无聊=bored
+W 狼=wolf
+W 拿=to hold, to carry
+W 锄头=hoe
+W 哈哈大笑=to roar with laughter
+W 真的=really
+W 谁也=nobody, anyone
+W 相信=to believe
+G 谁也不… | "nobody …". 谁也不相信他了 "nobody believed him".
+G The moral | If you tell lies, no one will believe you when you really need help.
+U 课文(三) · Myths and History
+@4-15 Yi Shoots Down Nine Suns
+S A Chinese myth, retold simply
+L In ancient times there were ten suns in the sky, and the earth was baked until it cracked.
+L The crops all withered and people were so hot they could hardly breathe.
+L The hero Yi took up his magic bow and shot down nine suns in one go.
+L From then on only one sun remained in the sky, and the earth came back to life.
+W 远古=remote antiquity
+W 被=(marks the passive)
+W 晒=to bake in the sun
+W 口子=crack, gap
+W 庄稼=crops
+W 喘气=to breathe, to pant
+W 英雄=hero
+W 神弓=magic bow
+W 一口气=in one go
+W 射=to shoot
+W 剩下=to remain
+W 生机=life, vitality
+G The 被 sentence | 大地被晒得裂开了 "the earth was baked until it cracked". 被 marks the passive.
+G Verb + 不过来 | 喘不过气来 "can't catch one's breath".
+@4-16 Kong Rong Gives Up the Pears
+S A story from history, retold simply
+L When Kong Rong was four, a guest came to the house and brought a plate of pears.
+L His father let Kong Rong choose first, and he took the smallest one.
+L His father asked why. Kong Rong said, "I'm the youngest, so I should eat a small one and leave the big ones for my brothers."
+W 客人=guest
+W 盘=plate
+W 梨=pear
+W 让=to let; to give way
+W 为什么=why
+W 年纪=age
+W 应该=should
+W 留给=to leave for
+G 让 + person + verb | 爸爸让孔融先拿 "Father let Kong Rong choose first".
+G 应该 | "should". 我应该吃小的 "I should eat a small one".
+@4-17 Sima Guang
+S A story from history, retold simply
+L Sima Guang was playing in the courtyard with friends when a child climbed onto a big water jar and fell in.
+L The other children ran away in fright, but Sima Guang stayed calm.
+L He lifted a big stone and smashed the jar with all his strength. The water poured out and the child was saved.
+W 玩=to play
+W 水缸=water jar
+W 不小心=carelessly, by accident
+W 掉=to fall
+W 别的=other
+W 冷静=calm
+W 搬=to lift, to move
+W 块=(measure word for lumps, pieces)
+W 用力=with all one's strength
+W 砸破=to smash
+W 得救=to be saved
+G 却 | 别的孩子都跑了，司马光却很冷静 "the others all ran, but Sima Guang stayed calm".
+G Verb + 进去/出来 | 掉了进去 "fell in", 流了出来 "flowed out". Directional complements.
+U 课文(四) · Science and Daily Life
+@4-18 A Summer Thunderstorm
+L Black clouds fill the sky and press down heavily; the leaves on the trees don't stir.
+L Suddenly there's a flash of lightning, then a rumble of thunder.
+L Whoosh, whoosh, whoosh, the heavy rain begins.
+L The rain stops, a rainbow hangs in the sky, and the air is so fresh!
+W 满天=the whole sky
+W 乌云=dark cloud
+W 黑沉沉=dark and heavy
+W 压=to press
+W 一动不动=motionless
+W 闪电=lightning
+W 接着=next, then
+W 轰隆隆=rumble
+W 雷声=thunder
+W 下起来=to start to fall
+W 空气=air
+W 多么=how
+W 清新=fresh
+G Verb + 起来 | 下起来了 "started to rain". It marks the start of an action.
+G 多么…啊！ | "How …!" An exclamation.
+@4-19 Life in Space
+L Astronauts live in a space station in outer space.
+L In space things have no weight, so people and water float.
+L When astronauts sleep, they get into a sleeping bag and strap themselves in.
+L Seen from the space station, the earth is a beautiful blue planet.
+W 宇航员=astronaut
+W 太空=outer space
+W 空间站=space station
+W 东西=thing
+W 重量=weight
+W 飘=to float
+W 钻=to get into, to squeeze into
+W 睡袋=sleeping bag
+W 固定=to fasten, to fix
+W 地球=the earth
+W 蓝色=blue
+W 星球=planet, celestial body
+G 要 + verb | 要钻进睡袋 "have to get into a sleeping bag". It shows need or duty.
+G Two sounds of 东西 | "thing" is dōngxi (neutral tone); "east and west" is dōng xī.
+@4-20 How Animals Spend the Winter
+L As soon as autumn arrives, the swallows fly off to the warm south.
+L The little squirrel is busy collecting pine cones and hides them in a hole in a tree.
+L Frogs and snakes burrow into the soil and sleep right through to spring.
+L The big bear eats until it's nice and plump, then hides in a cave to hibernate.
+W 燕子=swallow
+W 温暖=warm
+W 松鼠=squirrel
+W 收集=to collect
+W 松果=pine cone
+W 藏=to hide
+W 树洞=tree hollow
+W 泥土=soil, earth
+W 一觉=one sleep
+W 熊=bear
+W 胖=fat, plump
+W 躲=to hide
+W 山洞=cave
+W 冬眠=to hibernate
+G 一…就… | 秋天一到，燕子就飞走 "as soon as autumn comes, the swallows fly away".
+G Two sounds of 觉 | "sleep" is jiào (一觉, 睡觉); "to feel" is jué (觉得).
+@4-21 The Story of Shells
+L Long ago, people thought shells were pretty and hard to come by.
+L So people used shells as money to buy things.
+L That's why many characters to do with money have the 贝 (shell) radical, such as 购, 财, 货 and 贵.
+W 贝壳=shell
+W 漂亮=pretty
+W 容易=easy
+W 得到=to get
+W 当作=to treat as, to use as
+W 钱=money
+W 买=to buy
+W 有关=related to
+W 字旁=side radical
+W 比如=for example
+W 贵=expensive
+G 把A当作B | 把贝壳当作钱 "use shells as money".
+G Guessing meaning from radicals | 贝 (shell) → money and wealth. 氵 → water, 木 → wood, 口 → mouth and speech.
+@4-22 A Bowl of Rice
+L Where does the bowl of rice I eat come from?
+L Farmers plant the rice, and factory workers run machines to turn it into polished rice.
+L Drivers take the rice to the shops, and Mum buys it and cooks it into delicious rice.
+L A single bowl of rice takes the work of so many people!
+W 碗=bowl
+W 稻子=rice plant
+W 工人=worker
+W 叔叔=uncle (polite word for a man)
+W 机器=machine
+W 大米=rice (polished)
+W 司机=driver
+W 运=to transport
+W 商店=shop
+W 煮=to boil, to cook
+W 劳动=work, labour
+G …呢？ | 是从哪里来的呢？ 呢 gives a question a wondering tone.
+G 变成 / 煮成 | Verb + 成: "turn into, make into". 把稻谷变成大米.
+@4-23 I've Grown Up
+L Before, I needed Mum to help me get dressed and tie my shoelaces.
+L Now I can sort out my own school bag and even help Mum wash the dishes.
+L I've learned lots of characters and can read storybooks by myself.
+L I've grown up. I'm a second-grader now!
+W 帮=to help
+W 衣服=clothes
+W 系=to tie
+W 鞋带=shoelace
+W 现在=now
+W 会=can (have learned to)
+W 自己=oneself
+W 整理=to tidy, to sort out
+W 洗碗=to wash the dishes
+W 学会=to learn (to do)
+W 汉字=Chinese character
+W 故事书=storybook
+G 会 vs 能 | 会: can because you have learned how (我会洗碗). 能: able to, have the ability or chance (我能自己读书).
+G 以前 ↔ 现在 | Comparing then and now shows how you have grown.
+@4-24 Goodbye, Second Grade
+L A year has passed and I've made lots of new friends.
+L I can recite many old poems and I know lots of fun stories.
+L Thank you, teacher; thank you, classmates. Third grade, here I come!
+W 过去=to pass
+W 认识=to get to know
+W 背=to recite, to learn by heart
+W 古诗=classical poem
+W 有趣=interesting, fun
+W 故事=story
+W 谢谢=thank you
+W 同学=classmate
+G Verb + 了 + quantity | 认识了很多新朋友 "got to know many new friends".
+G Two sounds of 背 | "to recite; the back" is bèi; "to carry on the back" is bēi (背书包).
