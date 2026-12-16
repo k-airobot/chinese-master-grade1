@@ -1,0 +1,826 @@
+# English translation of data3.js (Grade 3)
+# 5단계 · 3학년 상권
+U 学校与秋天 · School and Autumn
+@5-1 A New Term
+L The new term has begun, and I've moved up to third grade.
+L The classroom has new desks and chairs, and my classmates' pictures are on the wall.
+L The teacher said, "In third grade you'll learn to write compositions. Observe a lot and read a lot."
+L On the first page of my notebook I wrote down my goals for the new term.
+W 学期=school term
+W 升=to rise, to move up
+W 教室=classroom
+W 换=to change, to replace
+W 桌椅=desks and chairs
+W 墙=wall
+W 作文=composition, essay
+W 观察=to observe
+W 页=page
+W 目标=goal
+G 要 + verb + 了 | 要学写作文了 "you're about to learn to write compositions". It shows the near future.
+G 多 + verb | 多观察，多读书 "observe a lot, read a lot". 多 before a verb is a piece of advice.
+@5-2 What I Saw
+L A herd boy rides a yellow ox; his singing rings through the woods.
+L He means to catch a chirping cicada, and suddenly shuts his mouth and stands still.
+W 牧童=herd boy
+W 骑=to ride
+W 振=to ring out, to shake
+W 林樾=woods
+W 意欲=to intend to
+W 捕=to catch
+W 鸣=to chirp, to sing
+W 蝉=cicada
+W 闭口=to shut one's mouth
+W 立=to stand
+G From motion to stillness | Singing (歌声振林樾) → suddenly stopping (忽然闭口立). The poem captures the moment movement turns to stillness.
+G 忽然 | "suddenly". Still used exactly the same way today.
+@5-3 Mountain Walk
+L Far up the cold autumn mountain a stone path slants; where white clouds rise there are homes.
+L I stop my carriage to enjoy the maple woods at dusk; frosted leaves are redder than spring flowers.
+W 寒山=autumn mountain
+W 石径=stone path
+W 斜=slanting (read xiá)
+W 人家=homes, households
+W 停车=to stop the carriage
+W 坐=because (classical)
+W 枫林=maple woods
+W 霜叶=frosted leaves
+W 于=than
+G A 红于 B | 霜叶红于二月花 "frosted leaves are redder than second-month flowers". Here 于 means "than".
+G 斜 xiá | Textbooks read it xiá to keep the rhyme. Normally it's xié.
+@5-4 For Liu Jingwen
+L The lotus is gone, no leaf left to hold off the rain; the chrysanthemum fades, yet frost-defying stems remain.
+L Remember, my friend, the best scene of the year: the time when oranges are yellow and tangerines green.
+W 荷=lotus
+W 擎=to hold up
+W 盖=cover (the lotus leaf)
+W 菊=chrysanthemum
+W 残=to wither, to fade
+W 犹=still
+W 傲霜=to defy the frost
+W 君=you (polite)
+W 须=must
+W 橙=orange
+W 橘=tangerine
+G 已 ↔ 犹 | 已无 "already gone" ↔ 犹有 "still there". It contrasts what has vanished with what remains.
+G The meaning | Late autumn may look bleak, but it is the best time, when fruit ripens. The poem encourages a friend.
+@5-5 Written at Night
+L Rustling paulownia leaves send a cold sound; the autumn wind on the river stirs the traveller's heart.
+L I know some children are hunting crickets: deep in the night, by the hedge, one lamp is shining.
+W 萧萧=rustling (of wind)
+W 梧叶=paulownia leaves
+W 送=to send
+W 客情=a traveller's feelings
+W 挑=to poke out, to catch (read tiǎo)
+W 促织=cricket
+W 篱落=hedge, fence
+W 灯=lamp
+G Sound and light | 萧萧 (sound) → 一灯明 (light). We feel the autumn night with our ears and eyes.
+G Far from home | The poem holds the feelings of a traveller (客) who thinks of home in the autumn wind.
+@5-6 Autumn Rain
+L Autumn rain is like a key that gently opens the great gate of autumn.
+L It gave yellow to the ginkgo trees and red to the maples.
+L In the orchard, the scent of apples and pears drifts far, far away.
+L Once the autumn rain falls, it grows colder day by day.
+W 钥匙=key
+W 轻轻=gently
+W 打开=to open
+W 大门=gate, front door
+W 银杏树=ginkgo tree
+W 果园=orchard
+W 香味=scent, fragrance
+W 一天比一天=day by day
+G A 像 B | 秋雨像一把钥匙 "autumn rain is like a key". A simile.
+G 把 A 给了 B | 把黄色给了银杏树 "gave yellow to the ginkgo".
+G 一天比一天 | "more each day". It shows a change that keeps going.
+@5-7 Sounds of Autumn
+L Listen: leaves float down from the trees, rustle, rustle, as if saying goodbye.
+L Listen: crickets hide in the grass, chirp, chirp, singing autumn songs.
+L Listen: wild geese fly across the sky in a line, calling as they fly.
+L The sounds of autumn are everywhere, waiting for you to listen.
+W 飘=to float, to drift
+W 再见=goodbye
+W 蟋蟀=cricket
+W 草丛=clump of grass
+W 排队=to line up
+W 天空=sky
+W 一边…一边…=while … also …
+W 地方=place
+W 等=to wait
+G 一边…一边… | 一边飞一边叫 "calling while flying". Two actions at the same time.
+G Sound words | 沙沙 (rustle), 嚯嚯 (chirp). Words that imitate sounds make writing come alive.
+U 童话 · Fairy Tales
+@5-8 The Little Match Girl
+S A Hans Christian Andersen tale, retold simply
+L On New Year's Eve it was bitterly cold, and a little girl was selling matches barefoot in the street.
+L All day long nobody had bought a single match from her.
+L She struck a match and saw a warm stove and a delicious roast goose.
+L She struck another and saw her grandmother, who had loved her most.
+W 大年夜=New Year's Eve
+W 光着脚=barefoot
+W 街=street
+W 卖=to sell
+W 火柴=match
+W 根=(measure word for thin, long things)
+W 擦着=to strike (a match)
+W 火炉=stove
+W 烤鹅=roast goose
+W 疼爱=to love dearly
+G Verb + 过 | 没有买过 "had never bought". 过 marks experience.
+G 买 vs 卖 | 买 mǎi "to buy", 卖 mài "to sell". Tell them apart by shape and by tone.
+@5-9 The Ugly Duckling
+S A Hans Christian Andersen tale, retold simply
+L Mother Duck hatched a brood of ducklings, and one of them was big and ugly.
+L Everyone bullied him and called him "ugly duckling", so he had no choice but to leave home.
+L He survived the cold winter, and when spring came he flew to the lake.
+L He looked into the water, and it turned out he was a beautiful white swan!
+W 孵=to hatch
+W 群=group, flock
+W 其中=among them
+W 丑=ugly
+W 欺负=to bully
+W 只好=to have no choice but to
+W 离开=to leave
+W 熬过=to get through, to survive
+W 寒冷=cold
+W 原来=it turns out
+W 天鹅=swan
+G 只好 | "have no choice but to". Used when there is no other way.
+G 原来 | "it turns out". Used when you discover something new.
+@5-10 The Squirrel's Storeroom
+L In autumn the little squirrel hid pine cones in a tree hole one by one.
+L The little rabbit laughed at him: "Why are you in such a hurry? It's still warm."
+L Winter came, heavy snow covered the forest, and the rabbit couldn't find anything to eat.
+L The squirrel opened his storeroom and said, "Don't worry. Let's eat together."
+W 储藏室=storeroom
+W 着急=anxious, in a hurry
+W 干什么=what for
+W 暖和=warm
+W 盖住=to cover
+W 森林=forest
+W 找不到=can't find
+W 担心=to worry
+G Verb + 不到 | 找不到 "can't find". The action doesn't reach its result.
+G …呢 | 天气还暖和呢 "it's still warm, you know". It stresses the situation.
+G The moral | Those who prepare ahead can even help others in hard times.
+U 文言与发明 · Classical Chinese and Inventions
+@5-11 Sima Guang (Classical)
+S Original text from the History of Song
+L Some children were playing in a courtyard; one climbed onto a jar, slipped and fell into the water.
+L The others all fled, but Guang took a stone and struck the jar, breaking it.
+L The water gushed out and the child was saved.
+W 群=many, a group of
+W 戏=to play
+W 于=in, at
+W 庭=courtyard
+W 登=to climb
+W 瓮=large jar
+W 跌=to slip, to fall
+W 没=to sink (read mò)
+W 众=the crowd, everyone
+W 皆=all
+W 弃=to abandon
+W 持=to hold
+W 击=to strike
+W 迸=to gush out
+W 得活=to be saved
+G Reading classical Chinese | 于 = 在 (at), 皆 = 都 (all), 之 = 它 (it). One classical character often equals a modern two-character word.
+G Two sounds of 没 | "to sink" is mò (没水中); "not have" is méi (没有).
+G Grade 2 "Sima Guang" | You learned the same story in plain modern Chinese. Compare the two.
+@5-12 The Invention of Paper
+L Long ago people carved characters on tortoise shells, and later wrote on bamboo strips and silk.
+L Bamboo was too heavy and silk too expensive; both were inconvenient.
+L Cai Lun of the Eastern Han made light, cheap paper from bark, rags and old fishing nets.
+L Papermaking is one of the Four Great Inventions of ancient China.
+W 刻=to carve
+W 龟甲=tortoise shell
+W 竹片=bamboo strip
+W 丝绸=silk
+W 重=heavy
+W 方便=convenient
+W 树皮=bark
+W 破布=rags
+W 渔网=fishing net
+W 造=to make
+W 便宜=cheap
+W 古代=ancient times
+W 发明=invention
+W 之一=one of
+G 太… | 太重, 太贵 "too heavy, too expensive". It shows excess.
+G …之一 | 四大发明之一 "one of the Four Great Inventions".
+@5-13 The Great Wall
+L The Great Wall is a wall built by the ancient Chinese, more than ten thousand li long.
+L Like a long dragon, it winds over high mountains and through deserts into the distance.
+L There were no machines then; every huge block of stone was carried up the mountains by people.
+L The Great Wall is a world-famous wonder.
+W 修建=to build
+W 城墙=city wall
+W 龙=dragon
+W 沙漠=desert
+W 弯弯曲曲=winding
+W 伸=to stretch
+W 巨大=huge
+W 条石=long stone block
+W 靠=to rely on
+W 抬=to carry (together)
+W 山岭=mountain ridge
+W 世界=world
+W 奇迹=wonder, miracle
+G 有 + amount + 长 | 有一万多里长 "is over ten thousand li long". 有 + amount + adjective gives a size.
+G 全靠… | "relied entirely on …". 全靠人们抬上山岭.
+U 山水古诗 · Landscape Poems
+@5-14 Gazing at Tianmen Mountain
+L Tianmen Mountain is split in two where the Chu River breaks through; the green water flows east and turns back here.
+L Green mountains on both banks rise facing each other; a lone sail comes from beside the sun.
+W 天门=Tianmen Mountain
+W 中断=to break in the middle
+W 楚江=the Chu River (the Yangtze)
+W 至此=on reaching here
+W 回=to turn, to swirl
+W 两岸=both banks
+W 相对=facing each other
+W 孤帆=lone sail
+W 日边=beside the sun
+G Moving mountains | To someone on a boat, the mountains seem to come towards them. 相对出 "rise up facing each other".
+G Colour contrast | 碧水 (green water), 青山 (green hills), 日 (red sun), 帆 (white sail).
+@5-15 Drinking on the Lake as It Clears Then Rains
+L The water shimmers, lovely in the sunshine; the hills are misty, wonderful in the rain too.
+L If I compare West Lake to the beauty Xizi, light make-up or heavy, she always looks just right.
+W 潋滟=shimmering
+W 方=just, exactly
+W 空蒙=misty, hazy
+W 亦=also
+W 奇=wonderful, strange
+W 西子=Xizi (a famous beauty)
+W 淡妆=light make-up
+W 浓抹=heavy make-up
+W 总=always
+W 相宜=to suit
+G Metaphor | West Lake = the beauty Xizi. Sunny days (light make-up) and rainy days (heavy make-up) are both beautiful.
+G 亦 = 也 | Classical 亦 is modern 也, "also".
+@5-16 Gazing at Dongting Lake
+L The lake's gleam and the autumn moon blend together; the windless surface is like an unpolished mirror.
+L From afar I gaze at Dongting's green hills and water: a green snail on a silver plate.
+W 相和=to blend together
+W 潭面=surface of the lake
+W 镜=mirror
+W 未=not yet
+W 磨=to polish
+W 洞庭=Dongting Lake
+W 白银=silver
+W 盘=plate
+W 青螺=green snail (the island Junshan)
+G Two metaphors | Calm lake = an unpolished mirror; lake and island = a green snail on a silver plate.
+G 未 = 没有 | Classical 未 means "not yet".
+U 祖国山河 · Beautiful Landscapes
+@5-17 The Beautiful South China Sea
+L There are many beautiful little islands in China's South China Sea.
+L The sea there is every colour: deep blue, pale green and apricot yellow.
+L On the seabed are all kinds of coral, and shoals of fish swim back and forth among them.
+L On the beach are lots of shells, and sea turtles crawl slowly along.
+W 许多=many
+W 岛=island
+W 五光十色=multicoloured
+W 深蓝=deep blue
+W 淡绿=pale green
+W 海底=seabed
+W 各种各样=all kinds of
+W 珊瑚=coral
+W 成群结队=in groups, in shoals
+W 游来游去=to swim back and forth
+W 海滩=beach
+W 海龟=sea turtle
+G Verb + 来 + verb + 去 | 游来游去 "swim back and forth", 飞来飞去 "fly back and forth".
+G Four-character idioms | 五光十色, 各种各样, 成群结队. They make descriptions richer.
+@5-18 The Great Forest
+L In the great forests of the northeast, tall trees stand everywhere, one right next to another.
+L In spring the trees put out new branches, and fawns drink by the stream.
+L In summer the forest is like a green sea.
+L In winter heavy snow covers the woods, and squirrels and bears hide in their dens to spend the winter.
+W 东北=the northeast
+W 到处=everywhere
+W 高大=tall and big
+W 挨=to be next to
+W 抽出=to put out (shoots)
+W 枝条=branch
+W 小鹿=fawn
+W 溪=stream
+W 海洋=ocean
+W 过冬=to spend the winter
+G 一 + MW + 挨着 + 一 + MW | 一棵挨着一棵 "one tree right next to another" → dense.
+G Seasons in order | Spring → summer → winter: the forest is described season by season.
+@5-19 Spear and Shield
+S A Hanfeizi fable, retold simply
+L A man from Chu sold spears and shields. First he held up a shield and said, "My shield is so strong nothing can pierce it."
+L Then he held up a spear and said, "My spear is so sharp it can pierce anything."
+L Someone asked, "What happens if you use your spear to stab your shield?"
+L The man couldn't say a single word.
+W 矛=spear
+W 盾=shield
+W 举起=to hold up
+W 非常=very
+W 坚固=strong, solid
+W 刺=to stab
+W 穿=to pierce
+W 锋利=sharp
+W 怎么样=how, what happens
+W 句=(measure word for sentences)
+G 什么…都… | 什么东西都刺不穿 "nothing can pierce it". Question word + 都 = "any … at all".
+G The moral | Don't say things that contradict each other. The idiom 自相矛盾 means "contradiction".
+U 观察与发现 · Observation and Discovery
+@5-20 The Sounds of Nature
+L Nature has many wonderful sounds.
+L The wind is a musician: when it blows through the woods, the leaves sing softly.
+L Water is a musician too: light rain goes drip-drop, rivers go splash-splash, the sea goes rumble-rumble.
+L Animals are singers: birds sing, frogs beat drums, and cicadas call nonstop in the trees.
+W 大自然=nature
+W 美妙=wonderful
+W 音乐家=musician
+W 树林=woods
+W 发出=to give off (a sound)
+W 滴答=drip-drop
+W 哗啦=splash, gush
+W 歌手=singer
+W 打鼓=to beat a drum
+W 知了=cicada
+W 个不停=nonstop
+G Personification | 风是音乐家, 动物是歌手. Nature is described as people.
+G Verb + 个不停 | 叫个不停 "call nonstop".
+@5-21 The Bees' Dance
+L When a bee finds nectar, it flies back to the hive and dances.
+L If the flowers are near, it does a round dance; if they are far, it does a figure-eight dance.
+L When the other bees see the dance, they know which way to fly.
+L Scientists observed for many years before they discovered this secret.
+W 蜜蜂=bee
+W 花蜜=nectar
+W 蜂房=beehive
+W 跳舞=to dance
+W 如果=if
+W 离=to be away from
+W 圆圈=circle
+W 舞蹈=dance
+W 该=should
+W 科学家=scientist
+W 发现=to discover
+W 秘密=secret
+G 如果…就… | "if … then …". 如果花离得近，它就跳圆圈舞。
+G 离 + place + 远/近 | 离得远 "far away", 离得近 "close by".
+@5-22 I Love Reading
+L My favourite place is the library.
+L In books I travel west with the Monkey King to fetch the scriptures and watch sunsets with the Little Prince.
+L Every time I finish a book, I write my favourite sentence on a reading card.
+L Books are like a window that lets me see a bigger world.
+W 喜欢=to like
+W 图书馆=library
+W 孙悟空=Sun Wukong, the Monkey King
+W 取经=to fetch the scriptures
+W 王子=prince
+W 日落=sunset
+W 每…就…=every time … then …
+W 读书卡=reading card
+W 句子=sentence
+W 扇=(measure word for doors, windows)
+G 每…就… | 每读完一本书，我就写… "every time I finish a book, I write …".
+G 让 + person + verb | 让我看到更大的世界 "lets me see a bigger world".
+@5-23 Covering His Ears to Steal the Bell
+S A fable from the Annals of Lü Buwei, retold simply
+L A man saw a big bell hanging at someone's gate and wanted to steal it.
+L But the bell would ring as soon as it was touched. He thought, "As long as I can't hear it, nobody else can either."
+L He covered his own ears and took the bell down; it rang, and people caught him at once.
+W 门口=doorway, gate
+W 铃铛=bell
+W 偷=to steal
+W 碰=to touch, to bump
+W 响=to ring, to make a sound
+W 只要…就…=as long as …
+W 听不见=can't hear
+W 捂住=to cover
+W 耳朵=ear
+W 马上=at once
+G 只要…就… | 只要我听不见，别人就听不见 "as long as I can't hear it, others can't either".
+G The moral | Fooling yourself doesn't change the facts.
+@5-24 A Letter to a Faraway Friend
+L Dear Xiaoming, how are you?
+L It's already half a year since you moved to Beijing. I miss you a lot.
+L This term our class planted sunflowers, and now they're even taller than me.
+L When you come back in the winter holidays, let's go and fly kites. I hope your studies go well!
+W 亲爱的=dear
+W 搬=to move (house)
+W 半年=half a year
+W 想念=to miss
+W 班=class
+W 向日葵=sunflower
+W 比=than
+W 寒假=winter holidays
+W 风筝=kite
+W 祝=to wish
+W 进步=to make progress
+G Letter format | Greeting (亲爱的…) → hello (你好) → body → closing wish (祝你…).
+G A 比 B + adjective | 比我还高 "even taller than me".
+# 6단계 · 3학년 하권
+U 春天古诗 · Spring Poems
+@6-1 Quatrain
+L In the long spring days the rivers and hills are lovely; the spring breeze makes flowers and grass fragrant.
+L The mud thaws and swallows fly; the sand is warm and mandarin ducks doze.
+W 迟日=long spring day
+W 江山=rivers and mountains
+W 丽=beautiful
+W 泥=mud
+W 融=to thaw, to melt
+W 燕子=swallow
+W 沙=sand
+W 暖=warm
+W 鸳鸯=mandarin ducks
+G Parallel lines | 迟日↔春风, 泥融↔沙暖, 飞燕子↔睡鸳鸯. Motion (flying) is paired with stillness (sleeping).
+G Grade 2 "Quatrain" | Compare it with Du Fu's other quatrain (两个黄鹂鸣翠柳).
+@6-2 Huichong's Spring River at Dusk
+L Beyond the bamboo, two or three sprays of peach blossom; the ducks are the first to know the spring river is warm.
+L Water artemisia covers the ground and reed shoots are short: just the time when the puffer fish swim upstream.
+W 竹=bamboo
+W 三两=two or three
+W 鸭=duck
+W 先知=to know first
+W 蒌蒿=water artemisia
+W 芦芽=reed shoot
+W 正是=just, exactly
+W 河豚=puffer fish
+W 欲=about to
+G 春江水暖鸭先知 | "The ducks are first to know the river is warm" → still used for the people who sense a change first.
+G A poem on a painting | Written about a painting by the monk Huichong (a 题画诗).
+@6-3 On the Road to Sanqu
+L When plums turn yellow, every day is sunny; I sail the stream to its end, then walk the mountain path.
+L The green shade is no less than on the road here, and orioles add four or five songs.
+W 梅子=plum
+W 日日=every day
+W 泛=to sail
+W 尽=to the end
+W 却=then, again
+W 绿阴=green shade
+W 减=to lessen
+W 添=to add
+W 黄鹂=oriole
+G The joy of travel | Sunny days, a stream, a mountain path, shade, birdsong: the freshness of an early-summer trip.
+G 不减 ↔ 添得 | Nothing lost, something added → the way back is even more enjoyable.
+@6-4 Swallows in Spring
+L The swallow wears jet-black feathers and has a pair of nimble wings and a scissor-like tail.
+L When spring comes, swallows fly back from the south and fill spring with life.
+L Sometimes they fly slantwise over the fields, sometimes they skim the lake with a light touch.
+L Swallows resting on the wires look like notes on a stave.
+W 乌黑=jet-black
+W 羽毛=feather
+W 轻快=light and quick
+W 翅膀=wing
+W 尾巴=tail
+W 增添=to add
+W 生气=vitality, life
+W 田野=fields
+W 斜=slanting (read xiá)
+W 电线=electric wire
+W 五线谱=stave (music)
+W 音符=musical note
+G 有时候…有时候… | "sometimes … sometimes …".
+G …似的 | 剪刀似的尾巴 "a scissor-like tail". A simile, like 像.
+U 寓言 · Fables
+@6-5 Waiting by the Stump for a Rabbit (Classical)
+S Original text by Han Fei, Warring States period
+L There was a man of Song who ploughed his field, and in the field was a stump.
+L A rabbit running past hit the stump, broke its neck and died.
+L So he put down his plough and watched the stump, hoping to get another rabbit.
+L No rabbit came again, and he became the laughing stock of Song.
+W 耕=to plough
+W 者=one who …
+W 株=tree stump
+W 走=to run (classical)
+W 触=to hit, to bump
+W 折=to break
+W 颈=neck
+W 而=and, and so
+W 因=so, therefore
+W 释=to put down
+W 耒=plough
+W 冀=to hope
+W 复=again
+W 为=to become (read wéi)
+G 走 = 跑 | In classical Chinese 走 means "to run". "To walk" was 行.
+G Grade 2 "Waiting by the Stump" | This is the original of the story you read in plain Chinese.
+@6-6 Mending the Pen After the Sheep Are Lost
+S A fable from the Strategies of the Warring States, retold simply
+L Long ago a man kept a flock of sheep. One morning he found one missing.
+L There was a hole in the pen, and a wolf had crept in during the night and carried a sheep off.
+L His neighbour urged him to fix the pen quickly, but he said, "The sheep's already gone. What's the point of fixing the pen?"
+L The next day another sheep was gone. He regretted it and quickly blocked the hole. After that he never lost another sheep.
+W 从前=once upon a time
+W 养=to raise, to keep
+W 圈=pen, fold (read juàn)
+W 少=to be missing
+W 窟窿=hole
+W 叼=to carry in the mouth
+W 邻居=neighbour
+W 修=to repair
+W 丢=to lose
+W 后悔=to regret
+W 赶紧=quickly
+W 堵=to block up
+G 还…干什么？ | "What's the point of …?" A rhetorical question meaning it's useless.
+G The moral | It's never too late to fix a mistake once you see it. The idiom is 亡羊补牢.
+G Two sounds of 圈 | "pen, fold" is juàn (羊圈); "circle" is quān (圆圈).
+@6-7 The Stag's Antlers and Legs
+S An Aesop fable, retold simply
+L A stag drinking at a pond saw his reflection in the water.
+L He said proudly, "How handsome my antlers are! But my legs are too thin. They're really ugly."
+L Suddenly a lion pounced, and the stag ran off at top speed on his four long legs.
+L As he ran into the woods, his antlers got caught in the branches, and he nearly lost his life.
+W 鹿=deer, stag
+W 倒影=reflection
+W 得意=proud, pleased with oneself
+W 角=antler, horn
+W 腿=leg
+W 难看=ugly
+W 狮子=lion
+W 扑=to pounce
+W 逃跑=to run away
+W 树枝=branch
+W 差点儿=almost, nearly
+W 送命=to lose one's life
+G 差点儿 | "nearly". 差点儿送了命 "nearly lost his life".
+G The moral | Usefulness matters more than looks. Everything has strengths and weaknesses.
+@6-8 The Fox Divides the Cheese
+S A folk tale, retold simply
+L Two bear cubs found a piece of cheese, and each was afraid the other would get more.
+L The fox said, "Let me divide it for you." He broke it in two: one piece big, one small.
+L The fox bit the big piece, and it became the smaller; then he bit the other...
+L In the end the two pieces were the same size, but only a tiny bit of each was left.
+W 捡=to pick up
+W 奶酪=cheese
+W 对方=the other side
+W 分=to divide
+W 掰=to break off (with the hands)
+W 两半=two halves
+W 咬=to bite
+W 一样=the same
+W 剩下=to be left over
+W 一点点=a tiny bit
+G A 跟 B 一样 + adjective | 两块一样大 "the two pieces are the same size".
+G The moral | When two people are greedy, a third one profits.
+U 传统节日古诗 · Festival Poems
+@6-9 New Year's Day
+L Amid the crack of firecrackers the old year departs; the spring breeze brings warmth into the tusu wine.
+L On thousands of doors the bright morning sun shines, and everyone swaps the old peach charms for new.
+W 爆竹=firecracker
+W 除=to pass, to depart
+W 屠苏=tusu wine
+W 曈曈=bright (of the rising sun)
+W 新桃=new peach-wood charm
+W 换=to change
+W 旧=old
+W 符=charm, talisman
+G New Year customs | Setting off firecrackers, drinking tusu wine, changing the charms on the door (today's spring couplets).
+G 新 ↔ 旧 | New and old: the feeling of welcoming the new year.
+@6-10 Qingming
+L At Qingming the rain falls thick and fast; travellers on the road are heavy-hearted.
+L I ask where I might find a tavern; the herd boy points far off to Apricot Blossom Village.
+W 时节=season, time
+W 纷纷=thick and fast
+W 行人=traveller
+W 断魂=heartbroken, downcast
+W 酒家=tavern
+W 何处=where
+W 牧童=herd boy
+W 指=to point
+W 杏花=apricot blossom
+G 何处 = 哪里 | Classical 何 means "what, where". 何处有 "where is there …?"
+G Qingming Festival | A day for tending ancestors' graves; spring rain often falls at this time.
+@6-11 Thinking of My Brothers on the Double Ninth
+L Alone in a strange land, a stranger, at every festival I miss my family twice as much.
+L From afar I know my brothers have climbed the heights, and wearing dogwood, they find one man missing.
+W 独=alone
+W 异乡=a strange land
+W 异客=stranger
+W 逢=to meet, to come upon
+W 佳节=festival
+W 倍=doubly
+W 思亲=to miss one's family
+W 兄弟=brothers
+W 遍=all, everywhere
+W 插=to stick in, to wear
+W 茱萸=dogwood
+G 每逢佳节倍思亲 | "At every festival I miss my family twice as much". Still often quoted at holidays.
+G Double Ninth customs | On the 9th day of the 9th lunar month people climb high (登高) and wear dogwood (插茱萸).
+U 中国的智慧 · Chinese Ingenuity
+@6-12 Zhaozhou Bridge
+L In Zhao County, Hebei Province, there is a world-famous stone arch bridge called Zhaozhou Bridge.
+L It was designed by the Sui dynasty stonemason Li Chun and is more than 1,400 years old.
+L Each end of the bridge has two small arches, so in a flood the water can flow through them.
+L This both lessens the force of the water and reduces the weight of the bridge.
+W 闻名=famous
+W 石拱桥=stone arch bridge
+W 隋朝=the Sui dynasty
+W 石匠=stonemason
+W 设计=to design
+W 各=each
+W 桥洞=bridge arch, opening
+W 发大水=to flood
+W 既…又…=both … and …
+W 减轻=to lessen
+W 冲击=impact, force
+G 既…又… | 既减轻了冲击，又减轻了重量 "it both lessened the force and reduced the weight".
+G Explanatory writing | It explains in order: when, who, how and why it is good.
+@6-13 The Four Great Inventions
+L Ancient China had four great inventions: papermaking, printing, the compass and gunpowder.
+L With paper and printing, books could be printed in large numbers, and more people could read.
+L The compass shows direction, so sailors no longer got lost.
+L These four inventions spread around the world and changed people's lives.
+W 造纸术=papermaking
+W 印刷术=printing
+W 指南针=compass
+W 火药=gunpowder
+W 印=to print
+W 方向=direction
+W 航海=to sail the seas
+W 迷路=to get lost
+W 传=to spread, to pass on
+W 各地=everywhere
+W 改变=to change
+W 生活=life
+G 有了 A，就 B | 有了纸，书就能印很多本 "once there was paper, many books could be printed".
+G 能 + verb | 能指出方向 "can show direction". It expresses ability or possibility.
+U 观察日记 · Observation Diaries
+@6-14 Our Kitten
+L Our kitten is called Mimi. Her fur is white and soft, like a ball of cotton.
+L In the daytime she always lies lazily on the windowsill, sunning herself.
+L At night her eyes grow big and round, and she's full of energy.
+L When I do my homework, she jumps onto the desk and paws at my pencil.
+W 软=soft
+W 团=(measure word for balls, lumps)
+W 棉花=cotton
+W 白天=daytime
+W 总是=always
+W 懒洋洋=lazy, drowsy
+W 趴=to lie on one's front
+W 窗台=windowsill
+W 晒太阳=to sunbathe
+W 精神=energy, spirit
+W 十足=full, plenty
+W 爪子=paw, claw
+W 拍=to pat
+G Contrast | Lazy in the 白天 (daytime) ↔ full of energy in the 晚上 (evening). Contrast brings out her character.
+G 变得 + adjective | 变得又大又圆 "become big and round".
+@6-15 When Flowers Open
+L Different flowers open at different times.
+L Morning glories blow their little purple trumpets at around four in the morning.
+L At noon the moss roses are in full bloom; only at dusk do the four-o'clocks slowly open their petals.
+L Someone planted flowers that open at different times together and made a "flower clock".
+W 不同=different
+W 开放=to bloom
+W 牵牛花=morning glory
+W 左右=about, around
+W 喇叭=trumpet
+W 太阳花=moss rose
+W 正旺=in full swing
+W 傍晚=dusk
+W 紫茉莉=four-o'clock flower
+W 张开=to open, to spread
+W 花瓣=petal
+W 花钟=flower clock
+G Number + 左右 | 四点左右 "around four o'clock". It gives an approximate number.
+G 才 | 傍晚才慢慢张开 "not until dusk do they open". It shows something happens late.
+@6-16 Silkworm Diary
+L April 5th, sunny. Today the teacher gave each of us a few silkworms. They're black and tiny, like bits of thread.
+L April 20th, cloudy. The silkworms have grown white and plump, and they crunch when they eat mulberry leaves.
+L May 8th, sunny. The silkworms spun silvery-white silk and wrapped themselves in cocoons.
+L I really want to know what they'll look like when they come out of their cocoons.
+W 养=to raise
+W 蚕=silkworm
+W 晴=sunny
+W 阴=cloudy
+W 线头=end of a thread
+W 白白胖胖=white and plump
+W 桑叶=mulberry leaf
+W 作响=to make a sound
+W 吐=to spit out, to spin
+W 丝=silk thread
+W 茧=cocoon
+W 样子=appearance
+G How to write a diary | Date → weather → what happened and how you felt.
+G 变成 + description | 变成了白白胖胖的 "became white and plump".
+U 神话与寓言 · Myths and Fables
+@6-17 Jingwei Fills the Sea (Classical)
+S Original text from the Classic of Mountains and Seas
+L The youngest daughter of the Fire Emperor was named Nüwa.
+L Nüwa went swimming in the Eastern Sea, drowned and never returned, and so became the bird Jingwei.
+L She always carries wood and stones from the Western Hills in her beak to fill the Eastern Sea.
+W 炎帝=the Fire Emperor (Yandi)
+W 少女=youngest daughter (read shàonǚ)
+W 曰=to be called
+W 游=to swim, to play
+W 溺=to drown
+W 返=to return
+W 故=so, therefore
+W 精卫=Jingwei (a bird)
+W 衔=to carry in the beak
+W 堙=to fill up
+G One classical character = a modern word | 曰 = 叫, 返 = 返回, 故 = 所以, 衔 = 用嘴叼.
+G The spirit | A little bird keeps trying to fill the sea → firm determination that never gives up.
+@6-18 The Snipe and the Clam
+S A fable from the Strategies of the Warring States, retold simply
+L A clam opened its shell to bask in the sun, and a snipe flew down to peck at its flesh.
+L The clam snapped its shell shut and clamped the snipe's beak tight.
+L The snipe said, "If it doesn't rain today or tomorrow, you'll dry up and die!" The clam said, "If I don't let go today or tomorrow, you'll starve to death!"
+L Neither would give way, and a fisherman came by and caught them both.
+W 河蚌=freshwater clam
+W 壳=shell
+W 鹬=snipe
+W 啄=to peck
+W 肉=flesh, meat
+W 合上=to close
+W 紧紧=tightly
+W 夹住=to clamp, to pinch
+W 嘴=beak, mouth
+W 干死=to dry up and die
+W 放=to let go
+W 渔夫=fisherman
+W 捉=to catch
+G 谁也不让谁 | "neither gives way to the other".
+G The moral | When two fight, a third one profits: 鹬蚌相争，渔翁得利.
+@6-19 Heading South by Driving North
+S A fable from the Strategies of the Warring States, retold simply
+L A man wanted to go to the state of Chu in the south, but he drove his carriage north.
+L A passer-by said, "Chu is in the south. Why are you going north?"
+L He said, "My horses are fast, I have plenty of money and my driver is very skilled."
+L But his direction was wrong: the better his conditions, the farther he got from Chu.
+W 辕=carriage shaft
+W 辙=wheel rut
+W 马车=horse carriage
+W 南边=the south
+W 怎么=why, how come
+W 带=to carry
+W 车夫=driver, coachman
+W 本领=skill
+W 错=wrong
+W 条件=conditions
+W 越…越…=the more … the more …
+G 越…越… | 条件越好，离楚国就越远 "the better the conditions, the farther from Chu".
+G The moral | If your direction is wrong, the harder you try, the farther you get from your goal.
+U 三年级的我 · Me in Third Grade
+@6-20 Peach Blossoms at Dalin Temple
+L In the fourth month the flowers below have all faded; at the mountain temple the peach blossoms are just in full bloom.
+L I always regretted that spring had gone without a trace, not knowing it had moved up here.
+W 人间=the world of people
+W 芳菲=flowers, fragrance
+W 始=only then, to begin
+W 盛开=to be in full bloom
+W 恨=to regret
+W 归=to go back
+W 觅=to seek
+W 转=to move, to turn
+W 此=here, this
+G Spring comes late in the hills | Mountains are high and cold, so flowers bloom later than on the plain. A scientific fact turned into poetry.
+G Spring as a person | The poet imagines spring hiding and then moving to the mountain temple.
+@6-21 The Chinese Dragon
+L In the hearts of Chinese people, the dragon is a magical creature.
+L It has antlers like a deer, scales like a fish and claws like an eagle; it can fly into the sky and swim in the sea.
+L At Spring Festival people perform dragon-lantern dances, hoping for good weather in the new year.
+L Chinese people often say they are "descendants of the dragon".
+W 神奇=magical
+W 鳞=scale
+W 鹰=eagle
+W 舞龙灯=to perform a dragon-lantern dance
+W 希望=to hope
+W 风调雨顺=favourable weather
+W 传人=descendant
+G A 一样的 B | 鹿一样的角 "antlers like a deer's". A comparison.
+G 也能… | 能飞上天，也能游进海里 "it can fly into the sky and also swim into the sea".
+@6-22 My Dream
+L Everyone has their own dream. My dream is to be a doctor.
+L Last year Grandma fell ill and went into hospital, and it was a doctor who cured her.
+L From then on I thought: when I grow up, I want to help sick people too.
+L To make my dream come true, I'll study hard and keep fit starting now.
+W 梦想=dream
+W 当=to become, to work as
+W 名=(measure word for people)
+W 医生=doctor
+W 生病=to fall ill
+W 住院=to be in hospital
+W 治好=to cure
+W 从…起=from … on
+W 为了=in order to
+W 实现=to realise
+W 锻炼=to exercise
+G 是…的 | 是医生把她治好的 "it was a doctor who cured her". It stresses who did it.
+G 为了… | 为了实现梦想 "to make my dream come true". It shows purpose.
+@6-23 Goodbye, Third Grade
+L Third grade is almost over. This year I learned to keep a diary, and I came to love classical poems.
+L I've read and understood lots of fables and learned many lessons about how to live.
+L Fourth grade will bring more new challenges, but I'm not afraid at all.
+L Because I know that as long as I work hard, I'm sure to make progress!
+W 结束=to end
+W 爱上=to fall in love with
+W 读懂=to read and understand
+W 寓言=fable
+W 明白=to understand
+W 道理=principle, lesson
+W 挑战=challenge
+W 因为=because
+W 努力=to work hard
+W 一定=certainly
+G 因为… | "because …". It gives a reason.
+G Verb + 懂 | 读懂 "read and understand", 听懂 "hear and understand".

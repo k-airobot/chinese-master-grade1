@@ -1,0 +1,836 @@
+# English translation of data4.js (Grade 4)
+# 7단계 · 4학년 상권
+U 自然奇观 · Wonders of Nature
+@7-1 Watching the Tidal Bore
+L The 18th day of the 8th lunar month is the best day to watch the great tidal bore on the Qiantang River.
+L At about one in the afternoon a rumbling comes from far away, like muffled thunder rolling.
+L A white line moves quickly towards us, nearer and nearer, wider and wider.
+L The waves charge forward like thousands of white warhorses, side by side, in a mighty rush.
+W 农历=lunar calendar
+W 观看=to watch
+W 大潮=great tide
+W 左右=about, around
+W 隆隆=rumbling
+W 闷雷=muffled thunder
+W 滚动=to roll
+W 移=to move
+W 宽=wide
+W 浪潮=tide, waves
+W 战马=warhorse
+W 齐头并进=to advance side by side
+W 浩浩荡荡=vast and mighty
+W 飞奔=to dash, to gallop
+G 越来越… | 越来越近，越来越宽 "nearer and nearer, wider and wider". It shows ongoing change.
+G Time order | Before the tide → as it comes → after it passes. Writing in order puts the scene before your eyes.
+@7-2 Walking the Moon
+L On an autumn night the moon rises and lights up the little village paths.
+L Mum and I walk hand in hand along the path bathed in moonlight.
+L The stream gurgles along, and the moon in the water walks along with us.
+L Ah, Mum and I are walking the moon!
+W 夜晚=night
+W 升=to rise
+W 照亮=to light up
+W 村子=village
+W 阿妈=Mum (dialect)
+W 牵=to hold, to lead
+W 洒=to sprinkle, to pour
+W 月光=moonlight
+W 溪水=stream water
+W 跟着=following, along with
+G 手牵着手 | "hand in hand". Verb + 着 + noun describes a continuing state.
+G Repetition | Repeating "我和阿妈走月亮" gives the text the rhythm of a poem.
+U 古诗三首 · Three Classical Poems
+@7-3 Song of the Evening River
+L A ray of setting sun spreads across the water; half the river is deep green, half is red.
+L How lovely, the night of the third of the ninth month: dew like pearls, the moon like a bow.
+W 残阳=setting sun
+W 铺=to spread
+W 瑟瑟=deep green
+W 可怜=lovely (classical)
+W 初三=the third day of the month
+W 露=dew
+W 似=to be like
+W 真珠=pearl
+W 弓=bow
+G 可怜 | In classical Chinese it doesn't mean "pitiful" but "lovely, sweet".
+G Two similes | 露似真珠 (dew = pearls), 月似弓 (crescent moon = a bow).
+@7-4 Written on the Wall of Xilin Temple
+L Seen from the front it's a ridge, from the side a peak; from far or near, high or low, it always looks different.
+L I can't know the true face of Mount Lu only because I am inside the mountain.
+W 横=horizontal, from the front
+W 岭=ridge
+W 侧=side
+W 峰=peak
+W 各=each
+W 识=to know
+W 庐山=Mount Lu
+W 真面目=true face
+W 缘=because
+W 此=this
+G 不识庐山真面目 | Still used today to mean "when you're too close, you can't see the whole picture".
+G 只缘… | "only because …". It gives a reason.
+@7-5 Snow and Plum Blossom
+L Plum and snow compete for spring, neither willing to yield; the poet puts down his brush, unable to judge.
+L The plum must yield to the snow a little in whiteness, but the snow loses to the plum in fragrance.
+W 争=to compete
+W 未肯=unwilling to
+W 降=to surrender (read xiáng)
+W 骚人=poet
+W 阁笔=to put down the brush
+W 评=to judge
+W 逊=to be inferior
+W 输=to lose
+W 香=fragrance
+G Two sounds of 降 | "to surrender" is xiáng; "to fall, to drop" is jiàng (下降).
+G The moral | Everyone has strengths and weaknesses: the plum has fragrance, the snow whiteness.
+U 观察与发现 · Observation and Discovery
+@7-6 The Feet of the Boston Ivy
+L The wall on the north side of the school playground is covered in Boston ivy.
+L The leaves grow thick and even, and when a breeze brushes past, the whole wall ripples like water.
+L The ivy's feet grow on its stems; their fine threads are like a snail's feelers, and when they touch the wall they become tiny discs that grip it tight.
+L Like this, step by step, it climbs up until it covers the whole wall.
+W 爬山虎=Boston ivy
+W 操场=playground, sports field
+W 密=dense
+W 匀=even
+W 拂=to brush past
+W 漾=to ripple
+W 波纹=ripples
+W 茎=stem
+W 细丝=fine thread
+W 蜗牛=snail
+W 触角=feeler, antenna
+W 牢牢=firmly
+W 巴住=to cling to
+W 整=whole
+G Careful observation | Leaves → shape of the feet → how it climbs. Written after long, close observation.
+G 一脚一脚地 | "step by step". 一 + MW + 一 + MW + 地 describes doing something bit by bit.
+@7-7 The Cricket's House
+S From Fabre's Book of Insects, retold simply
+L The cricket won't live just anywhere; it digs its own house.
+L It chooses a sunny bank, and a tuft of grass half hides the entrance to keep out wind and rain.
+L It digs with its front feet and pushes the earth out with its back legs. Its tools are very simple.
+L That such a weak little insect can build such a house: truly a great feat of engineering!
+W 蟋蟀=cricket
+W 住宅=house, dwelling
+W 随便=casually, anywhere
+W 挖=to dig
+W 朝阳=facing the sun (read cháoyáng)
+W 堤岸=bank, embankment
+W 掩=to cover, to hide
+W 遮风挡雨=to keep out wind and rain
+W 扒=to dig, to scrape
+W 推=to push
+W 工具=tool
+W 柔弱=weak, delicate
+W 竟然=unexpectedly
+W 工程=engineering project
+G 竟然 | "surprisingly". Used for something you didn't expect.
+G Personification | 蟋蟀不肯随便…, 它要自己…. The insect is described like a person.
+U 神话 · Myths
+@7-8 Pangu Separates Heaven and Earth
+S A Chinese myth, retold simply
+L Long, long ago, heaven and earth were not yet separate; the universe was a jumbled mass, like a huge egg.
+L A giant called Pangu slept inside for eighteen thousand years. When he woke, he swung his axe and split the chaos apart.
+L Light, clear things slowly rose and became the sky; heavy, murky things slowly sank and became the earth.
+L When Pangu fell, his body became the sun and moon, the mountains and rivers, and all living things.
+W 宇宙=universe
+W 混沌=chaos
+W 巨人=giant
+W 醒=to wake up
+W 抡=to swing
+W 斧头=axe
+W 劈开=to split open
+W 清=clear
+W 上升=to rise
+W 浊=murky
+W 下降=to sink, to fall
+W 万物=all things
+G A 而 B | 轻而清 "light and clear". 而 links two adjectives.
+G Contrast | 轻而清 → 天, 重而浊 → 地. Paired sentences.
+@7-9 Nüwa Mends the Sky
+S A Chinese myth, retold simply
+L One year a huge hole broke open in the sky; great fires burned, floods raged, and people had nowhere to run.
+L Nüwa saw people suffering and resolved to mend the sky.
+L She gathered stones of five colours and melted them in fire into a coloured paste.
+L Spoonful by spoonful she filled the sky with it; at last the sky was mended and the earth was calm again.
+W 塌=to collapse
+W 窟窿=hole
+W 燃烧=to burn
+W 洪水=flood
+W 泛滥=to overflow
+W 无处可逃=nowhere to escape
+W 受苦=to suffer
+W 决心=to resolve
+W 炼=to smelt, to melt
+W 勺=ladle, spoonful
+W 恢复=to restore
+W 平静=calm
+G 决心 + verb | 决心把天补好 "resolved to mend the sky".
+G 一勺一勺地 | "spoonful by spoonful". It shows steady effort.
+@7-10 Prometheus
+S A Greek myth, retold simply
+L Long ago people had no fire; they could only eat raw food and lived in cold and darkness.
+L Prometheus stole fire from the sun god and gave it to humankind.
+L Zeus, king of the gods, was furious. He chained him to a high mountain and let an eagle peck at his body.
+L He would rather suffer than regret bringing fire to the human world.
+W 人类=humankind
+W 生=raw
+W 黑暗=darkness
+W 偷=to steal
+W 火种=fire, kindling
+W 宙斯=Zeus
+W 锁=to chain, to lock
+W 鹰=eagle
+W 啄=to peck
+W 宁愿=would rather
+W 后悔=to regret
+W 人间=the human world
+G 宁愿…也不… | "would rather … than …". It shows firm resolve.
+G 让 + person + verb | 让鹰啄他 "let an eagle peck him".
+U 文言与故事 · Classical Texts and Stories
+@7-11 Wang Rong Doesn't Pick the Roadside Plums (Classical)
+S Original text from A New Account of Tales of the World, Southern dynasties
+L When Wang Rong was seven, he was playing with some other children.
+L They saw a roadside plum tree so laden with fruit its branches bent. The children raced to pick them; only Rong didn't move.
+L When asked, he answered, "The tree is by the road and still full of fruit, so these must be bitter plums."
+L They picked one, and it was true.
+W 尝=once
+W 诸=various, all the
+W 游=to play
+W 子=fruit
+W 折枝=bent branches
+W 竞走=to race
+W 唯=only
+W 此=this
+W 必=surely
+W 苦=bitter
+W 信然=truly so
+G Reasoning | A roadside tree still has fruit → no one picked it → it must taste bad. Follow Wang Rong's thinking step by step.
+G Classical characters | 尝 = 曾经, 诸 = 各个, 唯 = 只, 信 = 确实.
+@7-12 Ximen Bao Governs Ye
+S A story from the Records of the Grand Historian, retold simply
+L When Ximen Bao went to govern Ye County, he found the fields barren and few people living there.
+L It turned out that every year the witch and officials said they had to find a bride for the River God; they cheated people of money and threw a girl into the river.
+L On the day, Ximen Bao said the bride wasn't pretty enough and told the witch to go first and tell the River God, and he threw her into the river.
+L After that no one dared mention a bride for the River God again. Ximen Bao led the people in digging canals, and there were good harvests year after year.
+W 做官=to serve as an official
+W 荒芜=barren
+W 人烟稀少=sparsely populated
+W 巫婆=witch
+W 官绅=officials and gentry
+W 河伯=the River God
+W 娶媳妇=to take a wife
+W 骗=to cheat
+W 投=to throw
+W 敢=to dare
+W 带领=to lead
+W 开凿=to dig, to cut
+W 水渠=canal
+W 丰收=good harvest
+G 将计就计 | Turn your opponent's trick against them. That was Ximen Bao's wisdom.
+G 从此再也没… | "never again after that".
+@7-13 Bian Que the Doctor
+S A story from the Hanfeizi, retold simply
+L The famous doctor Bian Que saw Duke Huan of Cai and said, "You have an illness in your skin. If it's not treated, it will get worse." The duke said, "I'm not ill."
+L Ten days later Bian Que said the illness had reached the flesh, and the duke was very displeased.
+L Ten more days passed and it reached the stomach, but the duke still ignored him.
+L Finally it reached the marrow. Bian Que turned and left, and a few days later the duke died of the illness.
+W 名医=famous doctor
+W 皮肤=skin
+W 治=to treat
+W 加重=to get worse
+W 皮肉=flesh
+W 肠胃=stomach and intestines
+W 不理=to ignore
+W 骨髓=bone marrow
+W 转身=to turn around
+G Time expressions | 十天后, 又过了十天, 没过几天. As time passes, the illness goes deeper.
+G The moral | Fix mistakes and illnesses while they're small, and listen to good advice.
+@7-14 Ji Chang Learns Archery
+S A story from the Liezi, retold simply
+L Ji Chang wanted to learn archery and asked the famous archer Fei Wei to be his teacher.
+L Fei Wei said, "First train your eyes: stare at one target without blinking." Ji Chang lay under a loom and watched the shuttle for two years.
+L Fei Wei then said, "Now learn to see small things as big." Ji Chang tied a louse with an ox hair and looked at it every day; after three years it looked as big as a cartwheel.
+L In the end Ji Chang became an archer who never missed.
+W 射箭=archery
+W 拜…为师=to take … as one's teacher
+W 射手=archer
+W 眼力=eyesight
+W 盯=to stare at
+W 眨眼=to blink
+W 织布机=loom
+W 梭子=shuttle
+W 拴=to tie
+W 虱子=louse
+W 车轮=cartwheel
+W 百发百中=never missing
+W 能手=expert
+G 把 A 看成 B | 把小的看成大的 "see small things as big".
+G The moral | Build strong basics before you master a great skill.
+@7-15 Studying for the Rise of China
+S A story from Zhou Enlai's childhood, retold simply
+L Over a hundred years ago, twelve-year-old Zhou Enlai went to school in the northeast.
+L One day in the street he saw foreigners bullying Chinese people; the onlookers were angry but dared not speak.
+L In class the headmaster asked everyone why they studied. Some said to become officials, some said to earn money.
+L Zhou Enlai stood up and answered clearly and firmly, "To study for the rise of China!"
+W 中华=China
+W 崛起=to rise
+W 欺负=to bully
+W 围观=to gather round and watch
+W 敢怒不敢言=angry but afraid to speak
+W 校长=headmaster
+W 挣钱=to earn money
+W 清晰=clear
+W 坚定=firm
+W 回答=to answer
+G 为…而… | 为中华之崛起而读书 "to study for the rise of China". It shows purpose.
+G 有的…有的… | "some … others …".
+U 边塞古诗 · Frontier Poems
+@7-16 Beyond the Frontier
+L The bright moon of Qin, the passes of Han; men who marched ten thousand li have not yet returned.
+L If only the Flying General of Dragon City were here, no barbarian horse would cross the Yin Mountains.
+W 秦=the Qin dynasty
+W 汉=the Han dynasty
+W 关=mountain pass
+W 长征=to march far
+W 未还=not yet returned
+W 但使=if only
+W 飞将=the Flying General
+W 胡马=barbarian horses
+W 度=to cross
+W 阴山=the Yin Mountains
+G 秦时明月汉时关 | The moon and the passes are as of old, but the wars go on. A long history in one line.
+G 教 = 让 | In classical poems 教 (jiào) means "to let, to make".
+@7-17 Song of Liangzhou
+L Fine grape wine in luminous cups; just as I'm about to drink, the pipa on horseback urges us on.
+L If I lie drunk on the battlefield, don't laugh: since ancient times, how many have returned from war?
+W 葡萄=grape
+W 夜光杯=luminous jade cup
+W 欲=about to
+W 饮=to drink
+W 琵琶=pipa (a lute)
+W 催=to urge
+W 醉=drunk
+W 卧=to lie down
+W 沙场=battlefield
+W 莫=don't
+W 征战=to go to war
+G 莫 = 不要 | 君莫笑 "don't laugh, sir".
+G Rhetorical question | 古来征战几人回？ "How many returned?" → almost none came back.
+@7-18 Summer Quatrain
+L In life one should be a hero among men; in death, a hero among ghosts.
+L To this day I think of Xiang Yu, who refused to cross back east of the river.
+W 当=should
+W 人杰=hero among men
+W 亦=also
+W 鬼雄=hero among ghosts
+W 至今=to this day
+W 思=to think of
+W 项羽=Xiang Yu
+W 不肯=to refuse to
+G Parallel lines | 生 ↔ 死, 人杰 ↔ 鬼雄. Two matching lines.
+G The author | Li Qingzhao was a woman poet of the Song dynasty. The poem shows her strong concern for her country.
+U 成长故事 · Stories of Growing Up
+@7-19 The Sparrow
+S A story by Turgenev, retold simply
+L I was coming back from hunting. My dog ran ahead, then suddenly slowed down and crept forward.
+L On the ground was a baby sparrow that had fallen from its nest and couldn't fly yet.
+L Suddenly an old sparrow dropped from the tree like a stone in front of the dog, every feather on end.
+L The dog froze and slowly backed away. I quickly called the dog back and walked away full of respect.
+W 打猎=to hunt
+W 猎狗=hunting dog
+W 脚步=footsteps, pace
+W 悄悄=quietly
+W 巢=nest
+W 掉=to fall
+W 羽毛=feather
+W 竖=to stand on end
+W 愣住=to be stunned
+W 后退=to back away
+W 唤=to call
+W 崇敬=respect, reverence
+G 像…似的 | 像一块石头似的 "like a stone".
+G Why it moves us | A tiny mother bird stands before a big dog to protect her baby. Love is stronger than fear.
+@7-20 The Ox and the Goose
+L When I was little, I was afraid of geese but not of oxen.
+L The grown-ups said, "An ox sees people as bigger than itself, so it dares not bully them; a goose sees people as smaller, so it often chases them."
+L One day a big white goose chased me and bit me, and I burst into tears.
+L A big boy grabbed the goose by the neck and said, "Don't be afraid. Look how small it is." From then on I was never afraid of geese again.
+W 鹅=goose
+W 却=but
+W 敢=to dare
+W 追=to chase
+W 咬=to bite
+W 吓=to frighten
+W 抓住=to grab
+W 脖子=neck
+W 从那以后=from then on
+G How you see things | Fear comes from the mind. See things rightly and you can overcome it.
+G 再也不…了 | "never … again".
+@7-21 The Spinning Top
+L When I was little, what I wanted most was a pretty spinning top.
+L Dad carved me one from a block of wood. It looked ugly, and I was a bit disappointed.
+L But in the contest it spun steady and long and beat lots of pretty tops.
+L I understood: you can't judge people by their looks, and you can't judge things only by their surface either.
+W 陀螺=spinning top
+W 木头=wood
+W 削=to whittle
+W 失望=disappointed
+W 比赛=contest
+W 转=to spin
+W 稳=steady
+W 打败=to defeat
+W 不可貌相=can't judge by appearances
+W 外表=appearance
+G 有点儿 + adjective | 有点儿失望 "a bit disappointed". Mostly used for negative feelings.
+G 又…又… | 又稳又久 "steady and long".
+@7-22 The Century of Calling Wind and Rain
+L In ancient times people wished they could call up wind and rain like the immortals; far-seeing eyes and far-hearing ears were only myths.
+L In the 20th century, science and technology turned these dreams into reality.
+L We talk to faraway people by phone, see events around the world on television, and fly into the blue sky by plane.
+L In the future, science will bring us even more wonderful surprises.
+W 呼风唤雨=to summon wind and rain
+W 世纪=century
+W 神仙=immortal
+W 千里眼=far-seeing eyes
+W 顺风耳=far-hearing ears
+W 神话=myth
+W 科学技术=science and technology
+W 梦想=dream
+W 现实=reality
+W 将来=future
+W 惊喜=pleasant surprise
+G 让 A 变成 B | 让这些梦想变成了现实 "turned these dreams into reality".
+G 用 + tool + verb | 用电话说话 "talk by phone".
+@7-23 The Little Puppet
+L An old carpenter made a little wooden puppet and dressed him, but he had only one expression: a smile.
+L When the puppet was bullied, he wanted to cry but couldn't, and everyone thought he was laughing.
+L The little blue-nosed witch found out and gave him all kinds of expressions: crying, anger, fear...
+L The puppet understood that just being able to smile isn't enough; people should have real feelings.
+W 木偶=wooden puppet
+W 木匠=carpenter
+W 表情=facial expression
+W 欺负=to bully
+W 以为=to (wrongly) think
+W 女巫=witch
+W 各种各样=all kinds of
+W 害怕=to be afraid
+W 不够=not enough
+W 真实=true, real
+W 感情=feelings
+G 以为 | "to think (mistakenly)". 大家以为他在笑 "everyone thought he was laughing".
+G Verb + 不出来 | 哭不出来 "can't cry, the tears won't come".
+# 8단계 · 4학년 하권
+U 田园古诗 · Country Poems
+@8-1 Staying at Mr Xu's Inn in Xinshi
+L Through the sparse hedge a path runs deep; the new green on the treetops doesn't yet give shade.
+L A child runs after a yellow butterfly; it flies into the rape flowers and can't be found.
+W 篱落=hedge
+W 疏疏=sparse
+W 径=path
+W 新绿=new green leaves
+W 成阴=to give shade
+W 急走=to run fast
+W 蝶=butterfly
+W 菜花=rape flowers
+W 寻=to search
+G Yellow in yellow | A yellow butterfly flies into yellow flowers and vanishes. A playful scene.
+G 走 = 跑 | In classical Chinese 走 means "to run".
+@8-2 Country Life in the Four Seasons
+L Plums turn golden and apricots plump; wheat flowers are snow-white and rape flowers sparse.
+L The days are long and no one passes the hedge; only dragonflies and butterflies flit by.
+W 梅子=plum
+W 杏子=apricot
+W 肥=plump
+W 麦花=wheat flower
+W 稀=sparse
+W 日长=long days
+W 惟有=only
+W 蜻蜓=dragonfly
+W 蛱蝶=butterfly
+G Colours | 金黄, 雪白. Colour paints the countryside in early summer.
+G Stillness | 无人过 (no one passes) + 蜻蜓蛱蝶飞 (only insects fly) → a peaceful village.
+@8-3 Qingpingyue: Village Life
+L The thatched eaves are low and small; by the stream the grass is green.
+L Who are that white-haired old couple, chatting sweetly in the Wu dialect as if tipsy?
+L The eldest son hoes beans east of the stream; the middle son is weaving a chicken coop.
+L Best of all is the naughty youngest, lying by the stream shelling lotus seeds.
+W 茅檐=thatched eaves
+W 吴音=the Wu dialect
+W 媚好=affectionate
+W 翁媪=old man and old woman
+W 锄=to hoe
+W 织=to weave
+W 鸡笼=chicken coop
+W 亡赖=naughty (read wúlài)
+W 剥=to shell, to peel (read bō)
+W 莲蓬=lotus seedpod
+G Ci poems | A poem written as song lyrics. 清平乐 is the name of the tune, read yuè.
+G A family of five | Grandparents, eldest son, middle son, youngest: one family's peaceful day.
+U 乡村生活 · Country Life
+@8-4 Country Homes
+L Country people love to put up a trellis in front of the house and grow pumpkins or loofahs.
+L The vines climb the trellis; green leaves and green-and-red gourds make a charming decoration.
+L On summer evenings people carry tables and chairs into the yard and eat supper listening to the birds.
+L Country homes, whatever the time, whatever the season, always have their own unique and charming scenery.
+W 乡下=the countryside
+W 搭=to put up
+W 瓜架=gourd trellis
+W 南瓜=pumpkin
+W 丝瓜=loofah
+W 藤=vine
+W 构成=to form
+W 别有风趣=to have a special charm
+W 装饰=decoration
+W 院子=yard
+W 不论=no matter
+W 季节=season
+W 独特=unique
+W 迷人=charming
+G 或…或… | 或种南瓜，或种丝瓜 "they grow either pumpkins or loofahs".
+G 不论…都… | "no matter …, always …".
+@8-5 The Skylight
+L Country houses have a little square hole in the roof fitted with glass, called a skylight.
+L When it pours in summer, the grown-ups shut all the windows and the room goes dark.
+L Then the skylight is the only comfort: raindrops beat on the glass and lightning flashes.
+L Through that tiny skylight I saw things bigger and more numerous than outside.
+W 天窗=skylight
+W 顶=roof, top
+W 方洞=square hole
+W 玻璃=glass
+W 唯一=only
+W 安慰=comfort
+W 雨点=raindrop
+W 闪电=lightning
+W 闪=to flash
+G A window for imagination | Through one small window the child imagines a bigger world.
+G 比…更… | 比外面更大更多 "bigger and more than outside".
+@8-6 Peach Blossom Water in March
+L The peach blossom water of March is spring's harp.
+L As the river flows over pebbles it goes plink-plonk, as if playing a tune.
+L The peach blossom water of March is spring's bright mirror, reflecting the peach trees and willows on the bank.
+L March peach blossom water, more precious than gold; March peach blossom water, brighter than silver!
+W 桃花水=spring river water (in peach blossom season)
+W 竖琴=harp
+W 石子=pebble
+W 叮咚=plink-plonk (of water)
+W 弹奏=to play (an instrument)
+W 曲子=tune
+W 明镜=bright mirror
+W 岸边=riverbank
+W 柳树=willow
+W 金子=gold
+W 银子=silver
+G A 是 B (metaphor) | 桃花水是春天的竖琴. A comparison using "is" without 像.
+G 比…还… | 比金子还贵 "even more precious than gold".
+U 我的动物朋友 · My Animal Friends
+@8-7 The Cat
+L A cat's character really is rather odd. Say it's well-behaved: sometimes it truly is very good.
+L It finds a warm spot and sleeps all day without a care in the world.
+L But once it decides to go out and play, it's gone a whole day and night, and no matter who calls it, it won't come back.
+L A month-old kitten is even cuter: its legs are still wobbly, but it has already learned to be naughty.
+W 性格=character, personality
+W 古怪=odd, strange
+W 老实=well-behaved
+W 的确=indeed
+W 乖=good, obedient
+W 成天=all day
+W 无忧无虑=carefree
+W 任凭=no matter
+W 呼唤=to call
+W 满月=one month old
+W 稳=steady
+W 淘气=naughty
+G 说它…吧，… | 说它老实吧，… "if you say it's well-behaved, …". Used to list traits one by one.
+G 任凭…也… | "no matter how …, still …".
+@8-8 The Hen
+L I always disliked hens, because they clucked and squawked so much that they got on my nerves.
+L But after one hatched a brood of chicks, I changed my mind.
+L She searched everywhere for food and wouldn't eat it herself but let the chicks eat first.
+L When danger came, she spread her wings to protect her children. I could no longer dislike the hen, because she is a great mother.
+W 一向=always
+W 讨厌=to dislike
+W 母鸡=hen
+W 咯咯=cluck
+W 心烦=annoyed
+W 自从=since
+W 孵=to hatch
+W 看法=view, opinion
+W 食物=food
+W 舍不得=can't bear to
+W 危险=danger
+W 翅膀=wing
+W 保护=to protect
+W 伟大=great
+G Before and after | 讨厌 (dislike) → 不敢再讨厌 (couldn't dislike any more). The text shows how the writer's view changed.
+G 自从… | "since …". 自从它孵出小鸡，….
+@8-9 The White Goose
+L We kept a white goose. When it walks, it swaggers like a lord.
+L When it eats, it must have a mouthful of rice, a mouthful of water, a mouthful of mud. Not one can be missing.
+L When a stranger comes, it stretches its neck and honks, fiercer than a dog.
+L This haughty white goose brought our family a lot of fun.
+W 养=to keep, to raise
+W 大模大样=swaggering
+W 老爷=lord, master
+W 泥=mud
+W 陌生人=stranger
+W 伸长=to stretch out
+W 厉害=fierce
+W 高傲=haughty
+W 欢乐=joy, fun
+G Verb + 起来 | 走起路来 "when it walks".
+G Affectionate teasing | Calling the goose "haughty" while clearly loving it.
+U 科学世界 · The World of Science
+@8-10 Nanotechnology Is All Around Us
+L A nanometre is a very, very small unit of length: one nanometre is a billionth of a metre.
+L Scientists have used nanotechnology to make clothes that don't get dirty and pans that oil doesn't stick to.
+L In the future nanorobots may even enter people's blood vessels and help doctors cure diseases.
+L Nanotechnology is all around us, and it will make our lives better.
+W 纳米=nanometre
+W 长度=length
+W 单位=unit
+W 十亿=billion
+W 分之=(fraction marker)
+W 脏=dirty
+W 沾=to stick to
+W 锅=pan, pot
+W 机器人=robot
+W 血管=blood vessel
+W 美好=good, wonderful
+G Reading fractions | 十亿分之一 "one billionth". Chinese says the denominator first: 三分之一 "one third".
+G Ways of explaining | Numbers, examples and a look at the future.
+@8-11 Dinosaurs That Flew into the Sky
+L Long ago all kinds of dinosaurs lived on Earth.
+L Scientists have found that some dinosaurs had feathers on their bodies.
+L Over tens of millions of years of change, their front legs became wings and they learned to fly.
+L So the birds flying in the sky are very likely the descendants of dinosaurs.
+W 恐龙=dinosaur
+W 地球=the Earth
+W 羽毛=feather
+W 经过=to go through
+W 变化=change
+W 前肢=front legs
+W 翅膀=wing
+W 飞翔=to fly
+W 后代=descendants
+G 经过… | 经过几千万年的变化 "after tens of millions of years of change".
+G 所以… | "so". It draws a conclusion from the facts before it.
+@8-12 A Thousand-Year Dream Comes True Today
+L Long ago people looked at the moon, told the story of Chang'e flying to the moon, and dreamed of flying into the sky.
+L Over a thousand years ago the Chinese invented the principle of the rocket.
+L Today Chinese astronauts fly into space in spaceships and even live and work in a space station.
+L The thousand-year dream of flight has finally come true.
+W 嫦娥=Chang'e (the moon goddess)
+W 奔月=to fly to the moon
+W 发明=to invent
+W 火箭=rocket
+W 原理=principle
+W 宇航员=astronaut
+W 乘坐=to ride, to travel in
+W 飞船=spaceship
+W 太空=outer space
+W 太空站=space station
+W 终于=finally
+G 终于 | "finally". Used when something long awaited happens.
+G Then → now | The text follows time order to show how the dream came true.
+U 游记 · Travel Writing
+@8-13 The Double Dragon Cave in Jinhua
+L We drove to the Double Dragon Cave in Jinhua. All along the way the hills were green and streams babbled.
+L To enter the inner cave you take a little boat. It's so small you have to lie flat, and my forehead almost hit the rock.
+L The inner cave was pitch-dark. When the lights came on, the stalactites and stalagmites were all different shapes and colours.
+L When we left the cave, we lay in the boat again and watched the rock slowly slide away behind us.
+W 乘车=to go by car
+W 青翠=fresh green
+W 内洞=inner cave
+W 仰卧=to lie on one's back
+W 额头=forehead
+W 岩石=rock
+W 漆黑=pitch-dark
+W 石钟乳=stalactite
+W 石笋=stalagmite
+W 形状=shape
+W 各异=each different
+W 仍然=still
+G Order of movement | The road → outer cave → boat → inner cave → out. Travel writing follows the change of place.
+G 差点儿 | "nearly".
+@8-14 Sunrise at Sea
+L To see the sunrise, I often got up early, when it wasn't yet fully light.
+L Soon a band of red cloud appeared on the horizon, slowly spreading and growing brighter and brighter.
+L The sun, as if carrying a heavy load, slowly, in little leaps, struggled upward.
+L At last it broke through the clouds, leapt clear of the sea and gave off dazzling light.
+W 日出=sunrise
+W 天边=horizon
+W 红霞=red clouds
+W 扩大=to expand
+W 范围=range, area
+W 负=to carry
+W 重担=heavy load
+W 一纵一纵=in leaps
+W 使劲=to exert oneself
+W 冲破=to break through
+W 云霞=rosy clouds
+W 夺目=dazzling
+G Personification | 太阳像负着重担似的…使劲向上升. The sun is described like a person.
+G The passing of time | 还没有大亮 → 一会儿 → 到了最后.
+U 文言二则 · Two Classical Texts
+@8-15 Reading by Fireflies (Classical)
+S Original text from the Book of Jin, Tang dynasty
+L Che Yin was respectful and diligent, never weary, widely learned and well-versed.
+L His family was poor and often couldn't get lamp oil.
+L In summer he filled a white silk bag with dozens of fireflies to light his book, studying night after day.
+W 恭勤=respectful and diligent
+W 倦=weary
+W 博学=learned
+W 贫=poor
+W 油=lamp oil
+W 则=then
+W 练囊=white silk bag
+W 盛=to fill (read chéng)
+W 萤火=firefly
+W 以夜继日=night after day
+G Two sounds of 盛 | "to fill" is chéng; "flourishing" is shèng (盛开).
+G Idiom | 囊萤映雪: studying hard despite poverty.
+@8-16 Grinding an Iron Pestle into a Needle (Classical)
+S Original text from the Fangyu Shenglan, Song dynasty
+L Needle-Grinding Stream lies below Elephant Ear Mountain in Meizhou.
+L Legend says Li Bai studied in the mountains but, before finishing, gave up and left.
+L Passing this stream, he met an old woman grinding an iron pestle. When he asked, she said, "I want to make a needle."
+L Li Bai was moved by her purpose and went back to finish his studies.
+W 磨=to grind
+W 溪=stream
+W 世传=legend has it
+W 弃=to give up
+W 是=this (classical)
+W 逢=to meet
+W 媪=old woman
+W 方=just then
+W 铁杵=iron pestle
+W 感=to be moved
+W 卒业=to finish one's studies
+G Proverb | 只要功夫深，铁杵磨成针 "With enough effort, an iron pestle can be ground into a needle."
+G 是 = 这 | In classical Chinese 是 can mean "this".
+U 童话 · Fairy Tales
+@8-17 The Selfish Giant
+S An Oscar Wilde tale, retold simply
+L The giant had a beautiful garden, and children often played there.
+L When the giant came back, he flew into a rage, drove the children out and built a high wall.
+L From then on it was always winter in the garden, and spring never came again.
+L At last the giant understood: where there are no children, there is no spring. He knocked down the wall, and the garden was full of laughter again.
+W 巨人=giant
+W 玩耍=to play
+W 发脾气=to lose one's temper
+W 赶走=to drive away
+W 砌=to build (with bricks)
+W 墙=wall
+W 一直=all along
+W 拆=to knock down
+W 围墙=enclosing wall
+W 充满=to be full of
+W 欢笑=laughter
+G 没有…就没有… | 没有孩子的地方就没有春天 "where there are no children, there is no spring".
+G The moral | The joy of sharing is greater than keeping things to yourself.
+@8-18 The Little Mermaid
+S A Hans Christian Andersen tale, retold simply
+L Deep in the sea lived the Sea King and his six daughters; the youngest was the most beautiful.
+L When she was fifteen, she rose to the surface, saved a drowning prince and fell in love with him.
+L To become human, she traded her lovely voice for a pair of legs, and every step felt like treading on knives.
+L In the end the prince married someone else. The little mermaid harmed no one and turned into foam on the sea.
+W 深处=depths
+W 海王=the Sea King
+W 浮=to float
+W 落水=to fall into the water
+W 王子=prince
+W 爱上=to fall in love with
+W 美妙=lovely
+W 换=to exchange
+W 踩=to step on
+W 刀尖=knife point
+W 娶=to marry (a wife)
+W 伤害=to harm
+W 泡沫=foam
+G 为了… | 为了变成人 "in order to become human". It shows purpose.
+G 每…都… | 每走一步都像… "every step was like …".
+U 托物言志 · Poems with a Message
+@8-19 Ink Plum Blossom
+L The tree by the pond where I wash my inkstone: every blossom shows pale ink marks.
+L It wants no one to praise its pretty colours; it only leaves its pure air filling heaven and earth.
+W 砚=inkstone
+W 池=pond
+W 朵朵=every flower
+W 淡=pale
+W 墨=ink
+W 痕=mark, trace
+W 夸=to praise
+W 颜色=colour
+W 清气=pure air
+W 乾坤=heaven and earth
+G 托物言志 | Using a thing (plum blossom) to express one's aim (to live purely and cleanly).
+G 不要…只… | "not wanting …, only …".
+@8-20 Seeing Off Xin Jian at Furong Tower
+L Cold rain joins the river as night enters Wu; at dawn I see off my guest, and the Chu hills stand alone.
+L If friends and family in Luoyang ask after me, tell them: a heart pure as ice in a jade jar.
+W 寒雨=cold rain
+W 连江=to join the river
+W 平明=dawn
+W 送客=to see off a guest
+W 孤=alone
+W 洛阳=Luoyang
+W 亲友=family and friends
+W 如=if
+W 冰心=heart pure as ice
+W 玉壶=jade jar
+G 一片冰心在玉壶 | "My heart is pure as ice in a jade jar": unchanging and true.
+G 如 = 如果 | Classical 如 means "if".
+@8-21 Frontier Song
+L On a moonless night the wild geese fly high; the Chanyu flees under cover of darkness.
+L I want to lead light cavalry in pursuit, but heavy snow covers our bows and swords.
+W 月黑=moonless
+W 雁=wild goose
+W 单于=Chanyu (Xiongnu king, read chányú)
+W 遁逃=to flee
+W 将=to lead (read jiāng)
+W 轻骑=light cavalry
+W 逐=to pursue
+W 弓刀=bows and swords
+G 单于 chányú | Here 单 is read chán.
+G The scene | Four short lines: darkness, flight, pursuit, snow. A tense scene.
+U 我的成长 · Growing Up
+@8-22 The Birch Wood
+L There's a birch wood in front of our house. The trunks are white and straight, like soldiers in white uniforms.
+L In winter snowflakes settle on the branches, and the birch wood becomes a silver world.
+L In the morning, when the sun comes out, the snow on the trees sparkles gold.
+L Wind or snow, the birches stand quietly, as if guarding our village.
+W 白桦=birch
+W 树干=tree trunk
+W 直=straight
+W 士兵=soldier
+W 雪花=snowflake
+W 银色=silver
+W 早晨=morning
+W 闪=to sparkle
+W 金光=golden light
+W 不管…还是…=whether … or …
+W 守护=to guard
+W 村庄=village
+G 不管…还是…都… | "whether … or …, always …".
+G Changing colours | 白 → 银色 → 金光. The colours change with time.
+@8-23 My Treasured Thing
+L My most treasured thing is an old school bag that Grandma sewed for me with her own hands.
+L A little panda is embroidered on it, and its colours have faded a bit.
+L My classmates have all switched to new bags, but I can't bear to replace it.
+L Every time I put it on, I feel Grandma is walking me to school. Fourth grade is over, and I'll still carry it into fifth grade!
+W 心爱=treasured
+W 旧=old
+W 书包=school bag
+W 亲手=with one's own hands
+W 缝=to sew
+W 绣=to embroider
+W 熊猫=panda
+W 褪=to fade
+W 舍不得=can't bear to
+W 背=to carry on the back
+W 陪=to accompany
+W 结束=to end
+G 每次…就… | 每次背上它，我就觉得… "every time I put it on, I feel …".
+G The love in things | What makes a thing precious is the love it holds.
