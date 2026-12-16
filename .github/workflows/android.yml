@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['index.html', 'data*.js', 'privacy.html', 'app/**', '.github/workflows/android.yml']
+    paths: ['index.html', 'data*.js', 'en/*.en.js', 'sw.js', 'privacy.html', 'app/**', '.github/workflows/android.yml']
   workflow_run:
     workflows: ['표준어 음성 파일 만들기']
     types: [completed]
@@ -27,6 +27,7 @@ jobs:
           npm install --no-audit --no-fund
           mkdir -p www
           cp -r ../index.html ../data*.js ../privacy.html ../manifest.json ../icon-192.png ../icon-512.png ../audio www/
+          mkdir -p www/en && cp ../en/*.en.js www/en/
       - name: 안드로이드 프로젝트 만들기
         run: |
           cd app
