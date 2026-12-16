@@ -1,0 +1,88 @@
+# HSK Level 1 sample (new HSK 3.0 standard)
+U 第一单元 · Unit 1: First Steps
+@K1-1 Hello!
+S HSK Level 1 · Greetings and introductions
+L Hello! I'm Wang Ming.
+L What's your name? — My name is Li Yue.
+L Are you a teacher? — I'm not a teacher, I'm a student.
+L Is she Chinese? — Yes, she's Chinese.
+L Thank you! — You're welcome. Goodbye!
+W 你=you
+W 我=I, me
+W 她=she, her
+W 好=good, well
+W 是=to be (am, is, are)
+W 不=not, no
+W 叫=to be called
+W 什么=what
+W 名字=name
+W 老师=teacher
+W 学生=student
+W 吗=(question particle)
+W 中国=China
+W 人=person, people
+W 谢谢=thank you
+W 不客气=you're welcome
+W 再见=goodbye, see you
+G …吗？ | Put 吗 at the end of a statement to make a yes/no question. 你是老师吗？ Are you a teacher?
+G 不 + verb | 不 before a verb makes it negative. 我不是老师. Before a 4th tone, 不 is read in the 2nd tone: bú shì.
+G 叫 + name | Asking a name: 你叫什么名字？ Answer: 我叫李月. 叫 is officially a Level 3 word, but it's essential for introducing yourself, so we learn it first.
+@K1-2 How old are you?
+S HSK Level 1 · Numbers and dates
+L One, two, three, four, five, six, seven, eight, nine, ten.
+L How old are you? — I'm eight.
+L Teacher Wang is forty this year.
+L I have three Chinese friends.
+L What's the date today? — Today is October 1st.
+W 一=1, one
+W 二=2, two
+W 三=3, three
+W 四=4, four
+W 五=5, five
+W 六=6, six
+W 七=7, seven
+W 八=8, eight
+W 九=9, nine
+W 十=10, ten
+W 几=how many
+W 岁=years old
+W 今年=this year
+W 有=to have, there is
+W 个=(the most common measure word)
+W 朋友=friend
+W 今天=today
+W 月=month, moon
+W 日=day, date
+G 几 + measure word | Use 几 to ask about numbers under ten. 你几岁？ How old are you? (asked to a child)
+G number + 个 + noun | Chinese puts a measure word between a number and a noun. 三个朋友 three friends. 个 is usually read lightly as ge.
+G Date order | From big to small: 十月一日 October 1st. To ask: 几月几日？
+@K1-3 My Family
+S HSK Level 1 · Family and work
+L This is my home; there are four people in my family.
+L My dad is a doctor; he works at a hospital.
+L My mom is a teacher; she loves her students very much.
+L My younger sister and I are both students, and we like studying Chinese.
+L I love my family!
+W 这=this
+W 的=('s, of)
+W 家=home, family
+W 口=(measure word for family members)
+W 爸爸=dad
+W 妈妈=mom
+W 他=he, him
+W 医生=doctor
+W 在=at, in
+W 医院=hospital
+W 工作=to work, job
+W 很=very
+W 爱=to love
+W 和=and, with
+W 妹妹=younger sister
+W 都=all, both
+W 我们=we, us
+W 喜欢=to like
+W 学习=to study
+W 汉语=Chinese (language)
+G 的 ('s) | 我的家 my home, 她的学生 her students. For family and close relations 的 is often dropped: 我爸爸, 我家.
+G 在 + place + verb | To say where something happens: 他在医院工作. He works at a hospital.
+G 都 (all, both) | With two or more subjects, put 都 before the verb: 我和妹妹都是学生.

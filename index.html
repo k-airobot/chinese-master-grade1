@@ -98,6 +98,7 @@ td.p{color:var(--red);font-weight:600;white-space:nowrap}
 .q{font-size:28px;font-weight:700;margin:6px 0;line-height:1.35}
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
 .opts button{min-height:64px;font-size:20px;padding:6px 10px}
+.opts button.pic{font-size:34px;line-height:1.2}
 .opts button.right{background:var(--jade);border-color:var(--jade);color:#fff}
 .opts button.wrong{background:var(--red);border-color:var(--red);color:#fff}
 .result{text-align:center;padding:30px 16px}
@@ -138,7 +139,7 @@ textarea{min-height:110px;resize:vertical;font-size:13px}
 <script>/* 화면 언어: 설정에 있으면 그것, 없으면 휴대폰 언어(한국어가 아니면 영어) */
 window.LANG=(function(){try{const o=JSON.parse(localStorage.getItem('zh-master-settings-v1')||'{}');if(o.lang==='ko'||o.lang==='en')return o.lang}catch(e){}return /^ko/i.test(navigator.language||'ko')?'ko':'en'})();
 document.documentElement.lang=LANG;
-if(LANG==='en')['data','data2','data3','data4','data5','data6','data7','data8','data9','data10','data11','data12'].forEach(n=>document.write('<script src="en/'+n+'.en.js" onerror="0"><\/script>'));
+if(LANG==='en')['data','data2','data3','data4','data5','data6','data7','data8','data9','data10','data11','data12','dataK1'].forEach(n=>document.write('<script src="en/'+n+'.en.js" onerror="0"><\/script>'));
 </script>
 <script src="data.js"></script>
 <script src="data2.js"></script>
@@ -152,6 +153,7 @@ if(LANG==='en')['data','data2','data3','data4','data5','data6','data7','data8','
 <script src="data10.js"></script>
 <script src="data11.js"></script>
 <script src="data12.js"></script>
+<script src="dataK1.js"></script>
 <script>
 {
 const PASS=80, KEY='zh-master-v1', SKEY='zh-master-settings-v1';
@@ -164,13 +166,13 @@ const CAP=window.Capacitor,NATIVE=!!(CAP&&CAP.isNativePlatform&&CAP.isNativePlat
 const PL=NATIVE?CAP.Plugins:{};
 const EN=window.LANG==='en';const T=(k,e)=>EN?e:k;const ML=EN?'en-US':'ko-KR';
 const ENX=window.EN||{},ENU=window.EN_UNIT||{};
-const stageName=s=>!EN?s:s.replace(/^(\d+)단계 · /,'Stage $1 · ').replace('중학 ','Middle School ').replace('고등 ','High School ').replace(/(\d)학년/,'Grade $1').replace(' 상권',', Book 1').replace(' 하권',', Book 2');
+const stageName=s=>!EN?s:s.replace(/^(\d+)단계 · /,'Stage $1 · ').replace('중학 ','Middle School ').replace('고등 ','High School ').replace(/(\d)학년/,'Grade $1').replace(/HSK (\d)급/,'HSK Level $1').replace(' 상권',', Book 1').replace(' 하권',', Book 2');
 
 /* 과정 만들기 */
 const STAGES0=(window.COURSE||[]).map(s=>s.stage),STAGES=STAGES0.map(stageName);
-const LV=si=>/고등/.test(STAGES0[si])?'h':/중학/.test(STAGES0[si])?'m':'e';
-const TRACK=EN?{e:{name:'Elementary',full:'Elementary 1–6',btn:'Elementary<small><br>Grades 1–6</small>'},m:{name:'Middle School',full:'Middle School 1–3',btn:'Middle School<small><br>Grades 1–3</small>'},h:{name:'High School',full:'High School 1–3',btn:'High School<small><br>Grades 1–3</small>'}}
- :{e:{name:'초등',full:'초등 1~6학년'},m:{name:'중학',full:'중학 1~3학년'},h:{name:'고등',full:'고등 1~3학년'}};
+const LV=si=>/HSK/.test(STAGES0[si])?'k':/고등/.test(STAGES0[si])?'h':/중학/.test(STAGES0[si])?'m':'e';
+const TRACK=EN?{e:{name:'Elementary',full:'Elementary 1–6',btn:'Elementary<small><br>Grades 1–6</small>'},m:{name:'Middle School',full:'Middle School 1–3',btn:'Middle School<small><br>Grades 1–3</small>'},h:{name:'High School',full:'High School 1–3',btn:'High School<small><br>Grades 1–3</small>'},k:{name:'HSK',full:'HSK Level 1 (sample)',btn:'HSK<small><br>Level 1</small>'}}
+ :{e:{name:'초등',full:'초등 1~6학년',btn:'초등<small><br>1~6학년</small>'},m:{name:'중학',full:'중학 1~3학년',btn:'중학<small><br>1~3학년</small>'},h:{name:'고등',full:'고등 1~3학년',btn:'고등<small><br>1~3학년</small>'},k:{name:'HSK',full:'HSK 1급 (샘플)',btn:'HSK<small><br>1급 샘플</small>'}};
 const ALL=[];
 (window.COURSE||[]).forEach((s,si)=>{const start=ALL.length;
  s.units.forEach(u=>u.lessons.forEach(a=>{const e=EN&&ENX[a[0]];ALL.push({id:a[0],title:a[1],ko:e?e.t:a[2],src:e&&e.s||a[3],unit:EN&&ENU[u.name]||u.name,stage:si,lv:LV(si),
@@ -179,6 +181,7 @@ const ALL=[];
   grammar:e&&e.g||a[6]||[]})}));
  const part=ALL.slice(start),seen=new Set(),words=[];
  part.forEach(l=>l.words.forEach(w=>{if(!seen.has(w.h)){seen.add(w.h);words.push(w)}}));
+ if(s.mock){const m=s.mock;ALL.push({id:m.id,title:m.title,ko:T(m.ko,'Mini mock test'),src:'',unit:T('모의고사','Mock test'),stage:si,lv:LV(si),review:true,mock:true,n:m.qs.length,qs:m.qs,lines:part.map(l=>Object.assign({from:l.title},l.lines[0])),words,grammar:[]});return}
  ALL.push({id:'R'+part[0].id.split('-')[0],title:T('총정리 평가','Stage Review'),ko:T(s.stage.split('·')[1].trim()+' 전체','All of '+STAGES[si].split('·')[1].trim()),src:'',unit:T('총정리','Review'),stage:si,lv:LV(si),review:true,n:10,
   lines:part.map(l=>Object.assign({from:l.title},l.lines[0])),words,grammar:[]});
 });
@@ -249,7 +252,7 @@ function bindTrack(f){document.querySelectorAll('[data-trk]').forEach(b=>b.oncli
 let view={page:'today',tab:null,id:null,step:0};
 function frame(title,sub,back){document.body.classList.toggle('lessonpage',!!back);
  $('#top').innerHTML=back?`<button class="back" id="tback" aria-label="${T('뒤로','Back')}">←</button><h1>${title}${sub?`<small>${sub}</small>`:''}</h1>`
-  :`<span class="logo" aria-hidden="true">中</span><h1>${T('중국어마스터의 지름길','Chinese Master Shortcut')}<small>${T('중국 어문','Chinese Yuwen')} · ${TRACK[TR()].full} · ${TALL().filter(l=>!l.review).length}${T('과',' lessons')}</small></h1>`;
+  :`<span class="logo" aria-hidden="true">中</span><h1>${T('중국어마스터의 지름길','Chinese Master Shortcut')}<small>${TR()==='k'?'':T('중국 어문','Chinese Yuwen')+' · '}${TRACK[TR()].full} · ${TALL().filter(l=>!l.review).length}${T('과',' lessons')}</small></h1>`;
  if(back)$('#tback').onclick=back;
  document.querySelectorAll('[data-nav]').forEach(b=>b.classList.toggle('cur',b.dataset.nav===view.page));
  window.scrollTo(0,0)}
@@ -265,9 +268,9 @@ function today(){view.page='today';frame();
  <section class="hero">
   <span class="label">${L?T('오늘의 한 과','Today\'s lesson'):T('과정 완료','Course complete')}</span>
   <p class="muted" style="margin:10px 0 0">${L?esc(STAGES[L.stage])+' · '+esc(L.unit):T(TRACK[TR()].full+' 과정을 모두 통과했습니다','You have passed all of '+TRACK[TR()].full)}</p>
-  <h2 style="margin:2px 0 0"><span class="zh">${L?esc(L.review?'总复习':L.title):'恭喜你！'}</span> <span class="muted" style="font-size:17px">${L?esc(L.ko):''}</span></h2>
+  <h2 style="margin:2px 0 0"><span class="zh">${L?esc(L.mock?L.title:L.review?'总复习':L.title):'恭喜你！'}</span> <span class="muted" style="font-size:17px">${L?esc(L.ko):''}</span></h2>
   <div class="sentbox">${sent(first,[...first.zh].length>8?38:54)}</div>
-  <p style="margin:0 0 14px">${L?(L.review?T('이 단계에서 배운 단어로 10문제. 8개 이상 맞히면 다음 단계로 넘어갑니다.','10 questions on the words of this stage. Get 8 or more right to move on.'):T('구절 공부 → 낭송·따라 읽기 → 질문 5개. 4개 이상(80%) 맞히면 통과!','Study the text → listen and read aloud → 5 questions. Get 4 or more (80%) right to pass!')):(TR()==='e'?T('위에서 중학 과정을 골라 이어서 공부하세요.','Choose Middle School above to keep going.'):TR()==='m'?T('위에서 고등 과정을 골라 이어서 공부하세요.','Choose High School above to keep going.'):T('매일 듣기로 복습하며 배운 글을 오래 간직하세요.','Keep reviewing with Daily Listening so the texts stay with you.'))}</p>
+  <p style="margin:0 0 14px">${L?(L.mock?T('HSK 시험 형식 '+L.n+'문제(듣기·독해). 80% 이상 맞히면 통과!','HSK-format test, '+L.n+' questions (listening and reading). Score 80% or more to pass!'):L.review?T('이 단계에서 배운 단어로 10문제. 8개 이상 맞히면 다음 단계로 넘어갑니다.','10 questions on the words of this stage. Get 8 or more right to move on.'):T('구절 공부 → 낭송·따라 읽기 → 질문 5개. 4개 이상(80%) 맞히면 통과!','Study the text → listen and read aloud → 5 questions. Get 4 or more (80%) right to pass!')):(TR()==='e'?T('위에서 중학 과정을 골라 이어서 공부하세요.','Choose Middle School above to keep going.'):TR()==='m'?T('위에서 고등 과정을 골라 이어서 공부하세요.','Choose High School above to keep going.'):T('매일 듣기로 복습하며 배운 글을 오래 간직하세요.','Keep reviewing with Daily Listening so the texts stay with you.'))}</p>
   <div class="row">${L?`<button class="pri big" data-go="${L.id}" style="flex:1">${T('오늘 공부 시작','Start lesson')}</button>`:''}<button class="big" id="hear" aria-label="${T('첫 구절 듣기','Play the first line')}">🔊</button></div>
  </section>
  <div class="stats">
@@ -277,7 +280,7 @@ function today(){view.page='today';frame();
  </div>
  <div class="card"><div class="row" style="justify-content:space-between"><b>${T('전체 진도','Overall progress')}</b><span class="muted">${Math.round(done/TA.length*100)}%</span></div>
   <div class="meter"><i style="width:${done/TA.length*100}%"></i></div>
-  <p class="muted" style="margin:8px 0 0">${T(`하루 한 과면 약 ${Math.max(0,TA.length-done)}일 뒤에 ${{e:'6학년',m:'중학 3학년',h:'고등 3학년'}[TR()]} 과정을 마칩니다.`,`At one lesson a day you will finish ${{e:'Grade 6',m:'Middle School Grade 3',h:'High School Grade 3'}[TR()]} in about ${Math.max(0,TA.length-done)} days.`)}</p></div>
+  <p class="muted" style="margin:8px 0 0">${T(`하루 한 과면 약 ${Math.max(0,TA.length-done)}일 뒤에 ${{e:'6학년',m:'중학 3학년',h:'고등 3학년',k:'HSK 1급 샘플'}[TR()]} 과정을 마칩니다.`,`At one lesson a day you will finish ${{e:'Grade 6',m:'Middle School Grade 3',h:'High School Grade 3',k:'the HSK Level 1 sample'}[TR()]} in about ${Math.max(0,TA.length-done)} days.`)}</p></div>
  <button class="card" id="tolisten" style="width:100%;text-align:left;display:flex;gap:14px;align-items:center;min-height:76px"><span class="zh" style="font-size:30px;color:var(--red)">听</span><span><b>${T('매일 듣기','Daily Listening')}</b><br><span class="muted">${T('배운 문장을 연속으로 들으며 따라 말하기','Listen to the lines you learned and repeat after them')}</span></span></button>
  ${!NATIVE&&/Android/i.test(navigator.userAgent)?`<a class="card" href="${APK}" style="display:flex;gap:14px;align-items:center;color:inherit;text-decoration:none"><span style="font-size:28px">📱</span><span><b>${T('앱으로 설치하기','Install the app')}</b><br><span class="muted">${T('휴대폰 음성으로 또렷하게, 인터넷 없이도 공부','Clear phone voice, study even offline')}</span></span></a>`:''}`;
  document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>lesson(b.dataset.go,0));
@@ -298,12 +301,13 @@ function course(){view.page='course';frame();
  const c=document.querySelector('.chips .cur');if(c)c.scrollIntoView({inline:'center',block:'nearest'});window.scrollTo(0,0);
  const g=document.querySelector('.les .go');if(g)g.closest('.les').scrollIntoView({block:'center'})}
 function card(l){const p=st.passed[l.id],u=unlocked(l);
- return `<button class="les" data-go="${esc(l.id)}" ${u?'':'disabled'}><span class="t zh">${esc(l.review?'总复习':l.title)}</span><span class="s"><b>${esc(l.ko)}</b><br><span class="muted">${esc(l.src||l.unit)}</span></span>
+ return `<button class="les" data-go="${esc(l.id)}" ${u?'':'disabled'}><span class="t zh">${esc(l.mock?l.title:l.review?'总复习':l.title)}</span><span class="s"><b>${esc(l.ko)}</b><br><span class="muted">${esc(l.src||l.unit)}</span></span>
  ${p!=null?`<span class="stamp" aria-label="${T('통과','Passed')} ${p}%">过<small>${p}%</small></span>`:u?`<span class="go">${T('학습','Study')}</span>`:`<span class="lock" aria-label="${T('잠김','Locked')}">🔒</span>`}</button>`}
 
 /* 과 화면 */
 function lesson(id,step){stopSpeak();const L=lessonById(id);if(!L)return go('course');view.page='lesson';view.id=id;view.step=step;studied();
- frame(`<span class="zh">${esc(L.review?'总复习':L.title)}</span>`,esc(L.ko)+' · '+esc(STAGES[L.stage]+' · '+L.unit)+(L.src?' · '+esc(L.src):''),()=>{stopSpeak();go(view.from||'course')});
+ frame(`<span class="zh">${esc(L.mock?L.title:L.review?'总复习':L.title)}</span>`,esc(L.ko)+' · '+esc(STAGES[L.stage]+' · '+L.unit)+(L.src?' · '+esc(L.src):''),()=>{stopSpeak();go(view.from||'course')});
+ if(L.mock){$('#app').innerHTML=`<nav class="steps"><button class="cur"><b>①</b>${T('미니 모의고사','Mini mock test')}</button></nav><div id="body"></div>`;quiz(L);window.scrollTo(0,0);return}
  const names=EN?(L.review?[['Overview','①'],['Listen','②'],['Review quiz','③']]:[['Study','①'],['Read aloud','②'],['Quiz','③']]):(L.review?[['훑어보기','①'],['낭송 듣기','②'],['총정리 평가','③']]:[['구절 공부','①'],['낭송·따라 읽기','②'],['질문 평가','③']]);
  $('#app').innerHTML=`<nav class="steps">${names.map((n,k)=>`<button data-s="${k}" class="${k===step?'cur':k<step?'done':''}"><b>${n[1]}</b>${n[0]}</button>`).join('')}</nav><div id="body"></div>`;
  document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>lesson(id,+b.dataset.s));
@@ -366,23 +370,24 @@ function makeQuiz(L){
  return qs.map(q=>Object.assign(q,{o:shuffle([q.a,...q.o])}))}
 
 function quiz(L){
- const qs=makeQuiz(L);let n=0,right=0;
+ const qs=L.mock?L.qs.map(q=>Object.assign({},q,{k:T(q.k[0],q.k[1]),o:q.fixed?q.o.slice():shuffle(q.o)})):makeQuiz(L);let n=0,right=0;const secR={L:0,R:0},secN={L:0,R:0};qs.forEach(q=>{if(q.sec)secN[q.sec]++});
  if(!qs.length){$('#body').innerHTML=`<div class="card">${T('이 과에는 문제를 만들 단어가 없습니다.','This lesson has no words to make questions from.')}</div>`;return}
  const show=()=>{const Q=qs[n];
   $('#body').innerHTML=`<div class="card"><div class="row" style="justify-content:space-between"><span class="muted">${T('문제','Question')} ${n+1} / ${qs.length}</span><span class="muted">${T('맞힌 수','Correct')} ${right}</span></div>
    <div class="meter" style="margin:6px 0 12px"><i style="width:${n/qs.length*100}%"></i></div>
-   <div class="q zh">${esc(Q.q)}</div>
-   <div class="row"><button id="rep">🔊 ${T('다시 듣기','Replay')}</button>${Q.l?`<button class="pri" id="lis">🔊 ${T('소리 듣기','Hear the word')}</button>`:''}<button class="ghost" id="hint">${T('한국어 힌트','Hint in English')}</button></div>
+   ${Q.sec?`<div class="label" style="display:inline-block;margin-bottom:6px">${Q.sec==='L'?T('듣기 听力','Listening 听力'):T('독해 阅读','Reading 阅读')}</div>`:''}
+   <div class="q zh">${esc(Q.q)}</div>${Q.pic?`<div style="font-size:84px;text-align:center;line-height:1.3" aria-hidden="true">${Q.pic}</div>`:''}
+   <div class="row">${[].concat(Q.say||[]).length?`<button id="rep">🔊 ${T('다시 듣기','Replay')}</button>`:''}${Q.l?`<button class="pri" id="lis">🔊 ${T('소리 듣기','Hear the word')}</button>`:''}<button class="ghost" id="hint">${T('한국어 힌트','Hint in English')}</button></div>
    <p class="muted" id="hk" hidden>${esc(Q.k)}</p>
-   <div class="opts">${Q.o.map((o,j)=>`<button class="${/[가-힣]/.test(o)||/^[a-züÀ-ɏ\s]+$/i.test(o)||!/[\u4e00-\u9fff]/.test(o)?'':'zh'}" data-o="${j}">${esc(o)}</button>`).join('')}</div>
+   <div class="opts">${Q.o.map((o,j)=>`<button class="${/\p{Extended_Pictographic}|[✓✗]|^📅/u.test(o)&&!/[\u4e00-\u9fff]/.test(o)?'pic':''} ${/[가-힣]/.test(o)||/^[a-züÀ-ɏ\s]+$/i.test(o)||!/[\u4e00-\u9fff]/.test(o)?'':'zh'}" data-o="${j}">${esc(o)}</button>`).join('')}</div>
    <p id="fb" style="font-weight:700;min-height:26px"></p></div>`;
   const word=async()=>{for(let i=0;i<2;i++){if(!playing)return;await wait(i?700:250);if(playing)await say(Q.l,0.85)}};
-  const ask=async()=>{stopSpeak();playing=true;await sayAll([].concat(Q.say),0.85);if(Q.l)await word();playing=false};ask();
-  $('#rep').onclick=ask;
+  const ask=async()=>{stopSpeak();if(![].concat(Q.say||[]).length)return;playing=true;await sayAll([].concat(Q.say),0.85);if(Q.l)await word();playing=false};ask();
+  if($('#rep'))$('#rep').onclick=ask;
   if(Q.l)$('#lis').onclick=async()=>{stopSpeak();playing=true;await word();playing=false};
   $('#hint').onclick=()=>{$('#hk').hidden=false};
   document.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{
-   const v=Q.o[+b.dataset.o],ok=v===Q.a;if(ok)right++;
+   const v=Q.o[+b.dataset.o],ok=v===Q.a;if(ok){right++;if(Q.sec)secR[Q.sec]++}
    document.querySelectorAll('[data-o]').forEach(x=>{x.disabled=true;if(Q.o[+x.dataset.o]===Q.a)x.classList.add('right')});
    if(!ok)b.classList.add('wrong');
    $('#fb').textContent=ok?T('对！맞았어요.','对！Correct.'):T('정답은 "'+Q.a+'" 입니다.','The answer is "'+Q.a+'".');$('#fb').style.color=ok?'var(--jade)':'var(--red)';
@@ -393,8 +398,8 @@ function quiz(L){
   st.tries[L.id]=(st.tries[L.id]||0)+1;if(pass)st.passed[L.id]=Math.max(pct,st.passed[L.id]||0);save();
   const i=idx(L.id),nx=i>=0&&ALL[i+1]&&ALL[i+1].lv===L.lv?ALL[i+1]:null;
   $('#body').innerHTML=`<div class="card result">${pass?'<div class="bigstamp">过</div>':''}<div class="num" style="color:${pass?'var(--jade)':'var(--red)'}">${pct}%</div>
-   <p class="q">${pass?T('通过！통과했습니다','通过！You passed'):T('아쉬워요, 80%에 조금 못 미쳤어요','So close — just under 80%')}</p>
-   <p>${pass?(nx?T('다음 과 「'+esc(nx.review?'총정리 평가':nx.title)+'」가 열렸습니다. 내일 이어서 공부해요.','The next lesson 「'+esc(nx.review?'Stage Review':nx.title)+'」 is now open. See you tomorrow!'):T('수고했어요!','Well done!')):T('구절 공부부터 다시 복습한 뒤, 새로 만든 질문으로 다시 도전하세요.','Review the text again, then try a fresh set of questions.')}</p>
+   ${L.mock?`<p class="muted">${T('듣기','Listening')} ${secR.L}/${secN.L} · ${T('독해','Reading')} ${secR.R}/${secN.R}</p>`:''}<p class="q">${pass?T('通过！통과했습니다','通过！You passed'):T('아쉬워요, 80%에 조금 못 미쳤어요','So close — just under 80%')}</p>
+   <p>${pass?(nx?T('다음 과 「'+esc(nx.mock?'미니 모의고사':nx.review?'총정리 평가':nx.title)+'」가 열렸습니다. 내일 이어서 공부해요.','The next lesson 「'+esc(nx.mock?'Mini mock test':nx.review?'Stage Review':nx.title)+'」 is now open. See you tomorrow!'):T('수고했어요!','Well done!')):T('구절 공부부터 다시 복습한 뒤, 새로 만든 질문으로 다시 도전하세요.','Review the text again, then try a fresh set of questions.')}</p>
    <div class="row" style="justify-content:center">${pass?`${nx?`<button class="pri big" id="go2">${T('다음 과로 →','Next lesson →')}</button>`:''}<button class="big" id="hm">${T('오늘 화면','Home')}</button>`:`<button class="pri big" id="rv">${T('처음부터 복습하기','Review from the start')}</button><button class="big" id="again">${T('바로 다시 풀기','Try again now')}</button>`}</div></div>`;
   stopSpeak();say(pass?'通过！你真棒！':'没关系，我们再复习一次。',0.9);
   const b=id=>document.getElementById(id);
