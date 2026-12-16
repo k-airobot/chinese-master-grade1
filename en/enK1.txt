@@ -1,4 +1,4 @@
-# HSK Level 1 sample (new HSK 3.0 standard)
+# HSK Level 1 (new HSK 3.0 standard)
 U 第一单元 · Unit 1: First Steps
 @K1-1 Hello!
 S HSK Level 1 · Greetings and introductions
@@ -26,7 +26,7 @@ W 不客气=you're welcome
 W 再见=goodbye, see you
 G …吗？ | Put 吗 at the end of a statement to make a yes/no question. 你是老师吗？ Are you a teacher?
 G 不 + verb | 不 before a verb makes it negative. 我不是老师. Before a 4th tone, 不 is read in the 2nd tone: bú shì.
-G 叫 + name | Asking a name: 你叫什么名字？ Answer: 我叫李月. 叫 is officially a Level 3 word, but it's essential for introducing yourself, so we learn it first.
+G 叫 + name | Asking a name: 你叫什么名字？ Answer: 我叫李月.
 @K1-2 How old are you?
 S HSK Level 1 · Numbers and dates
 L One, two, three, four, five, six, seven, eight, nine, ten.
@@ -71,7 +71,7 @@ W 爸爸=dad
 W 妈妈=mom
 W 他=he, him
 W 医生=doctor
-W 在=at, in
+W 在=at, in; to be at
 W 医院=hospital
 W 工作=to work, job
 W 很=very
@@ -86,3 +86,372 @@ W 汉语=Chinese (language)
 G 的 ('s) | 我的家 my home, 她的学生 her students. For family and close relations 的 is often dropped: 我爸爸, 我家.
 G 在 + place + verb | To say where something happens: 他在医院工作. He works at a hospital.
 G 都 (all, both) | With two or more subjects, put 都 before the verb: 我和妹妹都是学生.
+@K1-4 How Are You?
+S HSK Level 1 · Asking how someone is
+L Good morning, teacher! — Good morning!
+L Are you well? — I'm very well. And you?
+L I'm fine too. Are you busy today?
+L I'm extremely busy today; I'm so tired.
+L Please rest at home this evening!
+W 早上=morning
+W 您=you (polite)
+W 身体=body, health
+W 呢=(and) what about…?
+W 也=also, too
+W 忙=busy
+W 非常=extremely
+W 太=too
+W 了=(marks change or completion)
+W 累=tired
+W 晚上=evening
+W 在家=to be at home
+W 休息=to rest
+W 吧=(suggestion particle)
+G 你呢？ | 呢 bounces a question back: 我很好，你呢？ I'm fine, and you?
+G 太…了 | "too / so …". 太累了 I'm so tired. 太 and 了 go together.
+G 吧 (suggestion) | 吧 at the end makes a soft suggestion. 休息吧！ Get some rest!
+@K1-5 What Time Is It?
+S HSK Level 1 · Telling the time
+L What time is it? — It's half past six.
+L I get up at seven in the morning.
+L At ten past eight I go to school.
+L At noon I eat with my classmates.
+L When do you go to bed? — At ten at night.
+W 现在=now
+W 点=o'clock
+W 半=half
+W 起床=to get up
+W 上午=morning (a.m.)
+W 分=minute
+W 去=to go
+W 学校=school
+W 中午=noon
+W 同学=classmate
+W 一起=together
+W 吃饭=to eat a meal
+W 时候=time, when
+W 睡觉=to sleep, go to bed
+G Telling the time | number + 点 (o'clock) + number + 分 (minutes). 八点十分 8:10, 六点半 6:30.
+G Time goes before the verb | Chinese puts "when" before the verb: 我七点起床. I get up at seven.
+G 什么时候 | "when". 你什么时候睡觉？ When do you go to bed?
+U 第二单元 · Unit 2: Everyday Life
+@K1-6 What Day Is It?
+S HSK Level 1 · Days of the week
+L What day is it today? — It's Wednesday.
+L Yesterday was Tuesday, and tomorrow is Thursday.
+L Monday to Friday we have class in the morning, and class ends at four.
+L There's no class on Sunday, so I rest at home.
+L The day after tomorrow is May 9th, my birthday!
+W 星期=week, day of the week
+W 昨天=yesterday
+W 明天=tomorrow
+W 到=to, until; to arrive
+W 上课=to have class
+W 下午=afternoon
+W 下课=class is over
+W 星期天=Sunday
+W 没有=not have, there isn't
+W 课=class, lesson
+W 后天=the day after tomorrow
+W 号=day of the month, number
+W 生日=birthday
+G 星期 + number | Monday is 星期一, Tuesday 星期二 … Saturday 星期六. Only Sunday is 星期天 (or 星期日).
+G 号 and 日 | In speech dates use 号, in writing often 日. 五月九号 = 五月九日.
+G 没有 (not have) | The negative of 有 is 没有, never 不有. 星期天没有课.
+@K1-7 What Would You Like to Eat?
+S HSK Level 1 · Food and drink
+L I'm hungry. What would you like to eat?
+L I'd like rice and Chinese dishes.
+L The buns at this restaurant are delicious.
+L Are you thirsty? Would you like tea or milk?
+L I'd like some water, and some fruit too.
+W 饿=hungry
+W 想=to want to; to think
+W 吃=to eat
+W 米饭=rice
+W 菜=dish, vegetable
+W 饭店=restaurant, hotel
+W 包子=steamed bun
+W 好吃=tasty, delicious
+W 渴=thirsty
+W 喝=to drink
+W 茶=tea
+W 还是=or (in questions)
+W 牛奶=milk
+W 水=water
+W 水果=fruit
+G 想 + verb | "would like to / want to". 我想吃米饭. I'd like to eat rice.
+G A 还是 B？ | A question offering a choice: 喝茶还是牛奶？ Tea or milk?
+G 了 (change) | 了 at the end shows a new situation: 我饿了. I'm (now) hungry.
+@K1-8 How Much Is It?
+S HSK Level 1 · Shopping
+L Mom and I go to the shop to buy things.
+L How much is this cup? — Twenty yuan.
+L These clothes are too expensive!
+L I'd like two notebooks and one cup.
+L One notebook is three yuan, two are six.
+W 商店=shop, store
+W 买=to buy
+W 东西=thing, stuff
+W 杯子=cup
+W 多少=how much, how many
+W 钱=money
+W 块=yuan (spoken)
+W 这些=these
+W 衣服=clothes
+W 贵=expensive
+W 要=to want, would like
+W 两=two (of something)
+W 本子=notebook
+G 多少钱？ | To ask a price: 这个多少钱？ How much is this?
+G 两 and 二 | Counting things uses 两: 两个本子. Saying numbers uses 二: 二十.
+G 要 (I'd like) | To say what you want in a shop: 我要两个本子.
+@K1-9 Where Is the School Bag?
+S HSK Level 1 · Where things are
+L Where's your school bag? — On the desk.
+L My book is in the school bag.
+L Is the computer under the desk? — No, it's next to the desk.
+L There's a shop in front of the school and a hospital behind it.
+L The restaurant is to the left of the school, the bookshop to the right.
+W 书包=school bag
+W 哪里=where
+W 桌子=desk, table
+W 上边=on top, above
+W 书=book
+W 里边=inside
+W 电脑=computer
+W 下边=under, below
+W 旁边=next to, beside
+W 前边=in front
+W 后边=behind
+W 左边=left side
+W 书店=bookshop
+W 右边=right side
+G 在 (to be at) | thing + 在 + place: 书包在桌子上边. The bag is on the desk.
+G Position words | place + 上边 / 下边 / 里边 / 旁边…: 桌子下边 under the desk.
+G place + 有 + thing | To say what is somewhere: 学校前边有一个商店. There's a shop in front of the school.
+@K1-10 Nice Weather Today
+S HSK Level 1 · Weather
+L The weather is nice today, neither cold nor hot.
+L Will it rain tomorrow? — Yes, it will.
+L It was very windy yesterday; it was really cold outside!
+L It's cold, so wear more clothes.
+L It's raining, so we won't go out.
+W 天气=weather
+W 冷=cold
+W 热=hot
+W 会=will; can
+W 下雨=to rain
+W 风=wind
+W 大=big, strong
+W 外边=outside
+W 真=really
+W 多=many, much, more
+W 穿=to wear
+W 出去=to go out
+G 会 (will) | To predict the future: 明天会下雨. It will rain tomorrow.
+G 不…也不… | "neither … nor …": 不冷也不热.
+G 了 (new situation) | 下雨了 It's started raining. 不出去了 We've decided not to go out.
+U 第三单元 · Unit 3: School and Friends
+@K1-11 My Hobbies
+S HSK Level 1 · Hobbies
+L What are your hobbies? — I like singing.
+L My older brother likes ball games; he often plays with friends.
+L My mom likes reading, and she likes watching films too.
+L This film is really good! Chinese songs sound lovely too.
+L Sometimes we watch TV together.
+W 爱好=hobby
+W 唱歌=to sing
+W 哥哥=older brother
+W 打球=to play ball
+W 常常=often
+W 看=to look, watch, read
+W 电影=film, movie
+W 好看=good-looking, good to watch
+W 歌=song
+W 好听=nice to listen to
+W 有时候=sometimes
+W 电视=TV
+G 你有什么爱好？ | Asking about hobbies. Answer: 我喜欢 + verb.
+G 常常 / 有时候 | How often: 常常 often, 有时候 sometimes. Put them before the verb.
+G 好 + verb | 好吃 tasty, 好看 good to look at, 好听 nice to hear.
+@K1-12 At School
+S HSK Level 1 · School life
+L There are twenty students in our class.
+L Today we study Chinese characters and the text.
+L The teacher reads the text and we listen. The teacher asks, we answer.
+L Characters are hard, so I have to write carefully.
+L There's a test tomorrow. Got it? — Got it!
+W 班=class (group of students)
+W 汉字=Chinese character
+W 课文=text (of a lesson)
+W 读=to read (aloud)
+W 听=to listen
+W 问=to ask
+W 回答=to answer
+W 难=difficult
+W 认真=careful, serious
+W 写=to write
+W 考试=exam; to take a test
+W 你们=you (plural)
+W 明白=to understand
+G 要 + verb (have to) | 我要认真写. I have to write carefully.
+G …了吗？ | Checking: 明白了吗？ Got it? Answer: 明白了.
+G Paired sentences | 老师问，我们回答. Two short clauses side by side make a neat rhythm.
+@K1-13 Making a Phone Call
+S HSK Level 1 · On the phone
+L Excuse me, is Teacher Wang there?
+L He's not in. What do you need him for?
+L I can't come to class tomorrow.
+L Got it. He's back this afternoon; I'll tell him right away.
+L Thank you! I'll call him again this evening.
+W 请问=excuse me, may I ask
+W 找=to look for
+W 事=matter, thing
+W 能=can, be able to
+W 知道=to know
+W 回来=to come back
+W 马上=right away
+W 告诉=to tell
+W 再=again
+W 给=to, for; to give
+W 打电话=to make a phone call
+G 能 (can) | Whether circumstances allow: 我明天不能去. I can't go tomorrow.
+G 给 + person + 打电话 | "to phone someone": 我给他打电话. I'll phone him.
+G 再 (again) | Once more in the future: 我再给他打电话. I'll call him again.
+@K1-14 I'm Sick
+S HSK Level 1 · Health
+L I'm sick today and can't go to school.
+L Mom and I go to the hospital to see a doctor.
+L The doctor said, "Drink lots of water and get plenty of rest."
+L "Wash your hands before meals, and don't get too tired."
+L I feel much better; I don't need to go to the hospital tomorrow.
+W 生病=to get sick
+W 上学=to go to school
+W 看病=to see a doctor
+W 说=to say, speak
+W 前=before, front
+W 洗=to wash
+W 手=hand
+W 别=don't
+W 觉得=to feel, think
+W 不用=no need to
+G 别 + verb | "Don't …": 别太累了. Don't overdo it.
+G 好多了 | adjective + 多了 = "much more …". 好多了 much better.
+G 不用 (no need) | The opposite of 要 (have to): 明天不用去医院.
+@K1-15 My New Classmate
+S HSK Level 1 · Describing people
+L Let me introduce my new classmate.
+L Her name is Li Yue, and she's Chinese.
+L She's tall and loves to laugh.
+L She has an older sister and a younger brother.
+L Like me, she loves singing. I'm so glad to know her!
+W 来=to come; (let me)
+W 介绍=to introduce
+W 新=new
+W 高=tall, high
+W 笑=to laugh, smile
+W 姐姐=older sister
+W 弟弟=younger brother
+W 一样=the same
+W 认识=to know (a person)
+W 高兴=happy, glad
+G 我来 + verb | "Let me …": 我来介绍. Let me introduce.
+G A 和 B 一样 | "A is the same as B": 她和我一样喜欢唱歌. She loves singing just like me.
+G 认识你很高兴 | What you say on meeting someone: "Nice to meet you."
+U 第四单元 · Unit 4: Home and Weekends
+@K1-16 My Room
+S HSK Level 1 · Home
+L Our house isn't big; it has three rooms.
+L My room is upstairs, and Mom and Dad's room is downstairs.
+L My room is small, and very clean.
+L I keep my books on the desk; the bathroom is next to the door.
+L Before bed I close the door and turn off the TV.
+W 房子=house
+W 房间=room
+W 楼上=upstairs
+W 楼下=downstairs
+W 小=small
+W 干净=clean
+W 放=to put
+W 洗手间=restroom, bathroom
+W 门=door
+W 关=to close, turn off
+G 放在 + place | "put … at": 书放在桌子上. The books are kept on the desk.
+G verb + 前 | "before …": 睡觉前 before bed, 吃饭前 before meals.
+G 关 | 关门 close the door, 关电视 turn off the TV. The opposite is 开.
+@K1-17 See You on Sunday!
+S HSK Level 1 · Making plans and getting around
+L Shall we go to the cinema on Sunday?
+L Sure! What time shall we meet?
+L Two in the afternoon, at the cinema entrance.
+L Is the cinema far? — Very far. Let's take the bus.
+L I'll wait for you at the bus stop. After the film, let's go shopping at the mall.
+W 电影院=cinema
+W 见面=to meet
+W 门口=entrance, doorway
+W 见=to see, meet
+W 远=far
+W 坐=to sit; to take (transport)
+W 车=vehicle, car, bus
+W 车站=bus stop, station
+W 等=to wait
+W 商场=shopping mall
+G …，好吗？ | Make a suggestion and ask for agreement: 我们去看电影，好吗？ Shall we see a film?
+G 坐 + transport + 去 | "go by …": 坐车去 go by bus or car.
+G verb + 了, … | "after doing …": 看了电影，我们去商场. After the film we'll go to the mall.
+@K1-18 It's My Birthday
+S HSK Level 1 · Birthdays
+L Today is my birthday. I'm ten now.
+L My friends come to my house and sing for me.
+L Dad gives me a new school bag, and Mom gives me some flowers.
+L I open the bag, and there's a book inside!
+L This is my happiest day!
+W 们=(plural for people)
+W 送=to give (as a gift)
+W 一些=some
+W 花=flower
+W 打开=to open
+W 本=(measure word for books)
+W 最=most
+W 天=day; sky
+G 送 + person + thing | "give someone something": 爸爸送我一个书包. Dad gives me a school bag.
+G number + 岁了 | A new age: 我十岁了. I'm ten now.
+G 最 (most) | 最高兴 happiest, 最好吃 tastiest.
+@K1-19 Mom and Dad's Jobs
+S HSK Level 1 · Jobs
+L My dad is a worker. He starts work at six in the morning.
+L He drives to work.
+L My mom is a doctor. She has a meeting this afternoon.
+L They finish work at seven and come home.
+L I get home first and make dinner for them.
+W 工人=worker
+W 上班=to go to work
+W 开车=to drive
+W 开会=to have a meeting
+W 他们=they
+W 下班=to finish work
+W 回家=to go home
+W 先=first
+W 做=to do, make
+W 晚饭=dinner
+G means + 去 + purpose | 开车去上班 drive to work: how + 去 + what for.
+G 先 (first) | 我先回家. I go home first.
+G 给 + person + verb | "do something for someone": 给他们做晚饭 make dinner for them.
+@K1-20 My Day
+S HSK Level 1 · Review
+L I get up at seven and eat breakfast.
+L In the morning I have class, and at noon I eat lunch with classmates.
+L Class ends at four; I go home and write characters.
+L In the evening I go online on my phone and study Chinese.
+L Finally I go to bed at ten. That's my day!
+W 早饭=breakfast
+W 午饭=lunch
+W 用=to use
+W 手机=mobile phone
+W 上网=to go online
+W 最后=finally, last
+W 就=just, exactly
+G Telling your day | Describe your day in order: 早上 → 上午 → 中午 → 下午 → 晚上.
+G 用 + thing + verb | "do with …": 用手机上网 go online on a phone.
+G 就是 | "is exactly": 这就是我的一天. That's my day.
