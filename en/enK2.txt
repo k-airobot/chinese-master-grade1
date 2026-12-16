@@ -1,0 +1,356 @@
+# HSK Level 2 (new HSK 3.0 standard)
+U 第一单元 · Unit 1: School and Daily Life
+@K2-1 A New Term Begins
+S HSK Level 2 · A new term
+L Long time no see! School has already started.
+L Welcome, everyone, to Class 3, Year 2!
+L Let me introduce myself first: my surname is Wang, and I'm from Beijing.
+L This term I'm your class monitor.
+L Our classroom is big, and pretty nice too.
+W 好久=a long time
+W 已经=already
+W 开学=school starts
+W 欢迎=to welcome
+W 大家=everyone
+W 年级=grade, year
+W 自己=oneself
+W 姓=to be surnamed
+W 来自=to come from
+W 学期=term, semester
+W 班长=class monitor
+W 教室=classroom
+W 不错=pretty good
+G 已经…了 | "already …": 我们已经开学了. It stresses something has already happened.
+G 好久不见 | "Long time no see." A greeting for someone you haven't seen for a while.
+G 姓 and 叫 | 姓 takes only the surname: 我姓王. 叫 takes the full name: 我叫王明.
+@K2-2 The Four Seasons
+S HSK Level 2 · Weather and seasons
+L Spring in Beijing is neither cold nor hot; it's very pleasant.
+L Summer is hot; it's often 35 degrees.
+L Autumn has lots of sunny days, and the weather is cool.
+L In winter it often snows; sometimes it's minus ten.
+L Will tomorrow be overcast or cloudy?
+W 春天=spring
+W 舒服=comfortable, pleasant
+W 夏天=summer
+W 气温=temperature
+W 度=degree
+W 秋天=autumn
+W 晴天=sunny day
+W 凉快=cool
+W 冬天=winter
+W 下雪=to snow
+W 零下=below zero
+W 阴天=overcast day
+W 多云=cloudy
+G Temperatures | number + 度: 三十五度 35 degrees. Below zero is 零下: 零下十度.
+G 有 + amount | 气温有三十五度 it gets to 35 degrees. Here 有 means "reaches".
+G Season names | 春天 spring, 夏天 summer, 秋天 autumn, 冬天 winter.
+@K2-3 Excuse Me, How Do I Get There?
+S HSK Level 2 · Asking the way
+L Excuse me, is the park far from here?
+L Not far, it's close. Go straight ahead, then turn left.
+L The park is right opposite the bank.
+L And the railway station? — The subway is easiest.
+L The subway station is two kilometres away; you could also take the bus.
+W 离=from (distance)
+W 近=near
+W 往=towards
+W 一直=straight, all along
+W 然后=then, afterwards
+W 公园=park
+W 银行=bank
+W 对面=opposite
+W 地铁=subway
+W 方便=convenient
+W 地铁站=subway station
+W 公里=kilometre
+W 可以=can, may
+W 公共汽车=bus
+G A 离 B 远/近 | "A is far from / close to B": 公园离这儿很近.
+G 往 + direction + 走 | 往前走 go forward, 往左走 go left.
+G 先…然后… | "first …, then …": 一直走，然后往左走.
+@K2-4 At the Restaurant
+S HSK Level 2 · Eating out
+L It's my treat today. What would you like?
+L Here's the menu. This restaurant is famous for its dumplings and fish.
+L We'd like a bowl of dumplings, a fish and two bowls of rice.
+L How does this dish taste? — Delicious. I'm full!
+L That's 120 yuan in total. Not expensive at all.
+W 请客=to treat (pay for others)
+W 菜单=menu
+W 饭馆=restaurant
+W 饺子=dumpling
+W 鱼=fish
+W 碗=bowl
+W 条=(measure word for long things)
+W 味道=taste
+W 怎么样=how is it
+W 饱=full (after eating)
+W 一共=in total
+W 百=hundred
+W 便宜=cheap
+G 怎么样？ | "How is it?": 味道怎么样？ How does it taste?
+G verb + 饱 | 吃饱了 have eaten one's fill. A result added after the verb.
+G Measure words 碗, 条 | 一碗饺子 a bowl of dumplings, 一条鱼 a fish.
+@K2-5 How About These Shoes?
+S HSK Level 2 · Shopping
+L At the weekend my sister and I go shopping at the supermarket.
+L My sister wants to buy a red piece of clothing.
+L This one is too small. Can I change it for a bigger one?
+L This white one is pretty, and the size is right.
+L They sell shoes over there; the black shoes look nice too.
+W 周末=weekend
+W 超市=supermarket
+W 件=(measure word for clothes)
+W 红色=red
+W 换=to change, exchange
+W 白色=white
+W 漂亮=pretty
+W 大小=size
+W 合适=suitable, fitting
+W 那边=over there
+W 卖=to sell
+W 鞋=shoe
+W 黑色=black
+G adjective + 的 | 红色的 a red one, 大的 a big one. 的 turns it into "the … one".
+G 买 and 卖 | 买 mǎi to buy (3rd tone), 卖 mài to sell (4th tone). The tone changes the meaning.
+G 可以…吗？ | Asking permission: 可以换一件吗？ Can I exchange it?
+U 第二单元 · Unit 2: Health and Free Time
+@K2-6 I Have a Headache
+S HSK Level 2 · Body and health
+L I don't feel well today. My head hurts, and my eyes hurt too.
+L The doctor examined me and said there's no big problem.
+L You should take medicine and rest a lot.
+L I feel much better. From now on I'll exercise more; that's how to stay healthy.
+L It's getting cold, so be careful; don't let your feet and legs get too cold.
+W 头=head
+W 疼=to hurt
+W 眼睛=eye
+W 检查=to examine
+W 问题=problem, question
+W 应该=should
+W 药=medicine
+W 感觉=to feel
+W 以后=after, from now on
+W 运动=to exercise; sport
+W 才=only then
+W 健康=healthy
+W 小心=to be careful
+W 让=to let, make
+W 脚=foot
+W 腿=leg
+G 应该 + verb | "should": 你应该吃药. You should take medicine.
+G 让 + someone + verb | "let / make someone …": 别让脚太冷. Don't let your feet get too cold.
+G 才 | Only under that condition: 多运动，身体才会健康. Exercise more, and only then will you be healthy.
+@K2-7 Where Shall We Go This Weekend?
+S HSK Level 2 · Weekend plans
+L What are you planning to do this weekend?
+L I'm planning to go hiking, or to the zoo to see the animals.
+L I hear there are lots of cute animals at the zoo.
+L We can go and look around together, and take photos too.
+L Great! It might rain tomorrow, so we must bring an extra layer.
+W 打算=to plan
+W 爬山=to climb a mountain, hike
+W 或者=or
+W 动物园=zoo
+W 动物=animal
+W 听说=to hear (that)
+W 可爱=cute
+W 参观=to visit, look around
+W 照相=to take photos
+W 可能=maybe, possibly
+W 一定=definitely, must
+W 带=to bring, take
+G 打算 + verb | "plan to": 我打算去爬山. I plan to go hiking.
+G 或者 vs 还是 | In statements "or" is 或者; in questions "or" is 还是.
+G 听说 | "I hear that …": 听说动物园里有熊猫.
+@K2-8 Setting Off on a Trip
+S HSK Level 2 · Transport
+L I often ride my bike to school; it's convenient and safe.
+L Tomorrow we go on a trip; we'll take a taxi to the airport.
+L The driver said, "You can't stop ahead; the car park is on the left."
+L Don't forget your passport! The plane is about to take off.
+L When we get to the seaside, we'll take a boat too.
+W 骑=to ride
+W 自行车=bicycle
+W 又=again; both … and
+W 安全=safe
+W 出门=to go out, set off
+W 旅游=to travel
+W 出租车=taxi
+W 司机=driver
+W 停车=to park, stop
+W 停车场=car park
+W 护照=passport
+W 快要=about to
+W 起飞=to take off
+W 海边=seaside
+W 船=boat
+G 又…又… | "both … and …": 又方便又安全 convenient and safe.
+G 快要…了 | "about to …": 飞机快要起飞了. The plane is about to take off.
+G 骑 vs 坐 | Bikes and horses: 骑. Cars, boats and planes: 坐.
+@K2-9 Learning Chinese
+S HSK Level 2 · How to study
+L I've been learning Chinese for a year now, and I speak more and more fluently.
+L I often review new words and practise saying sentences.
+L If I don't understand a word, I look it up in the dictionary.
+L The teacher said my Mandarin is very clear, and I was happy.
+L As long as we work hard, our level will definitely improve.
+W 中文=Chinese (language)
+W 得=(links a verb to how it's done)
+W 越来越=more and more
+W 流利=fluent
+W 复习=to review
+W 生词=new word
+W 练习=to practise
+W 句子=sentence
+W 懂=to understand
+W 查=to look up, check
+W 词典=dictionary
+W 普通话=Mandarin, standard Chinese
+W 清楚=clear
+W 只要=as long as
+W 努力=to work hard
+W 水平=level, standard
+W 提高=to improve
+G verb + 得 + comment | How something is done: 说得很流利 speaks fluently.
+G 越来越 + adjective | "more and more …": 越来越流利 more and more fluent.
+G 只要… (as long as) | 只要努力，水平一定会提高. As long as you work hard, you'll improve.
+@K2-10 What I Love Doing
+S HSK Level 2 · Free time
+L I really love music; I often do homework while listening to music.
+L My brother likes sports; he plays basketball very well.
+L On Saturdays he often goes to the sports hall to play tennis.
+L My sister loves reading novels; the stories in them are all interesting.
+L In the evenings Dad often watches the TV news and sports programmes.
+W 特别=especially, really
+W 音乐=music
+W 经常=often
+W 一边=while (doing)
+W 作业=homework
+W 体育=sports, PE
+W 篮球=basketball
+W 体育馆=sports hall
+W 网球=tennis
+W 小说=novel
+W 故事=story
+W 有意思=interesting
+W 新闻=news
+W 节目=programme, show
+G 一边…一边… | "… while …": 一边听音乐一边做作业 do homework while listening to music.
+G verb + object + verb + 得 | With an object, repeat the verb: 打篮球打得很好 plays basketball well.
+G 有意思 | "interesting": 故事很有意思. The opposite is 没有意思.
+U 第三单元 · Unit 3: People and Dreams
+@K2-11 Happy Birthday!
+S HSK Level 2 · Birthdays and gifts
+L Next Friday is Li Yue's birthday; let's throw her a party.
+L Everyone came, and she was really happy.
+L I gave her a cute little cat; that's my present.
+L She got lots of presents and said, "Thank you, everyone!"
+L We sang together: "Happy birthday!"
+W 下周=next week
+W 晚会=party, evening gathering
+W 参加=to take part, attend
+W 开心=happy
+W 送给=to give to
+W 猫=cat
+W 礼物=present, gift
+W 收到=to receive
+W 感谢=to thank
+W 快乐=happy
+G 送给 + person + thing | "give someone something": 我送给她一个礼物.
+G Birthday wishes | 生日快乐！ "Happy birthday!" 快乐 means "happy".
+G 收到 | "receive": 收到了很多礼物 received lots of presents.
+@K2-12 Hello, Where Are You?
+S HSK Level 2 · Phones
+L Hello? I called you just now; why didn't you answer?
+L Sorry, I was in class and my phone was off.
+L What did you say? I can't hear clearly; there's no signal here.
+L Speak up a bit! — OK, I'll send you a text in a moment.
+L When I get your text, I'll call you right back.
+W 喂=hello (on the phone)
+W 刚才=just now
+W 怎么=why, how
+W 接=to answer, pick up
+W 对不起=sorry
+W 关机=to switch off (a phone)
+W 信号=signal
+W 大声=loudly
+W 一点儿=a little
+W 一会儿=a moment
+W 发=to send
+W 短信=text message
+W 回=to return, reply
+G 怎么 (why) | "How come …?": 你怎么不接？ Shows surprise or complaint.
+G 听不清楚 | verb + 不 + result = "can't …": 听不清楚 can't hear clearly.
+G adjective + 一点儿 | "a bit more …": 大声一点儿 a bit louder.
+@K2-13 My Home in the South
+S HSK Level 2 · Places and life
+L My home is in southern China, close to the sea.
+L Not many people live there; the air is good and it's quiet.
+L There's a river and a lake; in summer lots of people go to the lakeside.
+L Northerners like eating dumplings at Spring Festival; southerners have different customs.
+L I really love life there.
+W 南方=the south
+W 大海=sea
+W 人口=population
+W 空气=air
+W 安静=quiet
+W 河=river
+W 湖=lake
+W 北方=the north
+W 过=to spend, celebrate
+W 春节=Spring Festival
+W 不同=different
+W 习惯=habit, custom
+W 生活=life
+G place + 有 + number + noun | "There is/are …": 有一条河和一个湖 there's a river and a lake.
+G 过 + festival | 过春节 celebrate Spring Festival, 过生日 celebrate a birthday.
+G 不同的 | "different": 不同的习惯 different customs.
+@K2-14 My Dream Job
+S HSK Level 2 · Work and dreams
+L My dad works at a company; he's a manager.
+L His office is on the 10th floor, and his colleagues are all friendly.
+L My sister is at university and works part-time in a restaurant at weekends.
+L My dream is to become a writer and write lots of good stories.
+L I believe people with dreams will surely get their chance.
+W 公司=company
+W 经理=manager
+W 办公室=office
+W 层=floor, storey
+W 同事=colleague
+W 友好=friendly
+W 打工=to work part-time
+W 理想=ideal, dream
+W 成为=to become
+W 作家=writer
+W 认为=to believe, think
+W 机会=chance, opportunity
+G 在 + place + 工作/打工 | 在公司工作 work at a company, 在饭馆打工 work part-time at a restaurant.
+G 成为 | "to become": 成为一个作家 become a writer.
+G 我认为… | Giving an opinion: 我认为… "I believe …".
+@K2-15 A Letter to a Friend
+S HSK Level 2 · Review
+L Hi Xiao Ming! I haven't written to you for ages. How have you been lately?
+L Yesterday I saw photos from when we were little and remembered our old life.
+L After you left, I felt very sad.
+L I believe we'll always be good friends.
+L Don't worry, I'll write to you often. Have a safe journey!
+W 信=letter
+W 最近=recently, lately
+W 看到=to see
+W 小时候=in childhood
+W 照片=photo
+W 想起=to recall
+W 以前=before, in the past
+W 离开=to leave
+W 心里=in one's heart
+W 难过=sad
+W 相信=to believe
+W 永远=forever
+W 放心=to rest assured
+W 一路平安=have a safe journey
+G 好久没…了 | "haven't … for ages": 好久没给你写信了.
+G verb + 以后 | "after …": 你离开以后 after you left.
+G Closing a letter | 一路平安！ Have a safe journey! End a letter with a good wish.
