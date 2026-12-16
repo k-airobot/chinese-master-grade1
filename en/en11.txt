@@ -1,0 +1,928 @@
+# Stage 3 · High school grade 2, book 1
+U 先秦哲思 · Pre-Qin Wisdom
+@H3-1 The Analects (selections)
+S Original text from the Analects
+L The Master said, "Governing by virtue is like the Pole Star: it stays in its place while all the stars turn around it."
+L The Master said, "To know what you know and to know what you don't know: that is knowledge."
+L The Master said, "The gentleman seeks harmony, not sameness; the petty man seeks sameness, not harmony."
+L Zigong asked, "Is there one word that one can practise all one's life?" The Master said, "Perhaps it is reciprocity! Do not do to others what you would not want done to yourself."
+W 为政以德=to govern by virtue
+W 譬如=just like
+W 北辰=the Pole Star
+W 众星共之=all the stars turn around it (共 = 拱)
+W 是知也=that is knowledge (知 read zhì)
+W 和而不同=harmony without sameness
+W 子贡=Zigong (a disciple of Confucius)
+W 终身=all one's life
+W 其恕乎=perhaps it is reciprocity
+W 己所不欲=what one does not want for oneself
+W 勿施于人=do not do to others
+G 和而不同 | A gentleman can get along with those who think differently; blindly conforming is for petty men.
+G 己所不欲，勿施于人 | The Golden Rule: before acting toward others, ask "Would I want this done to me?"
+@H3-2 The Way of Great Learning
+S Original text from the Great Learning, Book of Rites
+L The way of great learning lies in making bright virtue shine, in renewing the people, and in resting in the highest good.
+L Knowing where to rest, one becomes settled; settled, one can be still; still, one can be at peace; at peace, one can reflect; reflecting, one can attain.
+L Things have roots and branches; affairs have ends and beginnings. Knowing what comes first and what comes last brings one near the Way.
+L The ancients who wished to make bright virtue shine throughout the world first governed their states; wishing to govern their states, they first set their families in order; wishing to set their families in order, they first cultivated themselves.
+W 大学之道=the way of great learning
+W 明明德=to make bright virtue shine
+W 亲民=to renew the people
+W 止于至善=to rest in the highest good
+W 知止=to know where to rest
+W 本末=roots and branches
+W 终始=ends and beginnings
+W 近道=near the Way
+W 齐其家=to set one's family in order
+W 修其身=to cultivate oneself
+G 修身齐家治国平天下 | Cultivate yourself, order your family, govern the state, bring peace to the world. It all starts with you.
+G 而后 | "only after … then". 知止而后有定, 定而后能静.
+@H3-3 Everyone Has a Heart That Cannot Bear Others' Suffering (excerpt)
+S Original text from the Mencius
+L Everyone has a heart that cannot bear others' suffering. The former kings had such a heart, and so they had a government that could not bear others' suffering.
+L Now if anyone suddenly sees a child about to fall into a well, they will feel alarm and compassion.
+L The heart of compassion is the seed of benevolence; the heart of shame is the seed of righteousness; the heart of deference is the seed of propriety; the heart of right and wrong is the seed of wisdom.
+L People have these four seeds just as they have four limbs.
+W 不忍人之心=a heart that cannot bear others' suffering
+W 先王=the former kings
+W 乍见=to suddenly see
+W 孺子=child
+W 怵惕=alarm
+W 恻隐=compassion
+W 仁之端=the seed of benevolence
+W 羞恶=shame and dislike of wrong
+W 辞让=deference
+W 是非=right and wrong
+W 四端=the four seeds
+W 四体=the four limbs
+G 四端 | The seeds of benevolence, righteousness, propriety and wisdom are in everyone: Mencius's view that human nature is good.
+G 犹 | "just like". 犹其有四体也.
+@H3-4 The Laozi (selections)
+S Original text from the Laozi
+L The highest good is like water. Water benefits all things without contending, and dwells in the low places people dislike; so it is close to the Way.
+L A tree you can barely embrace grows from a tiny shoot; a nine-storey terrace rises from a heap of earth; a journey of a thousand li begins beneath your feet.
+L Knowing others is wisdom; knowing yourself is enlightenment. Conquering others is strength; conquering yourself is true power.
+L Those who stand on tiptoe cannot stand long; those who take huge strides cannot walk far.
+W 上善若水=the highest good is like water
+W 不争=not to contend
+W 所恶=what is disliked (恶 read wù)
+W 几于道=close to the Way (几 read jī)
+W 合抱之木=a tree one can barely embrace
+W 毫末=a tiny tip
+W 累土=a heap of earth (累 read lěi)
+W 足下=beneath one's feet
+W 自知者明=knowing oneself is enlightenment
+W 自胜者强=conquering oneself is true power
+W 企者=one who stands on tiptoe
+W 跨者=one who takes huge strides
+G 千里之行，始于足下 | A journey of a thousand li begins with a single step. Big things start small.
+G 自胜者强 | The hardest opponent is yourself; the one who conquers himself is truly strong.
+@H3-5 Free and Easy Wandering (excerpt)
+S Original text from the Zhuangzi
+L If water is not deep enough, it lacks the strength to carry a big boat. Pour a cup of water into a hollow in the floor, and a mustard seed will be a boat; put the cup there and it sticks, because the water is shallow and the boat too big.
+L The cicada and the little dove laughed: "We fly up with all our might, reach the elm or sandalwood and stop, sometimes we don't even make it and drop to the ground. Why go up ninety thousand li to head south?"
+L Small knowledge cannot match great knowledge; a short life cannot match a long one.
+L So it is said: the perfect man has no self, the spiritual man has no merit, the sage has no name.
+W 且夫=moreover
+W 坳堂=a hollow in the floor
+W 芥子=mustard seed
+W 置杯=to put down a cup
+W 蜩=cicada (read tiáo)
+W 学鸠=little dove
+W 抢榆枋=to reach the elm and sandalwood (抢 read qiāng)
+W 控于地=to drop to the ground
+W 奚以=why
+W 小知=small knowledge (知 read zhì)
+W 至人无己=the perfect man has no self
+W 圣人无名=the sage has no name
+G 小知不及大知 | Little birds can't understand the Peng's ambition. Don't measure great aims with a narrow view.
+G 奚以…为 | A rhetorical "why bother to …?" 奚以之九万里而南为?
+@H3-6 Universal Love (excerpt)
+S Original text from the Mozi
+L The sage, whose task is to govern the world, must know where disorder comes from in order to govern it; if he doesn't know where disorder comes from, he cannot govern.
+L We should examine where disorder comes from. It comes from people not loving one another.
+L If everyone in the world loved one another universally, states would not attack states, families would not disrupt families, there would be no thieves, and rulers and ministers, fathers and sons would all be filial and kind. Then the world would be well governed.
+L So when the world loves universally there is order; when people hate one another there is chaos.
+W 兼爱=universal love
+W 所自起=where it comes from
+W 焉能=only then can
+W 当察=should examine
+W 兼相爱=to love one another universally
+W 相攻=to attack each other
+W 盗贼=thieves
+W 孝慈=filial and kind
+W 若此=if so
+W 交相恶=to hate one another (恶 read wù)
+G 兼爱 | Love everyone equally, not just your family: the core of Mozi's thought.
+G 若使…则… | "if …, then …". 若使天下兼相爱…则天下治.
+U 唐诗名篇 · Famous Tang Poems
+@H3-7 The Prime Minister of Shu
+L Where can the Prime Minister's shrine be found? Outside the City of Brocade, where cypresses grow thick.
+L Green grass on the steps shows spring's colour for itself; orioles behind the leaves sing sweetly in vain.
+L Three visits, repeated counsel on the empire's plans; serving two reigns, founding and aiding, an old minister's heart.
+L He led the army out but died before victory, forever making heroes wet their collars with tears.
+W 蜀相=the Prime Minister of Shu (Zhuge Liang)
+W 丞相=prime minister
+W 祠堂=shrine
+W 锦官城=City of Brocade (Chengdu)
+W 柏森森=thick cypresses
+W 映阶=reflected on the steps
+W 黄鹂=oriole
+W 三顾=three visits
+W 频烦=to trouble repeatedly
+W 开济=to found and aid (a state)
+W 出师未捷=to lead the army out without victory yet
+W 泪满襟=tears soaking one's collar
+G Zhuge Liang | The strategist Liu Bei visited three times to recruit. He died on a northern campaign and became a symbol of loyalty.
+G 自…空… | "for itself … in vain …": spring and birdsong with no one to appreciate them.
+@H3-8 A Guest Arrives
+L South and north of my cottage, spring water everywhere; I see only flocks of gulls come day after day.
+L The flower path has never been swept for a guest; my rough gate opens today for the first time, for you.
+L The market is far, so the dishes are plain; my family is poor, so the wine is only old home brew.
+L If you'll drink with the old man next door, I'll call him over the fence to finish the cups.
+W 客至=a guest arrives
+W 群鸥=flocks of gulls
+W 花径=flower path
+W 缘客扫=to sweep for a guest
+W 蓬门=rough gate
+W 为君开=to open for you
+W 盘飧=dishes
+W 兼味=a variety of dishes
+W 樽酒=wine in the jar
+W 旧醅=old unfiltered wine
+W 邻翁=old man next door
+W 隔篱=over the fence
+G 不曾…今始… | "never before … today for the first time": the joy of welcoming a guest.
+G 肯与… | "if you're willing to … with …". A simple country party full of warmth.
+@H3-9 The Ornate Zither
+L The ornate zither, for no reason, has fifty strings; each string, each bridge, recalls the years of youth.
+L Zhuangzi in his dawn dream was lost in a butterfly; King Wang entrusted his spring heart to the cuckoo.
+L On the blue sea under a bright moon, pearls have tears; at Lantian in the warm sun, jade gives off smoke.
+L This feeling need not wait to become a memory; even then it was already lost in a haze.
+W 锦瑟=ornate zither
+W 无端=for no reason
+W 五十弦=fifty strings
+W 一弦一柱=each string, each bridge
+W 华年=the years of youth
+W 庄生=Zhuangzi
+W 晓梦=dawn dream
+W 望帝=King Wang (of ancient Shu)
+W 杜鹃=cuckoo
+W 沧海=the blue sea
+W 追忆=memory, recollection
+W 惘然=lost, dazed
+G Allusions | Zhuangzi's butterfly dream and King Wang's cuckoo: borrowing old stories to express feelings.
+G A misty style | Beauty with no single fixed meaning; Li Shangyin's poems have been read in many ways.
+@H3-10 Spring River, Flowers, Moonlit Night (excerpt)
+L The spring river's tide flows level with the sea; over the sea the bright moon rises with the tide.
+L Shimmering, it follows the waves ten thousand li; what spring river lacks the bright moon!
+L Who by the river first saw the moon? In what year did the river moon first shine on people?
+L Human lives go on, generation after generation; the river moon looks the same year after year.
+W 潮水=tide
+W 连海平=level with the sea
+W 共潮生=to rise with the tide
+W 滟滟=shimmering
+W 随波=following the waves
+W 江畔=riverbank
+W 初见月=to first see the moon
+W 初照人=to first shine on people
+W 代代=generation after generation
+W 无穷已=without end
+W 相似=alike
+G One poem above all | Critics say this single poem towers over all Tang poetry.
+G 何…何… | "who …? when …?" Questions about the universe and human life.
+@H3-11 Farewell to Uncle Yun at Xie Tiao's Tower in Xuanzhou (excerpt)
+L What has left me is yesterday, which cannot be kept; what troubles my heart is today, full of cares.
+L A long wind of ten thousand li sees off the autumn geese; facing this, we may drink deep in the high tower.
+L Draw a sword to cut the water and it flows on; raise a cup to drown sorrow and sorrow grows.
+L Life in this world does not go as I wish; tomorrow morning I'll let down my hair and drift in a little boat.
+W 谢朓楼=Xie Tiao's Tower
+W 饯别=to give a farewell feast
+W 烦忧=cares, worries
+W 秋雁=autumn geese
+W 酣高楼=to drink deep in a high tower
+W 抽刀断水=to draw a sword to cut water
+W 举杯消愁=to raise a cup to drown sorrow
+W 不称意=not as one wishes (称 read chèn)
+W 明朝=tomorrow morning (朝 read zhāo)
+W 散发=to let down one's hair (read sàn fà)
+W 扁舟=little boat (扁 read piān)
+G 抽刀断水水更流 | The more you try to cut it, the more it flows: a famous image for the depth of sorrow.
+G 之 | In 昨日之日, 之 means "of": the day that is yesterday, the day that is today.
+U 宋词名篇 · Famous Song Ci Poems
+@H3-12 Bells in the Rain
+L Autumn cicadas cry mournfully; facing the pavilion at dusk, the sudden rain has just stopped. Drinking in a tent outside the city, we have no heart for it; just as we linger, the magnolia boat urges us to leave.
+L Holding hands, looking into tearful eyes, we're choked and silent. I think of going on and on, a thousand li of misty waves, the evening haze heavy, the southern sky vast.
+L Since ancient times lovers have grieved at parting, and how much worse in this cold, clear autumn! Where will I be when I sober up tonight? A willow bank, the dawn wind, a waning moon.
+L Once gone, for years to come, fine days and lovely scenes will be wasted. Even if I had a thousand tender feelings, whom could I tell?
+W 寒蝉=autumn cicada
+W 凄切=mournful
+W 长亭=farewell pavilion
+W 骤雨=sudden rain
+W 帐饮=to drink in a tent
+W 兰舟=magnolia boat
+W 凝噎=choked with tears
+W 暮霭=evening haze
+W 那堪=how can one bear (那 read nǎ)
+W 今宵=tonight
+W 晓风残月=dawn wind and waning moon
+W 良辰好景=fine days and lovely scenes
+G The delicate style | A strand of Song ci singing tender, wistful feelings. Liu Yong is its leading poet.
+G 更那堪 | "and how much harder to bear". Used when sorrows pile up.
+@H3-13 Immortal at the Magpie Bridge
+L Fine clouds weave their skill, shooting stars carry sorrow, they secretly cross the far Milky Way.
+L One meeting in golden wind and jade dew surpasses countless meetings in the human world.
+L Tender feeling like water, the meeting like a dream: how can they bear to look back at the road home over the magpie bridge?
+L If two hearts stay true for a long, long time, why must they be together morning and night?
+W 鹊桥=magpie bridge
+W 纤云=fine clouds
+W 弄巧=to show skill
+W 银汉=the Milky Way
+W 迢迢=far away
+W 暗度=to cross secretly
+W 金风玉露=golden wind and jade dew (autumn)
+W 胜却=to surpass
+W 柔情似水=tender feeling like water
+W 佳期=the date of meeting
+W 忍顾=to bear to look back
+W 朝朝暮暮=morning and night (朝 read zhāo)
+G Qixi | The day the Cowherd and Weaver Girl meet once a year. A song of how precious a brief meeting is.
+G 若是…又岂… | "if …, why must …?" Love isn't measured by time spent together.
+@H3-14 Green Jade Cup · Lantern Festival Night
+L The east wind at night makes a thousand trees blossom with lanterns, and blows them down, stars falling like rain. Fine horses and carved carriages fill the road with fragrance.
+L Phoenix flutes sound, the jade-pot moon turns, all night fish and dragon lanterns dance.
+L Women in moth ornaments, snow-willow sprays and golden threads pass laughing, leaving a faint fragrance.
+L In the crowd I searched for her a thousand times; suddenly I turned my head, and there she was, where the lantern light was dim.
+W 元夕=Lantern Festival night
+W 花千树=a thousand flowering trees
+W 宝马雕车=fine horses and carved carriages
+W 凤箫=phoenix flute
+W 玉壶=jade pot (the moon)
+W 鱼龙舞=dancing fish and dragon lanterns
+W 蛾儿=moth-shaped hair ornament
+W 盈盈=smiling, graceful
+W 暗香=faint fragrance
+W 千百度=a thousand times
+W 蓦然回首=to suddenly turn one's head
+W 灯火阑珊=lantern light dim
+G 蓦然回首 | What you searched for is unexpectedly close. Also quoted as the final stage of scholarship.
+G The bold style | Xin Qiji is a master of bold ci, but also left delicate works like this one.
+@H3-15 River Town · A Dream on the Night of the 20th, First Month of Yimao
+L Ten years, living and dead, apart in endless mist; I don't try to think of you, yet I can't forget. Your lonely grave a thousand li away, nowhere to speak of my grief.
+L Even if we met, you wouldn't know me, my face covered in dust, my temples like frost.
+L Last night in a faint dream I suddenly went home: by the little window, you were combing your hair. We looked at each other in silence, only a thousand lines of tears.
+L I know the place that breaks my heart each year: a moonlit night, the hill of little pines.
+W 记梦=to record a dream
+W 茫茫=vast and misty
+W 思量=to think of
+W 孤坟=lonely grave
+W 凄凉=grief, desolation
+W 纵使=even if
+W 鬓如霜=temples like frost
+W 幽梦=faint dream
+W 还乡=to return home (还 read huán)
+W 梳妆=to comb and make up
+W 泪千行=a thousand lines of tears (行 read háng)
+W 肠断=heartbroken
+G A mourning poem | Su Shi wrote this ten years after losing his wife, longing for her.
+G 纵使…应… | "even if …, surely …". 纵使相逢应不识.
+@H3-16 Expressing Indignation
+L When young, how could I know the world was so hard? Gazing north at the Central Plains, my spirit was like a mountain.
+L Warships in night snow at Guazhou Ferry; armoured horses in autumn wind at Dasan Pass.
+L I vowed in vain to be the Great Wall of the frontier; in the mirror my fading temples are already grey.
+L The memorial on sending out the troops truly made his name; in a thousand years, who can match him?
+W 书愤=to express indignation
+W 早岁=youth
+W 那知=how could I know (那 read nǎ)
+W 世事=the ways of the world
+W 中原=the Central Plains
+W 楼船=warship
+W 铁马=armoured horses
+W 塞上=the frontier (塞 read sài)
+W 自许=to vow to oneself
+W 衰鬓=fading temples
+W 千载=a thousand years (载 read zǎi)
+W 伯仲=to be equal, to match
+G A patriotic poet | Lu You longed all his life to recover the lost northern lands.
+G 空自许 | "vowed in vain": indignation at a dream unfulfilled.
+U 小说人物 · Characters in Fiction
+@H3-17 The True Story of Ah Q
+S Lu Xun's story retold, with lines from the original
+L Ah Q was a poor man of Weizhuang village, with no home and no steady job, who lived by doing odd jobs for others.
+L He was often bullied, but every time he came off worse, he'd say, "I've been beaten by my son, that's all," and in his heart he felt he had won.
+L Lu Xun called this self-deceiving trick "the method of spiritual victory".
+L Ah Q's story makes us laugh and ache at once, and makes us reflect on the weaknesses in ourselves.
+W 阿Q=Ah Q
+W 未庄=Weizhuang village
+W 固定=steady, fixed
+W 打短工=to do odd jobs
+W 过日子=to get by
+W 吃亏=to come off worse
+W 总算=after all, at least
+W 胜利=victory
+W 自欺欺人=to deceive oneself and others
+W 精神胜利法=the method of spiritual victory
+W 心酸=heart-aching
+W 反思=to reflect on
+W 弱点=weakness
+G 精神胜利法 | Insisting you've won when you've lost. A weakness Lu Xun saw in his countrymen, and in everyone.
+G 总算 | "at least, after all". Said to console oneself.
+@H3-18 Border Town
+S Shen Congwen's novel, retold
+L In western Hunan there is a little river with a white pagoda on its bank, and below the pagoda live an old ferryman and his granddaughter Cuicui.
+L Cuicui grew up among green hills and clear water, innocent and lively, like a little fawn in the mountains.
+L At the Dragon Boat races she met Nuosong, son of the boat master, and secretly fell for him.
+L Later her grandfather died and Nuosong left home; Cuicui kept the ferry alone, waiting for him to come back.
+W 边城=border town
+W 湘西=western Hunan
+W 白塔=white pagoda
+W 船夫=ferryman
+W 孙女=granddaughter
+W 翠翠=Cuicui
+W 天真=innocent
+W 活泼=lively
+W 小鹿=fawn
+W 赛龙舟=to race dragon boats
+W 船总=boat master
+W 傩送=Nuosong
+W 悄悄=secretly, quietly
+W 渡船=ferry boat
+G A pastoral | A lyrical novel of simple life and love in the hills, far from city civilisation.
+G 守着…等着… | "keeping … and waiting for …": two actions going on together.
+@H3-19 Three Battles with the White Bone Demon
+S Journey to the West, retold
+L The monk Tang and his three disciples came to a high mountain where the White Bone Demon lived, who wanted to eat Tang's flesh.
+L The demon turned in turn into a village girl, an old woman and an old man, but each time Sun Wukong's fiery golden eyes saw through her.
+L But Tang thought Sun Wukong was beating good people for no reason, and angrily sent him away.
+L Only when Tang was captured by demons did he realise who truly had his good at heart.
+W 白骨精=White Bone Demon
+W 唐僧=the monk Tang (Tripitaka)
+W 师徒=master and disciples
+W 先后=one after another
+W 村姑=village girl
+W 老婆婆=old woman
+W 老公公=old man
+W 孙悟空=Sun Wukong (the Monkey King)
+W 火眼金睛=fiery golden eyes (that see through everything)
+W 识破=to see through
+W 以为=to (wrongly) think
+W 赶走=to drive away
+W 妖怪=demon
+W 真心=sincerely
+G 以为 | Often "thought (mistakenly)". 认为 is a judgement; 以为 is often a misunderstanding.
+G 先后 | "one after another". 先后变成村姑、老婆婆和老公公.
+U 中华文化 · Chinese Culture
+@H3-20 Chinese Medicine and Acupuncture
+L Chinese medicine is China's traditional medicine, with a history of thousands of years.
+L Its diagnosis stresses "looking, listening and smelling, asking, and feeling the pulse": observing the complexion, listening to the voice, asking about the illness and taking the pulse.
+L Acupuncture treats illness by inserting fine silver needles into acupoints on the body.
+L In 2010, acupuncture and moxibustion of Chinese medicine were added to the Representative List of the Intangible Cultural Heritage of Humanity.
+W 中医=Chinese medicine
+W 医学=medicine
+W 讲究=to stress, to pay attention to
+W 望闻问切=look, listen, ask, feel the pulse
+W 气色=complexion
+W 病情=condition of illness
+W 摸脉=to take the pulse
+W 针灸=acupuncture and moxibustion
+W 银针=silver needle
+W 穴位=acupoint
+W 治疗=to treat
+W 列入=to be added to
+W 非物质文化遗产=intangible cultural heritage
+G 讲究 | "to stress, to be particular about". 中医看病讲究望闻问切.
+G 被列入 | "to be added to (a list)". The passive 被.
+@H3-21 The Grand Canal
+L The Beijing-Hangzhou Grand Canal runs from Beijing in the north to Hangzhou in the south, over 1,700 kilometres long: the longest canal in the world.
+L Digging began in the Spring and Autumn period, and in the Sui dynasty people linked the sections together.
+L For over a thousand years, grain, silk and tea were shipped north along the canal, and many flourishing cities grew up on its banks.
+L In 2014 the Grand Canal became a World Heritage Site.
+W 运河=canal
+W 全长=total length
+W 公里=kilometre
+W 春秋时期=the Spring and Autumn period
+W 开凿=to dig (a canal)
+W 隋朝=the Sui dynasty
+W 各段=the sections
+W 连起来=to link together
+W 丝绸=silk
+W 茶叶=tea leaves
+W 运到=to ship to
+W 繁华=flourishing
+W 世界文化遗产=World Heritage Site
+G 北起…南到… | "from … in the north to … in the south". Used to describe roads and rivers.
+G 通过 | "through, via". 通过运河运到北方.
+@H3-22 Preface to the Orchid Pavilion Poems (excerpt)
+S Original text by Wang Xizhi, Jin dynasty
+L In the ninth year of Yonghe, the year Guichou, at the start of late spring, we gathered at the Orchid Pavilion in Shanyin, Kuaiji, for the spring purification rite.
+L Here are high mountains and steep ridges, lush woods and tall bamboo, and clear streams and rushing rapids that reflect and wind around us.
+L That day the sky was bright and the air clear, the gentle breeze warm and mild. Looking up at the vastness of the universe and down at the abundance of living things, we let our eyes roam and our hearts expand, fully enjoying the pleasures of sight and sound. It was truly a joy.
+L Later people will look at us as we now look at those of the past. How sad!
+W 兰亭=the Orchid Pavilion
+W 癸丑=the year Guichou
+W 会稽=Kuaiji (read kuài jī)
+W 修禊=to perform the purification rite (禊 read xì)
+W 崇山峻岭=high mountains and steep ridges
+W 茂林修竹=lush woods and tall bamboo
+W 激湍=rushing rapids
+W 映带=to reflect and wind around
+W 天朗气清=bright sky and clear air
+W 惠风和畅=a gentle, warm breeze
+W 游目骋怀=to let the eyes roam and the heart expand
+W 信可乐也=truly a joy (乐 read lè)
+W 悲夫=how sad (夫 read fú)
+G The finest running script | Wang Xizhi's own handwriting of this text is called "the finest running script under heaven", a treasure of calligraphy.
+G 后之视今，亦犹今之视昔 | Later people will see us as we see the ancients: an insight into time and life.
+@H3-23 Tipsy in the Flower's Shade
+L Thin mist, thick clouds, sorrow through the long day; the borneol incense burns out in the golden beast censer.
+L The fine festival of Double Ninth again; through jade pillow and gauze curtain, the midnight chill first seeps in.
+L By the eastern fence, cup in hand after dusk, a faint fragrance fills my sleeves.
+L Don't say it doesn't break the heart: when the west wind rolls up the blind, I'm thinner than the chrysanthemums.
+W 薄雾=thin mist (薄 read bó)
+W 浓云=thick clouds
+W 永昼=the long day
+W 瑞脑=borneol incense
+W 金兽=golden beast-shaped censer
+W 重阳=Double Ninth Festival (重 read chóng)
+W 纱厨=gauze bed curtain
+W 东篱=eastern fence
+W 盈袖=to fill the sleeves
+W 销魂=heartbreaking
+W 帘卷=the blind rolls up
+W 黄花瘦=thinner than chrysanthemums
+G 人比黄花瘦 | A famous line comparing a figure worn thin by longing to chrysanthemums.
+G 莫道 | "don't say …". 莫道不销魂.
+# Stage 4 · High school grade 2, book 2
+U 史传名篇 · Famous Historical Writings
+@H4-1 Biography of Qu Yuan (excerpt)
+S Original text from the Records of the Grand Historian
+L Qu Ping was pained that the king did not listen wisely, that slanderers and flatterers blinded him, that the crooked harmed the public good, and that the upright were not tolerated. So in sorrow and deep thought he wrote "Encountering Sorrow".
+L "Li Sao" means encountering sorrow.
+L His writing was concise, his words subtle, his aims pure, his conduct honest.
+L Qu Yuan came to the riverside, hair loose, chanting as he wandered by the water, his face haggard, his body withered.
+W 屈原=Qu Yuan
+W 疾王=to be pained by the king
+W 谗谄=slander and flattery
+W 蔽明=to blind, to obscure
+W 邪曲=crooked
+W 方正=upright
+W 幽思=deep thought
+W 离骚=Encountering Sorrow (Li Sao)
+W 其文约=his writing was concise
+W 其志洁=his aims were pure
+W 江滨=riverside
+W 被发=with hair loose (read pī fà)
+W 泽畔=by the water
+W 形容枯槁=haggard and withered
+G The Dragon Boat Festival and Qu Yuan | The festival commemorates the day Qu Yuan threw himself into the Miluo River.
+G 之…也 | 之 between subject and predicate turns a clause into a noun phrase. 王听之不聪也.
+@H4-2 Biography of Su Wu (excerpt)
+S Original text from the Book of Han
+L Wei Lü knew Su Wu could never be intimidated and told the Chanyu. The Chanyu wanted all the more to make him surrender.
+L When Su Wu reached the northern sea, no rations came, so he dug up the grass seeds stored by field mice and ate them.
+L He used the Han envoy's staff as a walking stick while herding sheep, holding it waking and sleeping, until all its yak-tail tassels had fallen off.
+L Su Wu stayed among the Xiongnu for nineteen years. He had left young and strong; when he returned, his beard and hair were all white.
+W 苏武=Su Wu
+W 不可胁=could not be intimidated
+W 白单于=to report to the Chanyu
+W 愈益=all the more
+W 降之=to make him surrender (降 read xiáng)
+W 廪食=official rations (廪 read lǐn)
+W 掘野鼠=to dig up field mice burrows
+W 草实=grass seeds
+W 杖汉节=to use the Han envoy's staff as a stick
+W 节旄=yak-tail tassels of the staff
+W 匈奴=the Xiongnu
+W 须发=beard and hair (发 read fà)
+G 苏武牧羊 | Herding sheep for nineteen years without betraying his country: a symbol of loyalty.
+G 始…及… | "at first …, by the time …". 始以强壮出，及还，须发尽白.
+@H4-3 On the Faults of Qin (excerpt)
+S Original text by Jia Yi, Han dynasty
+L Duke Xiao of Qin held the strongholds of Xiao and Hangu and the land of Yongzhou; ruler and ministers guarded them firmly and eyed the Zhou royal house, intent on rolling up the world like a mat, wrapping up all within it, bagging the four seas and swallowing the eight wilds.
+L Then came the First Emperor, who carried on the achievements of six generations, cracked his long whip to rule the realm, swallowed the two Zhous, destroyed the lords, ascended the supreme throne and controlled all six directions.
+L They cut trees for weapons and raised poles for banners; the world gathered like clouds, answered like echoes, and followed like shadows with grain on their backs.
+L One man rose in revolt and the ancestral temples crumbled; the emperor's line died at others' hands and became the laughing stock of the world. Why? Because benevolence and righteousness were not practised, and attack and defence are different situations.
+W 崤函=the Xiao Mountains and Hangu Pass
+W 雍州=Yongzhou
+W 窥周室=to eye the Zhou royal house
+W 席卷天下=to roll up the world like a mat
+W 囊括四海=to bag the four seas
+W 八荒=the eight wilds, the whole world
+W 余烈=inherited achievements
+W 振长策=to crack the long whip (策 read cè)
+W 六合=the six directions, the universe
+W 揭竿为旗=to raise poles for banners
+W 景从=to follow like a shadow (景 read yǐng)
+W 作难=to rise in revolt (难 read nàn)
+W 攻守之势=the situations of attack and defence
+G 仁义不施 | Even a state built by force falls without benevolence. Jia Yi's lesson from Qin's collapse.
+G 何也 | "Why?" Asking and then answering at once, a technique of argument.
+@H4-4 Preface to the Biographies of Court Actors (excerpt)
+S Original text by Ouyang Xiu, Song dynasty
+L Alas! Though the rise and fall of states is said to be Heaven's will, is it not really human affairs?
+L Worry and toil can make a state flourish; ease and pleasure can ruin a person. This is the natural law.
+L So at the height of his power, none of the world's heroes could contend with him; in his decline, a few dozen actors trapped him, and he died, his state fell, and he became the laughing stock of the world.
+L Disaster always builds up from tiny things, and the wise and brave are often undone by what they indulge in. Is it only actors?
+W 伶官=court actors
+W 盛衰=rise and fall (盛 read shèng)
+W 天命=Heaven's will
+W 人事=human affairs
+W 忧劳=worry and toil
+W 兴国=to make a state flourish
+W 逸豫=ease and pleasure
+W 亡身=to ruin oneself (亡 read wáng)
+W 伶人=actors
+W 祸患=disaster
+W 忽微=tiny things
+W 所溺=what one indulges in (溺 read nì)
+G 忧劳可以兴国，逸豫可以亡身 | Success comes from effort, failure from complacency: a timeless lesson.
+G 方…及… | "at the height of …, by the time …". Contrast shows rise and fall.
+U 古文抒情 · Lyrical Classical Prose
+@H4-5 Memorial Stating My Situation (excerpt)
+S Original text by Li Mi, Jin dynasty
+L Through ill fortune I met with grief early. When I was six months old, my loving father died; when I was four, my uncle forced my mother to remarry.
+L My grandmother, Lady Liu, pitied me, orphaned and weak, and raised me herself.
+L But Grandmother is like the sun setting behind the western hills; her breath is faint, her life fragile, and in the morning she can't be sure of the evening.
+L Without my grandmother, I would not have reached today; without me, my grandmother cannot live out her remaining years.
+W 陈情=to state one's situation
+W 险衅=ill fortune
+W 夙遭=to meet early
+W 闵凶=grief, misfortune
+W 见背=to pass away (背 read bèi)
+W 舅夺母志=my uncle overrode my mother's will
+W 孤弱=orphaned and weak
+W 躬亲=personally
+W 抚养=to raise
+W 日薄西山=the sun setting behind the western hills (薄 read bó)
+W 气息奄奄=breath faint
+W 朝不虑夕=in the morning unsure of the evening (朝 read zhāo)
+G Filial piety | It was said, "Whoever reads this memorial without tears is no filial son."
+G 无以 | "there is no way to". 无以至今日，无以终余年.
+@H4-6 The Xiangji Studio (excerpt)
+S Original text by Gui Youguang, Ming dynasty
+L The Xiangji Studio was the old little south room. It was only ten feet square, room enough for one person.
+L Borrowed books filled the shelves; I'd lie back and sit up, chanting and singing, or sit silent and still, and hear all the sounds of nature. The courtyard steps were quiet; little birds came now and then to peck, not flying off when people came.
+L On the night of the fifteenth, the bright moon lit half the wall, the osmanthus shadows were dappled, and when the wind moved, the shadows swayed, gracefully lovely.
+L In the courtyard is a loquat tree my wife planted with her own hands in the year she died; now it stands tall, its crown spread like a canopy.
+W 项脊轩=the Xiangji Studio
+W 阁子=little room
+W 方丈=ten feet square
+W 偃仰=to lie back and sit up
+W 啸歌=to chant and sing
+W 冥然兀坐=to sit silent and still
+W 万籁=all the sounds of nature
+W 寂寂=quiet
+W 啄食=to peck for food
+W 三五之夜=the night of the fifteenth
+W 斑驳=dappled
+W 珊珊=graceful
+W 枇杷=loquat tree
+W 亭亭如盖=standing tall like a canopy
+G Feeling through an object | A single loquat tree quietly conveys his longing for his wife.
+G 所 + verb | "what was …ed". 吾妻死之年所手植也.
+@H4-7 Return Home! (excerpt)
+S Original text by Tao Yuanming, Jin dynasty
+L Let me return home! My fields and garden are going to weeds; why not return?
+L I realise the past cannot be corrected, but know the future can still be pursued. I've strayed, but not too far; I see now that today is right and yesterday was wrong.
+L Clouds drift aimlessly out of the mountain caves; birds tired of flying know to return.
+L Trees grow lush and flourish; springs begin to trickle and flow. I envy all things meeting their season, and feel my own life drawing to a close.
+W 归去来兮=let me return home
+W 田园将芜=fields and garden going to weeds
+W 胡不归=why not return
+W 不谏=cannot be corrected
+W 可追=can be pursued
+W 迷途=to go astray
+W 今是昨非=today is right and yesterday wrong
+W 出岫=to drift out of mountain caves
+W 倦飞=tired of flying
+W 知还=to know to return (还 read huán)
+W 欣欣向荣=to flourish
+W 涓涓=trickling
+W 行休=drawing to a close
+G 今是而昨非 | It's never too late to see your mistakes: Tao Yuanming's declaration on leaving office for the countryside.
+G 兮 | A rhythmic particle of the Chu style, with no meaning of its own, like "oh!".
+@H4-8 The Tale of Camel Guo the Tree Planter (excerpt)
+S Original text by Liu Zongyuan, Tang dynasty
+L No one knows what Camel Guo was first called. He had a hunchback and walked bent over with a hump, like a camel, so the villagers called him "Camel".
+L It's not that Camel can make trees live long and multiply; he simply follows the tree's nature and lets it develop fully.
+L In planting a tree, its roots should be spread out, the earth banked level, the soil its own old soil, and the tamping firm.
+L Once that's done, don't touch it, don't worry about it; leave and don't look back.
+W 橐驼=camel
+W 病偻=to have a hunchback
+W 隆然伏行=to walk bent over with a hump
+W 号之=to call him (号 read hào)
+W 寿且孳=to live long and multiply
+W 顺木之天=to follow the tree's nature
+W 致其性=to let it develop fully
+W 其本欲舒=its roots should be spread out
+W 其培欲平=its earth should be banked level
+W 其筑欲密=its tamping should be firm
+W 勿动勿虑=don't touch it, don't worry
+W 不复顾=not to look back
+G 顺木之天 | Like trees, people should be allowed to grow by their nature. An analogy for government and education.
+G 焉尔 | "that's all". A firm ending to a sentence.
+@H4-9 Stone Bell Mountain (excerpt)
+S Original text by Su Shi, Song dynasty
+L The Classic of Waterways says, "At the mouth of Lake Pengli there is Stone Bell Mountain."
+L That night the moon was bright, and I took a small boat alone with my son Mai to the foot of the cliff.
+L Looking carefully, I found the mountain's base full of holes and cracks of unknown depth; small waves entered them, swirling and crashing, and made this sound.
+L Is it right to judge whether something exists by guesswork, without seeing it with your eyes and hearing it with your ears?
+W 石钟山=Stone Bell Mountain
+W 水经=the Classic of Waterways
+W 彭蠡=Lake Pengli (Poyang Lake)
+W 与迈=with (my son) Mai
+W 绝壁=cliff
+W 徐而察之=to look at it carefully
+W 穴罅=holes and cracks
+W 微波=small waves
+W 涵澹=to swirl
+W 澎湃=to crash
+W 目见耳闻=to see and hear for oneself
+W 臆断=to judge by guesswork
+G Knowledge from practice | To know the truth, go and see and hear for yourself: Su Shi's spirit of inquiry.
+G 可乎 | "Is it right?" A rhetorical question meaning a strong no.
+U 楚辞与乐府 · The Songs of Chu and Yuefu
+@H4-10 Encountering Sorrow (excerpt)
+L I heave a long sigh and wipe my tears, grieving that people's lives are so hard.
+L This is what my heart holds good; though I die nine times, I will not regret it.
+L I make a jacket of water-chestnut and lotus leaves, and gather lotus flowers for a skirt.
+L The road is long and far, but I will search high and low.
+W 太息=to sigh
+W 掩涕=to wipe tears
+W 民生多艰=people's lives are hard
+W 所善=what one holds good
+W 九死未悔=to die nine times without regret
+W 芰荷=water-chestnut and lotus leaves
+W 以为裳=to make a skirt of (裳 read cháng)
+W 曼曼=long, far
+W 修远=far
+W 求索=to search
+G 路漫漫其修远兮，吾将上下而求索 | A vow to seek the truth to the end, still often quoted today.
+G Fragrant plants, fair ones | Qu Yuan's figure of fragrant plants for a pure heart.
+@H4-11 Southeast Flies the Peacock (excerpt)
+L Southeast flies the peacock, every five li it circles back.
+L At thirteen I could weave white silk; at fourteen I learned to cut clothes; at fifteen I played the konghou harp; at sixteen I recited the Odes and Documents.
+L You must be a rock, and I'll be rushes and reeds. Rushes and reeds are tough as silk; a rock never moves.
+L The two families asked for a joint burial, and they were buried together beside Mount Hua. East and west they planted pines and cypresses; left and right, parasol trees.
+W 孔雀=peacock
+W 徘徊=to circle, to linger
+W 织素=to weave white silk
+W 裁衣=to cut clothes
+W 箜篌=konghou harp
+W 诵诗书=to recite the Odes and Documents
+W 磐石=rock
+W 蒲苇=rushes and reeds
+W 纫如丝=tough as silk
+W 无转移=never moving
+W 合葬=to bury together
+W 松柏=pines and cypresses
+G Twin jewels of Yuefu | With the Ballad of Mulan, this long narrative poem is called one of the "twin jewels of Yuefu".
+G Rock and reeds | A vow of unchanging love, likened to a rock and tough reeds.
+U 宋词续篇 · More Song Ci Poems
+@H4-12 Slow Tune of Yangzhou (excerpt)
+L The famous city east of the Huai, the lovely spot of Zhuxi Pavilion; on the first stage of my journey I unsaddle and stay a while.
+L Passing the ten li of spring breeze, all I see is shepherd's purse and green wheat.
+L Since the barbarian horses eyed the river and left, even the abandoned ponds and tall trees hate to speak of war. As dusk falls, cold horns blow through the empty city.
+L The Twenty-Four Bridges are still there; at the heart of the waves the cold moon sways in silence. The red peonies by the bridge, for whom do they bloom each year!
+W 淮左名都=the famous city east of the Huai
+W 解鞍=to unsaddle
+W 少驻=to stay a while (少 read shǎo)
+W 荠麦=shepherd's purse and wheat
+W 胡马窥江=barbarian horses eyeing the river
+W 废池乔木=abandoned ponds and tall trees
+W 厌言兵=to hate to speak of war
+W 清角=cold horn (角 read jiǎo)
+W 空城=empty city
+W 二十四桥=the Twenty-Four Bridges
+W 红药=red peonies
+W 为谁生=for whom do they bloom (为 read wèi)
+G Grief for a ruined city | A song of sorrow for a once-thriving city left in ruins by war.
+G 犹 | "even". Personification: even the trees and ponds hate war.
+@H4-13 Spring Rain Just Clearing in Lin'an
+L The taste of the world has grown thin as gauze these years; who made me ride a horse as a guest in the capital?
+L In my little tower all night I hear the spring rain; tomorrow morning in the deep lanes they'll sell apricot blossoms.
+L On short paper, in slanting lines, I idly write cursive; at a sunny window, with fine froth, I play at making tea.
+L White robe, don't sigh about the dust of the world; I can still get home before Qingming.
+W 春雨初霁=spring rain just clearing
+W 世味=the taste of the world
+W 薄似纱=thin as gauze (薄 read bó)
+W 客京华=to be a guest in the capital
+W 深巷=deep lane
+W 杏花=apricot blossoms
+W 矮纸=short paper
+W 斜行=slanting lines (斜 read xié)
+W 作草=to write cursive script
+W 分茶=the art of whisking tea
+W 素衣=white robe
+W 风尘=the dust of the world
+G 小楼一夜听春雨，深巷明朝卖杏花 | Spring rain and the cries of apricot-blossom sellers: a famous picture of spring south of the Yangtze.
+G 莫…犹… | "don't …, there's still …". Words of self-comfort.
+@H4-14 Joy at Meeting
+L Silent and alone I climb the west tower; the moon is like a hook.
+L Lonely parasol trees in the deep courtyard lock in the clear autumn.
+L Cut, it won't break; sorted, it tangles again: this is the sorrow of parting.
+L In my heart there is a taste all of its own.
+W 相见欢=Joy at Meeting (tune name)
+W 西楼=west tower
+W 月如钩=a hook-shaped moon
+W 寂寞=lonely
+W 深院=deep courtyard
+W 锁清秋=to lock in the clear autumn
+W 剪不断=cut but not broken
+W 理还乱=sorted yet tangled again
+W 离愁=sorrow of parting
+W 滋味=taste
+W 心头=in one's heart
+G 剪不断，理还乱 | A famous image of invisible sorrow as tangled thread.
+G 别是一般 | "a different kind of …": a feeling beyond words.
+@H4-15 A Twig of Plum Blossoms
+L The fragrance of red lotus fades, autumn on the jade mat. Gently I loosen my silk skirt and board the magnolia boat alone.
+L Who sends a brocade letter from the clouds? When the geese return in formation, moonlight fills the west tower.
+L Flowers drift and fall on their own; water flows on its own. One longing, two places of idle sorrow.
+L There's no way to rid myself of this feeling: just as it leaves my brows, it rises to my heart.
+W 红藕=red lotus
+W 玉簟=jade mat
+W 罗裳=silk skirt (裳 read cháng)
+W 锦书=brocade letter
+W 雁字=geese in formation
+W 飘零=to drift and fall
+W 相思=longing
+W 闲愁=idle sorrow
+W 无计=no way
+W 消除=to get rid of
+W 眉头=brows
+G 才下眉头，却上心头 | Longing fades from the face only to rise in the heart: a famous line by Li Qingzhao.
+G 一种…两处… | "one … in two places": the same feeling in two people apart.
+U 外国名著 · Foreign Classics
+@H4-16 Don Quixote
+S Cervantes's novel, retold
+L A country gentleman in Spain became so obsessed with tales of knights that he named himself Don Quixote.
+L Riding a skinny horse, with his servant Sancho, he set out to be a knight-errant.
+L He took windmills for giants and charged with his lance, only to be knocked to the ground by a windmill.
+L With this funny, lovable character, Cervantes portrayed the gap between ideals and reality.
+W 堂吉诃德=Don Quixote
+W 西班牙=Spain
+W 绅士=gentleman
+W 骑士=knight
+W 入迷=to be obsessed
+W 瘦马=skinny horse
+W 仆人=servant
+W 桑丘=Sancho
+W 游侠=knight-errant
+W 风车=windmill
+W 巨人=giant
+W 长矛=lance
+W 塞万提斯=Cervantes
+W 距离=distance, gap
+G 把…当成… | "to take … for …". 他把风车当成巨人.
+G Ideals and reality | Dreaming Don Quixote and practical Sancho: we all have both inside us.
+@H4-17 Resurrection
+S Tolstoy's novel, retold
+L Nekhlyudov was a nobleman who, when young, wronged a kind girl named Maslova.
+L Years later, serving as a juror, he saw her again in court, wrongly accused of murder.
+L Stricken by conscience, he decided to give up his property and go with her to Siberia.
+L In helping another, his own soul was slowly "resurrected" too.
+W 复活=resurrection
+W 聂赫留朵夫=Nekhlyudov
+W 贵族=nobleman
+W 伤害=to hurt, to wrong
+W 善良=kind
+W 玛丝洛娃=Maslova
+W 陪审员=juror
+W 法庭=court
+W 冤枉=to wrong, to accuse falsely
+W 杀人犯=murderer
+W 良心=conscience
+W 谴责=condemnation, pangs
+W 放弃=to give up
+W 西伯利亚=Siberia
+W 灵魂=soul
+G 作为 | "as (in the role of)". 他作为陪审员在法庭上又见到了她.
+G 被冤枉成 | "to be wrongly made into". The passive 被.
+@H4-18 David Copperfield
+S Dickens's novel, retold
+L Before David was even born, his father died, and later his mother married a cold, cruel man.
+L His stepfather sent him to work as a child labourer in a London factory, where he suffered a great deal.
+L He walked a long way alone to find his kind great-aunt, and finally had the chance to go back to school.
+L Through David's experiences, Dickens tells us that as long as we don't give up, we can overcome hardship.
+W 大卫=David
+W 出生=to be born
+W 嫁给=to marry (a man)
+W 冷酷=cold and cruel
+W 继父=stepfather
+W 伦敦=London
+W 工厂=factory
+W 童工=child labourer
+W 姨婆=great-aunt
+W 重新=again
+W 狄更斯=Dickens
+W 经历=experiences
+W 战胜=to overcome
+W 苦难=hardship
+G 还没…就… | "before … had even …, …". 大卫还没出生，父亲就去世了.
+G 借 | "through, by means of". 狄更斯借大卫的经历告诉我们.
+U 科学与生活 · Science and Life
+@H4-19 Darwin and the Theory of Evolution
+L The young Darwin sailed around the world on a survey ship for five years.
+L In the Galápagos Islands, he found that the finches on different islands had differently shaped beaks.
+L After years of research, he proposed that living things slowly change to adapt to their environment: the theory of evolution.
+L After On the Origin of Species was published, the way people saw life changed completely.
+W 达尔文=Darwin
+W 进化论=theory of evolution
+W 考察船=survey ship
+W 环游=to travel around
+W 历时=to last (a period of time)
+W 加拉帕戈斯群岛=the Galápagos Islands
+W 雀鸟=finch
+W 形状=shape
+W 生物=living things
+W 适应=to adapt
+W 环境=environment
+W 物种起源=On the Origin of Species
+W 出版=to publish
+W 看待=to view
+G 为了 | "in order to". 生物为了适应环境，会慢慢地发生变化.
+G 各不一样 | "each different". Same as 各不相同.
+@H4-20 Chinese Tea Culture
+L China is the homeland of tea; people have been drinking it for thousands of years.
+L Lu Yu of the Tang dynasty wrote The Classic of Tea and was called the "Sage of Tea" by later generations.
+L Chinese tea comes in many kinds, such as green, black and oolong, and every region drinks it differently.
+L In many languages, the word for "tea" comes from Chinese.
+W 茶文化=tea culture
+W 故乡=homeland
+W 唐代=the Tang dynasty
+W 陆羽=Lu Yu
+W 茶经=The Classic of Tea
+W 后人=later generations
+W 茶圣=Sage of Tea
+W 绿茶=green tea
+W 红茶=black tea
+W 乌龙茶=oolong tea
+W 种类=kinds
+W 喝法=way of drinking
+W 读音=pronunciation
+W 汉语=Chinese (language)
+G 被…称为… | "to be called … by …". 被后人称为茶圣.
+G 从…来的 | "to come from …". 读音都是从汉语来的. (Both English "tea" and "chai" trace back to Chinese.)
+@H4-21 Artificial Intelligence
+L Artificial intelligence is technology that lets machines learn, think and talk like people.
+L Today AI can translate foreign languages, recognise images, and even help doctors diagnose illness.
+L But however clever machines become, they can't replace human feelings and creativity.
+L We must learn to use AI, and even more, learn to think for ourselves.
+W 人工智能=artificial intelligence
+W 机器=machine
+W 思考=to think
+W 技术=technology
+W 翻译=to translate
+W 外语=foreign language
+W 识别=to recognise
+W 图片=image, picture
+W 聪明=clever
+W 代替=to replace
+W 感情=feelings
+W 创造力=creativity
+W 同时=at the same time
+W 独立=independently
+G 再…也… | "however …, still …". 机器再聪明，也代替不了人的感情.
+G 学会 | "to learn (how) to". 学会独立思考.
+U 诗歌余韵 · Lingering Notes of Poetry
+@H4-22 In Imitation of "The Road Is Hard" (No. 4)
+L Pour water on level ground, and it flows off east, west, south and north.
+L Human life too has its fate; why should I sigh as I walk and grieve as I sit?
+L I pour wine to comfort myself, and raise my cup to cut off the song "The Road Is Hard".
+L My heart is not wood or stone; how could it feel nothing? I swallow my voice, hesitate, and dare not speak.
+W 拟作=to write in imitation
+W 泻水=to pour water
+W 平地=level ground
+W 各自=each
+W 有命=to have its fate
+W 行叹=to sigh while walking
+W 坐愁=to grieve while sitting
+W 酌酒=to pour wine
+W 自宽=to comfort oneself
+W 断绝=to cut off
+W 木石=wood and stone
+W 吞声=to swallow one's voice
+W 踯躅=to hesitate
+G 安能… | "how could …?" 安能行叹复坐愁?
+G 心非木石 | People are not wood or stone; they feel. An expression of a suppressed heart.
+@H4-23 Two Quatrains by Du Mu
+L Mist veils the cold water, moonlight veils the sand; mooring at night on the Qinhuai, near a tavern.
+L The singing girl knows nothing of the grief of a lost country; across the river she still sings "Flowers in the Rear Court".
+L A broken halberd lies in the sand, its iron not yet worn away; I polish and wash it, and recognise the former dynasty.
+L Had the east wind not helped Zhou Yu, in deep spring the Bronze Sparrow Terrace would have locked up the two Qiao sisters.
+W 烟笼=mist veils
+W 夜泊=to moor at night
+W 秦淮=the Qinhuai River (in Nanjing)
+W 酒家=tavern
+W 商女=singing girl
+W 亡国恨=grief of a lost country (亡 read wáng)
+W 后庭花=Flowers in the Rear Court (a song of a fallen dynasty)
+W 折戟=broken halberd
+W 磨洗=to polish and wash
+W 前朝=former dynasty (朝 read cháo)
+W 周郎=Zhou Yu
+W 铜雀=the Bronze Sparrow Terrace
+W 二乔=the two Qiao sisters
+G Poems on history | Singing of history to awaken the present: Du Mu's specialty.
+G 不与…便 | "had … not helped …": imagining history turning out differently.
