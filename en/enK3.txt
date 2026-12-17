@@ -26,6 +26,18 @@ W 整齐=neat, tidy
 G The 把 sentence | 把 + thing + verb + result: 把沙发放在楼下 put the sofa downstairs. It says what was done to the thing.
 G 终于 | When something long awaited finally happens: 我们终于搬家了.
 G 又…又… | Two qualities together: 又干净又整齐 clean and tidy.
+X 家具=furniture | buy furniture
+X 屋子=room | a big room
+X 房屋=houses | many houses
+X 衣架=clothes hanger | a hanger
+X 被子=quilt | a quilt
+X 里面=inside | inside the room
+X 外面=outside | it's cold outside
+X 底下=underneath | under the table
+X 乱=messy | the room is messy
+X 旧=old | old clothes
+X 木头=wood | a wooden table
+X 板=board | on the blackboard
 @K3-2 Planning a Trip
 S HSK Level 3 · Travel
 L We get seven days off for National Day, so we plan to travel to the capital, Beijing.
@@ -51,6 +63,18 @@ W 行李=luggage
 G …极了 | adjective + 极了 = "extremely": 美极了 gorgeous.
 G 提前 | "in advance": 提前订票 book tickets in advance.
 G 就够了 | "… is enough": 带几件衣服就够了 a few clothes are enough.
+X 海关=customs | go through customs
+X 票价=ticket price | tickets are cheap
+X 大概=probably, roughly | about three days
+X 将近=nearly | nearly ten hours
+X 久=long (time) | waited a long time
+X 打听=to ask around | ask around
+X 赶=to rush, catch | catch a train
+X 赶紧=hurry | let's hurry
+X 赶快=quickly | get on quickly
+X 划船=to row a boat | row on the lake
+X 拍=to take (photos) | take photos
+X 游=to swim, tour | tour the Great Wall
 @K3-3 I've Caught a Cold
 S HSK Level 3 · Health
 L It poured yesterday and I wasn't dressed warmly, so today I've got a cold.
@@ -75,6 +99,18 @@ W 散步=to take a walk
 G 恐怕 | Expecting something unwelcome: 恐怕明天不能去了 I'm afraid I can't go tomorrow.
 G 只好 | When there's no other choice: 只好请假 have to ask for leave.
 G 每天 | 每 + unit: 每天 every day, 每个人 everyone.
+X 预防=to prevent | prevent colds
+X 血=blood | a little blood
+X 伤=to hurt | hurt one's foot
+X 手指=finger | ten fingers
+X 头=head | have a headache
+X 怕=to fear | feel the cold
+X 困=sleepy | I'm sleepy
+X 毛病=fault, problem | have a problem
+X 保持=to keep | stay healthy
+X 定期=regular | regular check-up
+X 立刻=immediately | go to hospital at once
+X 紧急=urgent | emergency
 @K3-4 Chinese Food
 S HSK Level 3 · Food
 L China is big, and every region has its own special food.
@@ -98,6 +134,18 @@ W 糖=sugar, sweets
 G 除了…也… | "besides …, also …": 除了中国菜，我也喜欢喝咖啡.
 G 各 + noun | "each, every": 各地 every region, 各种 all kinds.
 G 对…好/不好 | "good / bad for …": 对身体不好 bad for your health.
+X 白菜=Chinese cabbage | buy cabbage
+X 红茶=black tea | a cup of black tea
+X 啤酒=beer | drink beer
+X 牛=cow | a cow
+X 羊=sheep | a flock of sheep
+X 猪=pig | a piglet
+X 刀=knife | a knife
+X 火=fire | low heat
+X 米=rice; metre | 100 metres
+X 加工=to process | processed food
+X 足够=enough | enough time
+X 满足=to satisfy | meet needs
 @K3-5 Buying Clothes
 S HSK Level 3 · Shopping
 L The mall has many kinds of clothes at different prices.
@@ -123,6 +171,18 @@ W 人民币=renminbi (yuan)
 G 适合 vs 合适 | 适合 takes an object: 很适合我. 合适 takes none: 很合适.
 G verb + 了 + amount | 试了一件衬衫 tried on a shirt.
 G 当然 | "of course": 当然可以 of course you can.
+X 美元=US dollar | 100 dollars
+X 付=to pay | pay
+X 消费=to spend | spend a lot
+X 交易=trade, deal | online trading
+X 双=pair | a pair of shoes
+X 皮=leather, skin | leather shoes
+X 毛=0.1 yuan; fur | 50 fen
+X 金=gold | made of gold
+X 银=silver | made of silver
+X 布=cloth | a piece of cloth
+X 彩色=colourful | colourful clothes
+X 收费=to charge | free of charge
 U 第二单元 · Unit 2: Study and Leisure
 @K3-6 Before the Exam
 S HSK Level 3 · Study
@@ -147,6 +207,18 @@ W 进步=to improve; progress
 G 只有…才… | "only if … then …": 只有坚持复习，才能取得好成绩.
 G 至少 | "at least": 至少做二十道题 do at least twenty questions.
 G 比较 + adjective | "fairly …": 比较难 fairly hard.
+X 预习=to prepare lessons | prepare the text
+X 功课=schoolwork | do homework
+X 课程=course | a Chinese course
+X 教材=textbook | a new textbook
+X 单元=unit | Unit 1
+X 提问=to ask questions | the teacher asks
+X 合格=to pass, qualify | pass the exam
+X 难度=difficulty | very difficult
+X 初级=elementary | beginner Chinese
+X 错误=mistake | a mistake
+X 标准=standard | standard Mandarin
+X 考验=test, trial | a test
 @K3-7 Studying Abroad
 S HSK Level 3 · Studying abroad
 L I've been studying in China for half a year.
@@ -169,6 +241,17 @@ W 经验=experience (know-how)
 G time passed + 了 | "has been … for …": 留学已经半年了 have studied abroad for half a year.
 G 经历 vs 经验 | 经历 = things you went through; 经验 = know-how you gained.
 G adjective + 地 + verb | "…ly": 热情地帮助我 warmly help me.
+X 学费=tuition | pay tuition
+X 外文=foreign language | a foreign-language book
+X 文字=script, writing | Chinese script
+X 初中=junior high | go to junior high
+X 班级=class | class activity
+X 熟人=acquaintance | many acquaintances
+X 交往=to associate | socialise with friends
+X 相互=mutual | help each other
+X 相似=similar | very similar
+X 区别=difference | there's a difference
+X 观念=idea, concept | a new idea
 @K3-8 Writing an Essay
 S HSK Level 3 · Reading and writing
 L The teacher asked us to write an essay titled "My Hometown".
@@ -194,6 +277,17 @@ W 读者=reader
 G 让 + person + verb | "have someone do": 老师让我们写文章 the teacher had us write an essay.
 G verb + 完 | "finish …ing": 写完 finish writing.
 G Measure words 篇, 名 | 一篇文章 an essay, 一名作者 an author.
+X 文学=literature | Chinese literature
+X 写作=writing | writing class
+X 标题=title | the essay's title
+X 创作=to create | create a work
+X 话题=topic | a new topic
+X 专题=special topic | a special feature
+X 图画=picture | a picture
+X 念=to read aloud | read the text aloud
+X 信封=envelope | an envelope
+X 邮票=stamp | a stamp
+X 邮件=mail | send mail
 @K3-9 The Football Match
 S HSK Level 3 · Sport
 L There was a football match last night, and lots of fans came.
@@ -220,6 +314,17 @@ W 精彩=wonderful, brilliant
 G 输 and 赢 | 输 lose ↔ 赢 win.
 G 还是 (still) | When the result stays the same anyway: 最后我们还是输了 in the end we still lost.
 G 不要紧 | "it doesn't matter": 输了不要紧.
+X 世界杯=World Cup | watch the World Cup
+X 胜=to win | won
+X 双方=both sides | both teams
+X 男子=men's | men's football
+X 女子=women's | women's event
+X 争=to compete | compete for first
+X 争取=to strive for | strive for victory
+X 追=to chase | catch up with him
+X 抓住=to seize | seize the chance
+X 强大=powerful | a powerful opponent
+X 跳=to jump | jump high
 @K3-10 Going to a Show
 S HSK Level 3 · Shows and the arts
 L My favourite singer is giving a concert next month.
@@ -245,6 +350,17 @@ W 话剧=stage play
 G The 被 sentence | thing + 被 + doer + verb: 门票被歌迷买完了 the tickets were bought up by fans.
 G 一…就… | "as soon as …": 一开始卖，就被买完了.
 G 还好 | "luckily": 还好我朋友帮我买到了.
+X 演唱=to sing (on stage) | sing a new song
+X 歌声=singing | beautiful singing
+X 动人=moving | a moving story
+X 观看=to watch | watch a show
+X 迷=fan; be hooked | film buff
+X 台=(measure for machines) | a computer
+X 完美=perfect | a perfect performance
+X 精神=spirit, energy | full of energy
+X 乐=to laugh, happy | he laughed
+X 哈哈=haha | laugh out loud
+X 光=light | lovely sunshine
 U 第三单元 · Unit 3: Work and Society
 @K3-11 Looking for a Job
 S HSK Level 3 · Jobs
@@ -269,6 +385,18 @@ W 好好=properly, well
 G 正在… | "in the middle of …": 正在找工作 looking for a job right now.
 G 当 + job | "to be / work as": 当工程师 be an engineer.
 G 好好 + verb | "do properly": 好好工作 work hard.
+X 就业=to get a job | job opportunities
+X 公务员=civil servant | take the civil service exam
+X 人才=talent | need talent
+X 资格=qualification | be qualified
+X 从事=to be engaged in | be engaged in work
+X 事业=career | career success
+X 职工=workers | factory workers
+X 本领=skill | learn skills
+X 本事=ability | be capable
+X 优势=advantage | have an advantage
+X 短处=weakness | strengths and weaknesses
+X 派=to send | send him
 @K3-12 A Meeting
 S HSK Level 3 · Office life
 L There's a meeting at nine tomorrow; the director asked me to prepare the documents.
@@ -292,6 +420,20 @@ W 总结=summary
 G 有的…有的… | "some …, others …": 有的人同意，有的人反对.
 G verb + 一 + verb | "have a go at": 试一试 give it a try.
 G 认为 | Giving an opinion: 经理认为我的主意不错 the manager thought my idea was good.
+X 主张=to advocate; view | my view
+X 否定=to negate | reject the plan
+X 否认=to deny | he denied it
+X 确定=to confirm | fix a time
+X 明确=clear | a clear goal
+X 正式=formal | formally open the meeting
+X 宣布=to announce | announce the result
+X 公布=to make public | release the news
+X 规定=rule | company rules
+X 理由=reason | what reason
+X 指出=to point out | point out a problem
+X 强调=to stress | stress safety
+X 首先=first of all | first, an introduction
+X 其次=secondly | second is the price
 @K3-13 Protecting the Environment
 S HSK Level 3 · Environment
 L There are more and more cars in cities, and the air keeps getting worse.
@@ -313,6 +455,17 @@ W 更=even more
 G 越来越… | "more and more": 车越来越多 more and more cars.
 G 尽量 | "as far as possible": 尽量坐公共汽车.
 G 种 has two readings | zhǒng "kind" (这种), zhòng "to plant" (种树).
+X 环保=environmental protection | green activities
+X 种子=seed | some seeds
+X 生长=to grow | grow fast
+X 土=soil | in the soil
+X 沙子=sand | lots of sand
+X 石油=oil | oil prices
+X 危害=to harm | harm health
+X 保留=to keep | preserve
+X 光明=bright | a bright tomorrow
+X 烟=smoke, cigarette | a cigarette
+X 面积=area | a large area
 @K3-14 Life Online
 S HSK Level 3 · Technology
 L The internet has changed our lives a great deal.
@@ -339,6 +492,18 @@ W 利用=to make use of
 G 让 + result | "make something happen": 互联网让生活发生了变化 the internet has changed life.
 G verb + 一下 | "just …": 按一下 give it a press.
 G 不过 | "but, however" (softer than 但是): 不过，对眼睛不好.
+X 保存=to save | save a file
+X 通信=communication | easy communication
+X 媒体=media | new media
+X 应用=to apply | apply technology
+X 设计=to design | design a website
+X 开发=to develop | develop games
+X 设备=equipment | new equipment
+X 人工=artificial | man-made
+X 发明=to invent | invent the telephone
+X 创新=to innovate | tech innovation
+X 录=to record | record it
+X 线=line, wire | a line
 @K3-15 Be Careful on the Road
 S HSK Level 3 · Road safety
 L There was a traffic accident on the motorway this morning.
@@ -363,6 +528,20 @@ W 千万=be sure to
 G 千万要 / 千万别 | Strong advice: 千万要小心 be sure to be careful; 千万别忘了 whatever you do, don't forget.
 G 突然 | Something unexpected: 突然停不下来了 suddenly couldn't stop.
 G verb + 得 + 及时 | "done in time": 救得及时 rescued in time.
+X 停止=to stop | stop advancing
+X 转=to turn | turn left
+X 朝=towards | walk forwards
+X 直=straight | go straight
+X 左右=about | around five
+X 前进=to advance | move forward together
+X 退=to step back | step back
+X 前后=front and back | cars in front and behind
+X 往往=often, tend to | tend to be busy
+X 确保=to ensure | ensure safety
+X 压=to press | pressed underneath
+X 断=to break | the call dropped
+X 前面=front | the car in front
+X 后面=behind | the person behind
 U 第四单元 · Unit 4: People and Feelings
 @K3-16 My Personality
 S HSK Level 3 · Personality
@@ -385,6 +564,19 @@ W 理解=to understand
 G 从来 + 不/没 | "never": 从来不着急 never get anxious.
 G 什么都… | "everything": 什么都想知道 wants to know everything.
 G 变得 + adjective | "become …": 变得很积极 became outgoing.
+X 性别=gender | different genders
+X 头脑=mind | clear-headed
+X 内心=inner heart | inner feelings
+X 情感=emotion | emotionally rich
+X 心=heart | kind heart
+X 奇怪=strange | very strange
+X 简直=simply | simply wonderful
+X 其实=actually | actually it's simple
+X 绝对=absolutely | absolutely no problem
+X 敢=to dare | daren't say
+X 自觉=on one's own | study on one's own
+X 状态=state | in good shape
+X 性=-ness, nature | enthusiasm
 @K3-17 My Family
 S HSK Level 3 · Family
 L My father is a doctor and my mother is a secondary school teacher.
@@ -407,6 +599,19 @@ W 幸福=happy
 G 年纪大了 | A polite way to say someone is old: 爷爷年纪大了.
 G 从 + place + 退休 | "retire from …": 从工厂退休了.
 G 幸福 vs 高兴 | 幸福 = lasting happiness; 高兴 = happy at the moment.
+X 子女=children | their children
+X 亲人=loved ones | my loved ones
+X 亲=one's own (by blood) | one's own brother
+X 老太太=old lady | an old lady
+X 老头儿=old man | an old man
+X 家属=family members | patient's family
+X 离婚=to divorce | got divorced
+X 去世=to pass away | Grandma passed away
+X 姑娘=girl | a girl
+X 年初=start of the year | early this year
+X 年底=end of the year | go home at year's end
+X 年代=decade | the eighties
+X 后年=the year after next | marry the year after next
 @K3-18 Good Friends
 S HSK Level 3 · Friendship
 L Xiao Ming and I have known each other since childhood; we're best friends.
@@ -424,6 +629,19 @@ W 以前=before
 G 为了… | Purpose or cause: 为了一件小事吵架 quarrel over a small thing.
 G A 比 B 更… | "A is even more … than B": 比以前更好了 better than before.
 G 主动 | "take the first step": 主动打电话 call first.
+X 吵=noisy | very noisy
+X 麻烦=to trouble | sorry to trouble you
+X 对待=to treat | treat friends
+X 亲自=personally | go in person
+X 谈话=talk | a talk
+X 意外=unexpected | a surprise
+X 巧=coincidental | what a coincidence
+X 连忙=hurriedly | hurriedly apologise
+X 认出=to recognise | recognise him
+X 认得=to know (recognise) | know this character
+X 合=to join | put together
+X 难道=surely not | surely you know
+X 要是=if | if you're free
 @K3-19 Celebrating Festivals
 S HSK Level 3 · Festivals
 L Spring Festival is China's most important festival; people celebrate everywhere.
@@ -448,6 +666,17 @@ W 值得=to be worth
 G 据说 | "it is said that": 据说龙代表幸福.
 G 家家 | Doubling a noun means "every": 家家 every home, 人人 everyone.
 G 值得 + verb | "worth doing": 值得去学习 worth learning about.
+X 纪念=to commemorate | anniversary
+X 福=good fortune | the character 福
+X 传=to pass on | be handed down
+X 传来=to come (sound, news) | singing drifts over
+X 传播=to spread | spread culture
+X 古=ancient | in ancient times
+X 代=generation | generation after generation
+X 世纪=century | the 21st century
+X 至今=up to now | still exists today
+X 形成=to form | form a habit
+X 宣传=to promote | publicity campaign
 @K3-20 Learning to Paint
 S HSK Level 3 · Art and hobbies
 L I've loved art since I was little; my biggest wish is to be a painter.
@@ -470,6 +699,18 @@ W 美好=fine, wonderful
 G 学会 + verb | "learn how to": 学会观察 learn to observe.
 G 已经坚持了 + time | "have kept it up for …": 已经坚持了三年.
 G 让…更 + adjective | "make … more …": 让生活更美好 make life better.
+X 武术=martial arts | learn martial arts
+X 形状=shape | an odd shape
+X 形式=form | a new form
+X 图=picture, chart | this picture
+X 美=beautiful | very beautiful
+X 表现=performance, to show | did well
+X 体现=to embody | reflect culture
+X 组合=combination | a new combination
+X 照=to take (photos); shine | take one
+X 体会=to come to understand | come to realise
+X 体验=to experience | experience life
+X 完整=complete | complete
 U 第五单元 · Unit 5: The World and the Future
 @K3-21 City and Countryside
 S HSK Level 3 · A changing society
@@ -491,6 +732,19 @@ W 老百姓=ordinary people
 G 不论…都… | "no matter …, all …": 不论在城市还是农村，都希望过上好日子.
 G 越来越 + adjective | "more and more …": 城市越来越现代.
 G 过上 + life | "come to live …": 过上好日子 live a good life.
+X 农业=agriculture | develop agriculture
+X 富=rich | become rich
+X 城=city, town | go into town
+X 区=district | this district
+X 中部=the centre | the central region
+X 南部=the south | southern cities
+X 北部=the north | the northern region
+X 改造=to transform | renovate houses
+X 建=to build | build a school
+X 落后=backward | very backward
+X 发达=developed | economically developed
+X 增长=to grow | population growth
+X 人群=crowd | in the crowd
 @K3-22 Chinese Culture
 S HSK Level 3 · Culture
 L China has five thousand years of civilisation and a very rich ancient culture.
@@ -509,6 +763,20 @@ W 真正=real, true
 G 特别 + verb | "especially": 特别喜欢中国功夫 especially like kung fu.
 G 代表 | "represent": 长城代表了中华民族的精神.
 G 这样才能… | "only then can …".
+X 伟大=great | a great person
+X 价值=value | valuable
+X 武器=weapon | ancient weapons
+X 基础=foundation | lay a foundation
+X 基本=basic | basic knowledge
+X 基本上=basically | basically understand it all
+X 深=deep | very deep
+X 深刻=profound | deeply impressed
+X 深入=in depth | study in depth
+X 概念=concept | a new concept
+X 理论=theory | study theory
+X 具有=to possess | have distinctive features
+X 属于=to belong to | belong to China
+X 属=be born in the year of | born in the Year of the Dragon
 @K3-23 Today's News
 S HSK Level 3 · News and media
 L At seven every evening Dad watches the TV station's news right on time.
@@ -531,6 +799,20 @@ W 判断=to judge
 G 要 + verb | "is going to": 要举办一场比赛 is going to hold a competition.
 G 不一定 | "not necessarily": 不一定都是真实的 not necessarily all true.
 G 通过 | "through, via": 通过手机关注新闻 follow news on the phone.
+X 事件=incident | a major incident
+X 事实=fact | this is a fact
+X 事实上=in fact | in fact it isn't so
+X 证据=evidence | no evidence
+X 声明=statement | issue a statement
+X 发出=to give out | make a sound
+X 近期=recent, near term | recent news
+X 目前=at present | the current situation
+X 进展=progress | there's progress
+X 状况=condition | state of health
+X 某=a certain | a certain place
+X 专家=expert | invite an expert
+X 评价=to evaluate | highly rated
+X 客观=objective | objectively speaking
 @K3-24 Volunteering
 S HSK Level 3 · Volunteering and dreams
 L This holiday I signed up as a volunteer.
@@ -550,6 +832,20 @@ W 为=for
 G 刚开始…后来… | "at first …, later …": 刚开始很紧张，后来有了信心.
 G 为 + target + verb | "do … for …": 为世界和平做事情 do something for world peace.
 G 也是 | "is also": 帮助别人也是帮助自己 helping others is helping yourself.
+X 爱心=compassion | caring
+X 志愿=aspiration | volunteer activities
+X 团体=group | a group
+X 团=group, team | a tour group
+X 群=group, crowd | a group of kids
+X 广大=vast, broad | the broad audience
+X 公民=citizen | Chinese citizen
+X 推动=to push forward | drive development
+X 推广=to promote | promote Mandarin
+X 开展=to carry out | run activities
+X 展开=to unfold | get work going
+X 带领=to lead | lead everyone
+X 动力=motivation | motivation to study
+X 自主=independent | independent study
 @K3-25 Saying Goodbye
 S HSK Level 3 · Review
 L Time flies; my year abroad is about to end.
@@ -568,3 +864,540 @@ W 一切=all, everything
 G 不仅…还… | "not only … but also …": 不仅学会了中文，还交了很多朋友.
 G 就要…了 | "about to …": 就要结束了, 就要回国了.
 G 祝… | Good wishes: 祝大家身体健康，一切顺利！
+X 整整=fully | a whole year
+X 早已=long ago | long used to it
+X 已=already | already arrived
+X 以来=since | over the past year
+X 自从=since | since coming to China
+X 直到=until | until today
+X 始终=all along | persist throughout
+X 仍然=still | still remember
+X 仍=still | still studying
+X 时刻=moment | the final moment
+X 时=time, when | at that time
+X 总=always | always homesick
+X 总是=always | always smiling
+U 第六单元 · Unit 6: Body and Everyday Life
+@K3-26 A Haircut
+S HSK Level 3 · Looks and clothes
+L My hair is too long, so I'm getting a haircut this afternoon.
+L After the haircut I look several years younger.
+L It's warmer now, so I changed into shorts and a new shirt.
+L Mum says this top makes me look a bit fat.
+L I think comfort matters most in clothes; no need to be like everyone else.
+L But when you meet people, a good image really does matter.
+W 理发=to get a haircut
+W 看起来=to look, seem
+W 暖和=warm
+W 短裤=shorts
+W 衬衣=shirt
+W 上衣=top, jacket
+W 显得=to appear
+W 胖=fat
+W 不必=need not
+W 形象=image
+W 确实=indeed
+G 看起来 | "look, seem": 看起来年轻了好几岁 look several years younger.
+G 不必 | "no need to" (more formal than 不用): 不必和别人一样.
+G 显得 | "come across as": 显得有点儿胖 look a bit fat.
+X 白=white | very white
+X 看上去=to look | look young
+X 结实=sturdy | strongly built
+X 紧=tight | too tight
+X 长期=long-term | keep it up long-term
+X 短期=short-term | a short course
+X 表面=surface | on the surface
+X 修=to repair | mend shoes
+X 改进=to improve | improve the method
+X 调整=to adjust | adjust the time
+X 整体=overall | good overall
+X 整个=whole | the whole morning
+@K3-27 Visiting a Friend's Home
+S HSK Level 3 · Visiting etiquette
+L At the weekend Xiao Li invited me to his home.
+L I bought some apples and bananas and brought a bottle of red wine.
+L His parents were very kind; they shook my hand and told me to feel at home.
+L There was cola, juice and lots of tasty dishes on the table.
+L We ate and chatted like one family.
+L When I left I said, "Thank you; next time please come to my place."
+W 做客=to be a guest
+W 苹果=apple
+W 香蕉=banana
+W 红酒=red wine
+W 亲切=kind, cordial
+W 握手=to shake hands
+W 可乐=cola
+W 果汁=juice
+G 请 + person + verb | "invite someone to": 请我去他家做客.
+G 好像…一样 | "just like …": 好像一家人一样 like one family.
+G 跟 + person + verb | "do … with someone": 跟我握手 shake hands with me.
+X 各位=everyone (polite) | hello, everyone
+X 各自=each | each go home
+X 空儿=free time | be free
+X 约=to arrange to meet | arrange to meet a friend
+X 顿=(measure for meals) | a meal
+X 干吗=what for, why | what are you up to?
+X 能不能=can or can't | can you come?
+X 有的是=plenty of | plenty of time
+X 合理=reasonable | very reasonable
+X 上来=to come up | come on up
+X 上去=to go up | go up and look
+X 下来=to come down | come down for dinner
+X 推开=to push open | push the door open
+@K3-28 Paperwork
+S HSK Level 3 · Getting things done
+L I'm going to the bank to get a new card.
+L The staff said I need my ID card or passport to do the paperwork.
+L The bank was crowded; I queued for half an hour.
+L First I filled in a form, then paid a ten-yuan fee.
+L I'm going abroad next month, so I also have to get documents at the embassy.
+L Don't rush when getting things done; once the papers are complete, it's easy.
+W 办理=to handle, apply for
+W 人员=staff, personnel
+W 手续=procedures, paperwork
+W 身份证=ID card
+W 排=to line up
+W 表格=form
+W 费用=fee, cost
+W 大使馆=embassy
+W 证件=documents, ID
+W 齐=complete
+G 排队 | "queue": 排了半个小时的队 queued for half an hour.
+G 得 (děi) | "have to" (spoken): 还得去大使馆.
+G 先…又… | "first …, then also …": 先填了表格，又交了费用.
+X 报到=to register, report | register at school
+X 交费=to pay a fee | where to pay
+X 存=to deposit | save money
+X 保险=insurance | buy insurance
+X 证=certificate | student card
+X 期=period, term | the first term
+X 资金=funds | not enough funds
+X 适用=applicable | very practical
+X 批准=to approve | approved
+X 取消=to cancel | cancel the plan
+X 等待=to wait | wait for the result
+X 处理=to handle | handle a problem
+@K3-29 Sports Day
+S HSK Level 3 · Athletics
+L Every autumn the school holds a sports day, and all students take part.
+L This year I entered the high jump and the long jump.
+L In the long jump final I was in the lead from the start.
+L In the end I broke the school record, and the whole crowd was happy for me.
+L In the high jump I got silver, coming second.
+L Our class won, and everyone said it was thanks to teamwork.
+W 跳高=high jump
+W 跳远=long jump
+W 决赛=final
+W 领先=to lead
+W 打破=to break
+W 纪录=record
+W 全场=the whole venue
+W 银牌=silver medal
+W 排名=ranking
+W 胜利=victory
+W 团结=to unite
+G 一…就… | "right from …": 一开始就领先了 led from the start.
+G 第 + number | Order: 第一 first, 第二 second.
+G 为 + person + verb | "do … for someone": 全场都为我高兴 everyone was happy for me.
+X 达到=to reach | reach the goal
+X 程度=degree | to some degree
+X 成员=member | team members
+X 步=step | step by step
+X 力=strength | use force
+X 加快=to speed up | speed up
+X 上升=to rise | move up the rankings
+X 升=to rise | rise up
+X 会员=member | become a member
+X 游泳=to swim | go swimming
+X 坚决=firm | firmly support
+X 必然=inevitably | victory is certain
+@K3-30 Radio and TV Dramas
+S HSK Level 3 · Broadcasting
+L Every morning Grandma listens to the radio on her radio set.
+L Her favourite show is on one station; the host has a lovely voice.
+L Many listeners phone in to talk about their lives.
+L Mum likes TV dramas; hers airs every evening at eight.
+L This series has a famous director, and the actors are excellent.
+L Now we can also play films and shows on our phones.
+W 收音机=radio set
+W 收听=to listen in
+W 广播=broadcast
+W 电台=radio station
+W 主持=to host
+W 听众=listener
+W 电视剧=TV drama
+W 播出=to air
+W 连续剧=series
+W 导演=director
+W 演=to act
+W 播放=to play, show
+W 影视=film and TV
+G 部 (measure word) | For films and series: 这部连续剧 this series.
+G Doubled verbs | 说说 "talk a bit": gives a light, casual feel.
+G 演得很好 | verb + 得 + comment: 演得很好 act very well.
+X 制作=to produce | make a programme
+X 放到=to put (in, on) | put online
+X 显然=obviously | obviously wrong
+X 现实=reality | real life
+X 相当=quite | quite good
+X 相比=to compare | compared with before
+X 相关=related | related programmes
+X 类=kind | this kind of show
+X 类似=similar | a similar story
+X 眼前=before one's eyes | the matter at hand
+X 效果=effect | works well
+X 反应=reaction | audience reaction
+X 超级=super | super entertaining
+X 系=university department | Chinese department
+U 第七单元 · Unit 7: Work and the Economy
+@K3-31 Opening a Little Shop
+S HSK Level 3 · Running a business
+L My older sister opened a little shop by the school; it just opened last month.
+L She sells books, toys and all kinds of food; there's a wide range.
+L At first business was slow because she didn't know the market.
+L Later she looked into what students needed and changed how she ran it.
+L Now the shop is busy every day, and her income has gone up a lot.
+L She says the most important thing in business is keeping everyone happy.
+W 开业=to open for business
+W 玩具=toy
+W 食品=food (products)
+W 商品=goods
+W 生意=business
+W 市场=market
+W 调查=to investigate, survey
+W 需求=need, demand
+W 经营=to run (a business)
+W 方式=way, method
+W 增加=to increase
+G 刚 + verb | "just": 上个月刚开业 just opened last month.
+G 因为… | Giving a reason: 生意不好，因为她不懂市场.
+G 做生意 | "do business": 做生意最重要的是…
+X 商业=commerce | a business centre
+X 合作=to cooperate | work with him
+X 合法=legal | legal business
+X 风险=risk | it's risky
+X 可靠=reliable | very reliable
+X 保证=to guarantee | I promise
+X 开放=to open | open to the outside
+X 管=to look after | look after the money
+X 费=fee | phone bill
+X 共有=to have in total | ten in all
+X 数量=quantity | a large quantity
+X 缺少=to lack | lack funds
+X 缺=to be short of | short of money
+@K3-32 A Factory Visit
+S HSK Level 3 · Industry
+L Last week our teacher took us to visit a car factory.
+L The machines are big and advanced; much of the work is automatic.
+L An engineer explained how cars are produced.
+L Every day they make three hundred cars here and ship them all over the country.
+L The workers use all kinds of tools and work very carefully.
+L This visit gave me a new understanding of industry and technology.
+W 机器=machine
+W 先进=advanced
+W 自动=automatic
+W 生产=to produce
+W 过程=process
+W 制造=to manufacture
+W 运输=to transport
+W 使用=to use
+W 工具=tool
+W 工业=industry
+W 技术=technology
+G Measure word 辆 | For vehicles: 三百辆车 300 cars.
+G 再 (then) | "and then": 制造…再运输到各地.
+G 对…有认识 | "come to understand …": 对工业有了新的认识.
+X 厂=factory | in the factory
+X 铁=iron | an iron gate
+X 架=(measure for planes) | a plane
+X 支=(measure for pens) | a pen
+X 造=to make | build ships
+X 制度=system | work system
+X 制定=to draw up | draw up a plan
+X 规范=standard | well regulated
+X 实行=to implement | bring in a new system
+X 采用=to adopt | adopt new technology
+X 产生=to produce | cause problems
+X 进一步=further | develop further
+X 完善=to perfect | improve the system
+@K3-33 A Science Experiment
+S HSK Level 3 · Science
+L Today we did an interesting experiment in the lab.
+L First the teacher split us into groups of four.
+L We had to prove whether sugar dissolves faster in hot water than in cold.
+L I was in charge of recording the time; Xiao Wang did the calculations.
+L We tested it three times, and the result was what everyone expected.
+L The teacher said science means thinking hard and working carefully.
+W 实验室=laboratory
+W 实验=experiment
+W 分组=to divide into groups
+W 证明=to prove
+W 凉水=cold water
+W 记录=to record
+W 计算=to calculate
+W 反复=repeatedly
+W 试验=to test
+W 就是=is exactly
+G 是不是… | "whether or not": 糖是不是化得快 whether sugar dissolves faster.
+G 和…一样 | "the same as …": 结果和大家想的一样.
+G adjective + 地 + verb | 认真地做 work carefully.
+X 本来=originally | didn't know at first
+X 补充=to add | add a bit
+X 存在=to exist | problems exist
+X 范围=range | exam scope
+X 分别=separately | are respectively
+X 结合=to combine | combine them
+X 集中=to concentrate | concentrate
+X 接近=to approach | near the goal
+X 根本=at all; basic | have no idea at all
+X 指导=to guide | guided by the teacher
+X 准=accurate | very accurate
+X 实际上=actually | actually hard
+X 化=to dissolve | the sugar dissolved
+@K3-34 Teamwork
+S HSK Level 3 · Working together
+L Our department has eight staff, and the head is a woman.
+L This month we have to complete a big task together.
+L The head divided up the work according to each person's strengths.
+L Everyone worked together and solved problems as a team.
+L After a month's effort, our results won the company's approval.
+L I learned that the power of a group is far greater than an individual's.
+W 部门=department
+W 员工=staff
+W 部长=head of department
+W 领导=leader
+W 共同=together, common
+W 长处=strength
+W 分配=to allocate
+W 配合=to cooperate
+W 解决=to solve
+W 成果=result, achievement
+W 认可=to approve
+W 集体=group, collective
+W 力量=strength, power
+W 个人=individual
+G 按照… | "according to": 按照每个人的长处分配工作.
+G 得到…的认可 | "win …'s approval".
+G 比…大得多 | "much bigger than …".
+X 联合=to unite | join forces
+X 当中=among | among us
+X 对象=target | survey subjects
+X 任=to serve as | serve as manager
+X 任何=any | any problem
+X 专门=specially | be specially in charge
+X 一方面=on one hand | on one hand, busy
+X 员=member, -er | waiter
+X 所长=director | the director agreed
+X 领=to receive; lead | get paid
+X 指=to point | point to it
+X 有利=advantageous | good for everyone
+X 不断=constantly | keep improving
+@K3-35 Facing Pressure
+S HSK Level 3 · Wellbeing
+L The exam is coming, and I feel so much pressure that I often can't sleep.
+L I feel uneasy, afraid that doing badly will upset my parents.
+L My teacher told me, "Everyone has pressure; what matters is how you face it."
+L She suggested I exercise a bit every day and talk with friends about how I feel.
+L I tried it for a week, and sure enough I felt much more relaxed.
+L Now I'm determined to overcome difficulties and keep going strong.
+W 压力=pressure, stress
+W 不安=uneasy
+W 伤心=sad, upset
+W 面对=to face
+W 谈=to talk
+W 感受=feeling
+W 果然=sure enough
+W 决心=determination
+W 克服=to overcome
+W 坚强=strong, tough
+W 下去=to keep on
+G 睡不着 | verb + 不 + result: 睡不着 can't fall asleep.
+G 果然 | When things turn out as expected: 果然觉得好多了.
+G verb + 下去 | "keep …ing": 走下去 keep going.
+X 痛苦=painful | very painful
+X 强烈=intense | a strong feeling
+X 不得不=have to | have no choice but to go
+X 失去=to lose | lose confidence
+X 死=to die | dead tired
+X 受=to receive, bear | can't stand it
+X 必要=necessary | no need
+X 到底=on earth | what on earth happened?
+X 反正=anyway | it doesn't matter anyway
+X 如何=how | how to face it
+X 只是=just, only | just a bit tired
+X 因此=therefore | so I was nervous
+X 由于=due to | due to stress
+U 第八单元 · Unit 8: Society and the World
+@K3-36 Ever-faster Transport
+S HSK Level 3 · Transport progress
+L China's railway building has developed very fast.
+L It used to take days by train from east to west; now you arrive in a day.
+L High-speed railways and big bridges now link many cities.
+L Planes are more and more common, and flight times shorter and shorter.
+L With better transport, travelling around the country is easier than ever.
+L Fast transport has also driven economic growth in every region.
+W 铁路=railway
+W 建设=construction
+W 东部=the east
+W 西部=the west
+W 到达=to arrive
+W 建成=to complete (building)
+W 高速=high-speed
+W 桥=bridge
+W 普遍=common, widespread
+W 飞行=to fly
+W 前往=to go to
+W 更加=even more
+W 容易=easy
+W 快速=fast
+W 带动=to drive, spur
+W 地区=region
+G 从…到… | "from … to …": 从东部到西部.
+G 好几 + measure | "quite a few": 好几天 several days.
+G 更加 | "even more" (more formal than 更): 更加容易.
+X 国内=domestic | domestic travel
+X 场所=place | a public place
+X 环=ring | a ring
+X 连=even | even I know
+X 连续=in a row | three days running
+X 钟=clock, bell | a clock
+X 静=quiet | very quiet
+X 下面=below | under the bridge
+X 上面=above | on the bridge
+X 随=to follow | follow me
+X 预计=to estimate | expected at three
+X 通常=usually | usually fast
+X 并且=and also | fast and convenient
+@K3-37 Protecting the Earth
+S HSK Level 3 · The planet
+L Humanity has only one Earth; protecting it is the whole world's responsibility.
+L Some regions are getting hotter, and some animals are disappearing.
+L Damaging the environment has very bad consequences.
+L We should take effective measures to stop the environment getting worse.
+L For example, driving less and planting more trees are ways to protect the environment.
+L Only if everyone acts can humanity survive and thrive.
+W 人类=humanity
+W 全球=the whole world
+W 消失=to disappear
+W 破坏=to damage, destroy
+W 造成=to cause
+W 后果=consequence
+W 采取=to adopt, take
+W 有效=effective
+W 防止=to prevent
+W 生存=to survive
+G 正在 + verb | "is …ing right now": 有的动物正在消失 some animals are disappearing.
+G 造成…后果 | "lead to … consequences": 造成很坏的后果.
+G 比如 | "for example": 比如少开车、多种树.
+X 防=to guard against | fire prevention
+X 破=broken | the cup broke
+X 变为=to turn into | become reality
+X 发动=to start, launch | start the car
+X 转变=to change | change one's thinking
+X 普及=to popularise | spread green habits
+X 全面=comprehensive | all-round development
+X 联合国=United Nations | a UN meeting
+X 推进=to advance | push green efforts
+X 应当=ought to | ought to protect
+X 抓=to grab | catch fish
+X 围=to surround | gather round
+@K3-38 A Social Survey
+S HSK Level 3 · Surveys and data
+L Our teacher had us do a social survey titled "Teenagers' Daily Life".
+L We interviewed a hundred students and asked them lots of questions.
+L The results show about 70% of students use their phones over two hours a day.
+L The share is higher than we thought, showing how common it is.
+L On the other hand, there are clearly fewer students who like sport than before.
+L We wrote up the findings as a report and made some concrete suggestions.
+W 社会=society
+W 日常=daily
+W 访问=to visit, interview
+W 显示=to show
+W 大约=about
+W 比例=proportion
+W 现象=phenomenon
+W 另一方面=on the other hand
+W 明显=obvious, clear
+W 情况=situation
+W 报告=report
+W 具体=concrete, specific
+G …里 (within a group) | "out of": 一百个学生里 out of a hundred students.
+G 说明 | "show, indicate": 说明这个现象很普遍.
+G 把…写成… | "write … up as …": 把情况写成报告.
+X 表明=to show | the survey shows
+X 称为=to be called | be known as
+X 突出=prominent | stands out
+X 较=relatively | rather many
+X 仅=only | only three
+X 仅仅=merely | just one day
+X 由=by | I'm in charge
+X 自身=oneself | one's own problems
+X 部=(measure for films) | a film
+X 叫=to have someone do | have him come
+X 使=to make | make people happy
+X 需要=to need | need help
+@K3-39 China and the World
+S HSK Level 3 · International exchange
+L China is a country of 56 ethnic groups, and its people love peace.
+L There are Chinese people all over the world now, and many foreigners come to China to work and study.
+L China has built friendly relations with many countries and they often visit each other.
+L Last month a foreign delegation came to visit our city.
+L They said countries should strengthen exchanges and develop together.
+L I hope to become a diplomat one day and do something for friendship among nations.
+W 民族=ethnic group, nation
+W 人民=the people
+W 华人=ethnic Chinese
+W 建立=to establish
+W 代表团=delegation
+W 加强=to strengthen
+W 外交=diplomacy
+G 各 + noun | "each, every": 各国 every country, 各地 everywhere.
+G 和…建立关系 | "establish relations with …".
+G 为…做事情 | "do something for …": 为各国的友好做事情.
+X 成立=to found | set up a company
+X 设立=to establish | establish a school
+X 场合=occasion | a formal occasion
+X 谈判=to negotiate | talks succeed
+X 时代=era | a new era
+X 成就=achievement | great achievements
+X 故乡=hometown | my hometown
+X 背后=behind | the story behind it
+X 公开=public, open | an open letter
+X 退出=to withdraw | withdraw from the match
+X 并=(not) at all | not hard at all
+X 不光=not only | not only me
+@K3-40 Growing Up
+S HSK Level 3 · Final review
+L I used to be a child afraid of difficulties, with no confidence in anything.
+L When I first started learning Chinese, I once thought of quitting.
+L But my teacher and friends always supported me and helped me keep going.
+L Along the way I slowly grew up and became more mature.
+L Now I understand: success isn't that easy, but effort always means something.
+L Life's road is long; I'll keep moving forward and create my own future.
+W 从前=in the past
+W 当初=at the start
+W 曾经=once, formerly
+W 支持=to support
+W 成长=to grow up
+W 成熟=mature
+W 成功=success
+W 意义=meaning
+W 人生=life
+W 继续=to continue
+W 创造=to create
+G 曾经 + verb + 过 | "once did": 曾经想过不学了 once thought of quitting.
+G 在…过程中 | "in the course of …": 在这个过程中.
+G 没有那么 + adjective | "not that …": 没有那么容易 not that easy.
+X 命运=fate | change one's fate
+X 幸运=lucky | very lucky
+X 把握=confidence; to grasp | be confident
+X 初=beginning | first year of junior high
+X 初步=preliminary | a preliminary plan
+X 过去=the past | things of the past
+X 工夫=time, effort | put in effort
+X 补=to make up | a make-up class
+X 重=heavy | very heavy
+X 正=just; upright | just right
+X 值=to be worth | well worth it
+X 活=to live | never too old to learn
+X 背=to learn by heart | learn the text by heart

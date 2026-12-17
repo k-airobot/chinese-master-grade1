@@ -182,6 +182,7 @@ const ALL=[];
  s.units.forEach(u=>{const ustart=ALL.length;u.lessons.forEach(a=>{const e=EN&&ENX[a[0]];ALL.push({id:a[0],title:a[1],ko:e?e.t:a[2],src:e&&e.s||a[3],unit:EN&&ENU[u.name]||u.name,stage:si,lv:LV(si),
   lines:a[4].map((x,i)=>({zh:x[0],py:x[1],ko:e&&e.l[i]||x[2]})),
   words:a[5].split(';').map((w,i)=>{const f=w.split('='),ew=e&&e.w[i];return {h:f[0],py:f[1],ko:ew?ew[0]:f[2],ex:ew&&ew[1]||f[3]||''}}),
+  extra:a[7]?a[7].split(';').map((w,i)=>{const f=w.split('='),ew=e&&e.x&&e.x[i];return {h:f[0],py:f[1],ko:ew?ew[0]:f[2],ex:ew&&ew[1]||f[3]||''}}):[],
   grammar:e&&e.g||a[6]||[]})});if(u.mock)mockOf(u.mock,EN&&ENU[u.name]||u.name,ustart)});
  if(s.mocks){s.mocks.forEach(m=>mockOf(m,T(m.unit[0],m.unit[1]),start));return}
  const part=ALL.slice(start),seen=new Set(),words=[];
@@ -322,6 +323,7 @@ function study(L){
   <div class="row" style="margin-top:10px"><button data-k="${k}" data-r="0.7">🔊 ${T('천천히','Slow')}</button><button data-k="${k}" data-r="0.95">🔊 ${T('보통 속도','Normal')}</button></div></div>`).join('')+
  `<h3>${L.review?T('이 단계의 단어 ('+L.words.length+'개)','Words in this stage ('+L.words.length+')'):T('새 단어','New words')}</h3><div class="card"><table><thead><tr><th>${T('한자','Hanzi')}</th><th>${T('병음','Pinyin')}</th><th>${T('뜻','Meaning')}</th>${L.review?'':`<th>${T('예','Example')}</th>`}</tr></thead><tbody>${L.words.map(w=>`<tr><td class="h zh"><button class="ghost" style="font-size:inherit;min-height:0;padding:0;color:var(--ink)" data-w="${esc(w.h)}">${esc(w.h)}</button></td><td class="p">${esc(w.py)}</td><td>${esc(w.ko)}</td>${L.review?'':`<td class="muted">${esc(w.ex)}</td>`}</tr>`).join('')}</tbody></table>
  <p class="muted">${T('한자를 누르면 소리가 나옵니다.','Tap a character to hear it.')}</p></div>
+ ${L.extra&&L.extra.length?`<h3>${T('추가 단어 연습 ('+L.extra.length+'개)','Extra word practice ('+L.extra.length+')')}</h3><p class="muted" style="margin:-4px 0 8px">${T('HSK 3급 단어를 더 익혀요. 평가에 3문제가 나와요.','More HSK Level 3 words. Three of them come up in the quiz.')}</p><div class="card"><table><thead><tr><th>${T('한자','Hanzi')}</th><th>${T('병음','Pinyin')}</th><th>${T('뜻','Meaning')}</th><th>${T('짝꿍 표현','Phrase')}</th></tr></thead><tbody>${L.extra.map(w=>`<tr><td class="h zh"><button class="ghost" style="font-size:inherit;min-height:0;padding:0;color:var(--ink)" data-w="${esc(w.h)}">${esc(w.h)}</button></td><td class="p">${esc(w.py)}</td><td>${esc(w.ko)}</td><td class="muted">${esc(w.ex)}</td></tr>`).join('')}</tbody></table></div>`:''}
  ${L.grammar.length?`<h3>${T('문법 포인트','Grammar points')}</h3>`+L.grammar.map(g=>`<div class="gram"><b>${esc(g[0])}</b>${esc(g[1])}</div>`).join(''):''}
  <button class="pri big" id="nx" style="width:100%;margin-top:22px">${T('다음','Next')}: ${L.review?T('낭송 듣기','Listen'):T('낭송·따라 읽기','Read aloud')} →</button>`;
  document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{stopSpeak();say(L.lines[+b.dataset.k].zh,+b.dataset.r)});
@@ -357,9 +359,10 @@ const TONES=['āáǎàa','ēéěèe','īíǐìi','ōóǒòo','ūúǔùu','ǖǘǚ
 function toneVars(py){for(const g of TONES)for(let t=0;t<4;t++){const j=py.indexOf(g[t]);if(j>=0)return [0,1,2,3].filter(x=>x!==t).map(x=>py.slice(0,j)+g[x]+py.slice(j+1))}return []}
 function pick(ans,cands,n=3){const out=[],s=new Set([ans]);for(const c of shuffle(cands)){if(c&&!s.has(c)){s.add(c);out.push(c)}if(out.length>=n)break}return out}
 function makeQuiz(L){
- const pool=[];ALL.slice(0,idx(L.id)+1).filter(l=>l.lv===L.lv).forEach(l=>pool.push(...l.words));
+ const pool=[];ALL.slice(0,idx(L.id)+1).filter(l=>l.lv===L.lv).forEach(l=>pool.push(...l.words,...(l.extra||[])));
  const words=shuffle(L.words.filter(w=>w.h&&w.ko)),n=L.n||5,types=['listen','mean','read','rev','fill'],qs=[];
- for(let k=0;k<n&&words.length;k++){const w=words[k%words.length];let ty=types[(k+(L.review?0:Math.floor(Math.random()*5)))%5];
+ const ex=L.review?[]:shuffle((L.extra||[]).filter(w=>w.h&&w.ko)).slice(0,3);
+ for(let k=0;k<n+ex.length&&words.length;k++){const X=k>=n,w=X?ex[k-n]:words[k%words.length];let ty=X?['mean','rev','listen'][k-n]:types[(k+(L.review?0:Math.floor(Math.random()*5)))%5];
   const line=L.lines.find(l=>l.zh.includes(w.h));
   if(ty==='fill'&&!line)ty='mean';
   if(ty==='read'&&toneVars(w.py).length<3)ty='rev';
