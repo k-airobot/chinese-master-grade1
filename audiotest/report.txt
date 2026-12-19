@@ -1,0 +1,47 @@
+A_cur: tone-exact 0/40, syllable 1/40
+B_period: tone-exact 0/40, syllable 0/40
+C_slow: tone-exact 1/40, syllable 1/40
+D_calm: tone-exact 0/40, syllable 1/40
+E_dupcut: tone-exact 3/40, syllable 6/40
+F_dup: tone-exact 5/40, syllable 14/40
+
+停 | ting2 | A_cur:因✗ | B_period:你们✗ | C_slow:th✗ | D_calm:经✗ | E_dupcut:评✗ | F_dup:听听。~
+列 | lie4 | A_cur:✗ | B_period:✗ | C_slow:✗ | D_calm:✗ | E_dupcut:叠✗ | F_dup:叠啊叠啊。✗
+谁 | shui2 | A_cur:✗ | B_period:✗ | C_slow:✗ | D_calm:✗ | E_dupcut:是✗ | F_dup:谁?谁?✓
+养 | yang3 | A_cur:✗ | B_period:yeah✗ | C_slow:要✗ | D_calm:yeah✗ | E_dupcut:呀✗ | F_dup:呀呀✗
+摘 | zhai1 | A_cur:✗ | B_period:✗ | C_slow:✗ | D_calm:请不吝点赞 订阅 转发 打赏支持明镜与点点栏目✗ | E_dupcut:这儿✗ | F_dup:追 追✗
+绞 | jiao3 | A_cur:看✗ | B_period:✗ | C_slow:✗ | D_calm:✗ | E_dupcut:假✗ | F_dup:假假✗
+盈 | ying2 | A_cur:conference嗯✗ | B_period:也。✗ | C_slow:免✗ | D_calm:意思✗ | E_dupcut:1✗ | F_dup:有意✗
+喷 | pen1 | A_cur:✗ | B_period:✗ | C_slow:✗ | D_calm:✗ | E_dupcut:✗ | F_dup:✗
+赚 | zhuan4 | A_cur:✗ | B_period:✗ | C_slow:✗ | D_calm:✗ | E_dupcut:这✗ | F_dup:转正~
+钩 | gou1 | A_cur:✗ | B_period:嗯✗ | C_slow:✗ | D_calm:不不✗ | E_dupcut:Go✗ | F_dup:GO GO✗
+搬 | ban1 | A_cur:✗ | B_period:嗯。✗ | C_slow:拜拜✗ | D_calm:嗯✗ | E_dupcut:semin✗ | F_dup:按赞,订阅,转发,打赞,转发,打赞。✗
+咬 | yao3 | A_cur:✗ | B_period:啊✗ | C_slow:garlic提 point✗ | D_calm:line✗ | E_dupcut:咬✓ | F_dup:咬 咬✓
+贻 | yi2 | A_cur:没✗ | B_period:✗ | C_slow:✗ | D_calm:順✗ | E_dupcut:你✗ | F_dup:耶 耶✗
+爱 | ai4 | A_cur:✗ | B_period:Right.✗ | C_slow:如何?✗ | D_calm:哎~ | E_dupcut:爱✓ | F_dup:哎哎~
+昔 | xi1 | A_cur:请不吝点赞 订阅 转发 打赏支持明镜与点点栏目✗ | B_period:✗ | C_slow:请不吝点赞 订阅 转发 打赏支持明镜与点点栏目✗ | D_calm:t catching零零✗ | E_dupcut:信✗ | F_dup:谢谢。✗
+坚 | jian1 | A_cur:✗ | B_period:请不吝点赞 订阅 转发 打赏支持明镜与点点栏目✗ | C_slow:✗ | D_calm:请不吝点赞 订阅 转发 打赏支持明镜与点点栏目✗ | E_dupcut:见!~ | F_dup:见 见~
+迟 | chi2 | A_cur:✗ | B_period:✗ | C_slow:✗ | D_calm:✗ | E_dupcut:之✗ | F_dup:去去。✗
+我 | wo3 | A_cur:✗ | B_period:✗ | C_slow:✗ | D_calm:✗ | E_dupcut:✗ | F_dup:我✓
+天 | tian1 | A_cur:这样✗ | B_period:✗ | C_slow:Here✗ | D_calm:担心✗ | E_dupcut:偏✗ | F_dup:偏偏✗
+拍 | pai1 | A_cur:✗ | B_period:✗ | C_slow:拜✗ | D_calm:爱✗ | E_dupcut:快✗ | F_dup:太太。✗
+登 | deng1 | A_cur:✗ | B_period:请不吝点赞 订阅 转发 打赏支持明镜与点点栏目✗ | C_slow:✗ | D_calm:嗯✗ | E_dupcut:到✗ | F_dup:噔 噔✓
+局 | ju2 | A_cur:✗ | B_period:✗ | C_slow:对✗ | D_calm:对✗ | E_dupcut:谢谢✗ | F_dup:因为前进 He started again✗
+眨 | zha3 | A_cur:✗ | B_period:啊✗ | C_slow:会✗ | D_calm:看✗ | E_dupcut:渣~ | F_dup:扎 扎~
+砌 | qi4 | A_cur:谢谢✗ | B_period:信✗ | C_slow:是✗ | D_calm:是✗ | E_dupcut:谢谢✗ | F_dup:气 气✓
+写 | xie3 | A_cur:✗ | B_period:✗ | C_slow:✗ | D_calm:✗ | E_dupcut:谢谢。~ | F_dup:谢谢。~
+田 | tian2 | A_cur:✗ | B_period:✗ | C_slow:请不吝点赞 订阅 转发 打赏支持明镜与点点栏目✗ | D_calm:對✗ | E_dupcut:偏✗ | F_dup:偏偏✗
+了 | le5 | A_cur:请不吝点赞 订阅 转发 打赏支持明镜与点点栏目✗ | B_period:嗯✗ | C_slow:没✗ | D_calm:对✗ | E_dupcut:答✗ | F_dup:拜拜✗
+懒 | lan3 | A_cur:请不吝点赞 订阅 转发 打赏支持明镜与点点栏目~ | B_period:来✗ | C_slow:啊✗ | D_calm:来✗ | E_dupcut:那✗ | F_dup:完了✗
+心 | xin1 | A_cur:行✗ | B_period:是。✗ | C_slow:新✓ | D_calm:種✗ | E_dupcut:新✓ | F_dup:信信~
+古 | gu3 | A_cur:我✗ | B_period:我✗ | C_slow:我✗ | D_calm:我✗ | E_dupcut:过✗ | F_dup:过 过✗
+浑 | hun2 | A_cur:✗ | B_period:✗ | C_slow:✗ | D_calm:✗ | E_dupcut:快点✗ | F_dup:滚滚✗
+膜 | mo2 | A_cur:请不吝点赞 订阅 转发 打赏支持明镜与点点栏目✗ | B_period:请不吝点赞 订阅 转发 打赏 打赏 打赏 打赏✗ | C_slow:✗ | D_calm:✗ | E_dupcut:我✗ | F_dup:我 我✗
+升 | sheng1 | A_cur:是✗ | B_period:是。✗ | C_slow:是。✗ | D_calm:是。✗ | E_dupcut:是✗ | F_dup:是 是✗
+予 | yu3 | A_cur:✗ | B_period:✗ | C_slow:✗ | D_calm:✗ | E_dupcut:yeah✗ | F_dup:左边✗
+骑 | qi2 | A_cur:HQ✗ | B_period:谢。✗ | C_slow:信✗ | D_calm:谢谢。✗ | E_dupcut:解✗ | F_dup:七七~
+药 | yao4 | A_cur:✗ | B_period:请点赞 订阅 转发 打赏 打赏 打赏✗ | C_slow:✗ | D_calm:✗ | E_dupcut:有✗ | F_dup:有 有✗
+残 | can2 | A_cur:请不吝点赞 订阅 转发 打赏支持明镜与点点栏目✗ | B_period:✗ | C_slow:✗ | D_calm:✗ | E_dupcut:10✗ | F_dup:参参~
+怜 | lian2 | A_cur:✗ | B_period:✗ | C_slow:✗ | D_calm:✗ | E_dupcut:你✗ | F_dup:你别✗
+抵 | di3 | A_cur:✗ | B_period:对✗ | C_slow:变✗ | D_calm:唸✗ | E_dupcut:Lia✗ | F_dup:老いただ敬礼,✗
+铁 | tie3 | A_cur:✗ | B_period:✗ | C_slow:✗ | D_calm:✗ | E_dupcut:Pia✗ | F_dup:别惊啊!✗
